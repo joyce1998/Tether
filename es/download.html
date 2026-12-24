@@ -200,16 +200,12 @@
       <p class="note" data-hashes-missing hidden>Aún no se han publicado las sumas de verificación de esta versión. Vuelve a consultarlo pronto.</p>
       <noscript><p class="note">Activa JavaScript para ver el tamaño y el SHA-256 de cada archivo, o consúltalos en la <a href="https://github.com/joyce1998/Tether/releases/latest">página de versiones de GitHub</a>.</p></noscript>
 
-      <h2 id="whats-new">Novedades de la 0.6.1</h2>
+      <h2 id="whats-new">Novedades de la 0.6.2</h2>
       <ul>
-        <li>Los programas siguen en marcha (Mac): al actualizar Tether, los programas de tus terminales siguen funcionando. Tether los retoma al volver a abrirse, con la salida que se haya producido mientras tanto. Al salir, elige «Salir y dejar en marcha» o «Detener todo y salir». Los programas todavía se detienen esta vez, al pasar de una versión anterior a la 0.6.1. Tras esta actualización, la primera vez que uses un terminal en Documentos, Escritorio o Descargas, macOS preguntará si «Tether Terminals» puede acceder a la carpeta. Haz clic en «Permitir»; las próximas actualizaciones no volverán a preguntarlo.</li>
-        <li>Rutas y enlaces: mantén pulsada la tecla ⌘ (Ctrl en Windows y Linux) y haz clic en la ruta de un archivo en un terminal para ver una vista previa, aunque la ruta ocupe varias líneas. Con un solo clic, las direcciones web se abren en el navegador, también los enlaces de Claude Code.</li>
-        <li>Abrir en otras apps (en el ordenador): en la vista previa de un archivo, elige arriba a la derecha con qué app abrirlo. Tether recuerda tu elección para cada tipo de archivo. Haz clic derecho en un archivo o en una ruta del terminal para abrirlo, copiar su ruta o mostrarlo en el Finder. La vista previa se actualiza cuando otro programa cambia el archivo.</li>
-        <li>Estilos y letra: cinco estilos (Nativo, Obsidiana, Dorado, Celadón y Mono), cada uno en claro y oscuro, con colores de terminal a juego. Puedes elegir el tipo de letra del terminal. El texto en chino ya no sale demasiado espaciado ni cortado en el borde derecho.</li>
-        <li>Ver cambios: si un terminal está en un repositorio Git, puedes ver los cambios sin confirmar y el último commit, archivo por archivo y línea por línea. Cuando un asistente de IA espera tu respuesta, también puedes abrirlos desde su aviso.</li>
-        <li>Copiar y pegar: copia un archivo o una carpeta y pega para insertar su ruta. En un terminal SSH, primero se sube a ese equipo. Las órdenes ocultas en el texto pegado no se ejecutan solas. «Copiar la salida del último comando» te ahorra seleccionarla.</li>
-        <li>Avisos: éxito, error y pregunta tienen su propio icono y color, y varios avisos se apilan. Puedes activar un sonido en Ajustes.</li>
-        <li>Móvil: puedes pedir tu rostro o tu huella al abrir Tether (hace falta la dirección HTTPS), y cada terminal conserva su texto sin enviar.</li>
+        <li>Acceso a las carpetas (Mac): hasta ahora, macOS tomaba cada actualización por una app nueva y volvía a preguntar por Documentos, Escritorio y Descargas. Desde la 0.6.2, todas las versiones se firman con el mismo certificado y macOS reconoce que es la misma app. Al actualizar a la 0.6.2 preguntará una vez más. Haz clic en «Permitir».</li>
+        <li>Avisos pendientes (Mac): si un cuadro de diálogo del sistema se queda sin responder en el ordenador mientras hay programas en marcha en tus terminales, Tether te avisa en el ordenador y en el teléfono, y te dice en qué pantalla está. El aviso desaparece en cuanto alguien responde.</li>
+        <li>Ya no se bloquea (Mac): mientras había una solicitud de permiso pendiente, enviar una foto desde el teléfono o ver archivos podía bloquear Tether por completo. Ahora solo espera esa carpeta. A los pocos segundos Tether te explica el motivo, y los demás terminales siguen funcionando.</li>
+        <li>Si actualizas desde la 0.6.0 o una versión anterior: los programas de tus terminales se detendrán esta vez. macOS también preguntará si «Tether Terminals» puede acceder a estas carpetas. Es lo que ejecuta los programas de tus terminales, así que haz clic también en «Permitir». Incluye todas las novedades de la 0.6.1.</li>
       </ul>
       <p><a class="more" href="docs.html#changelog">Versiones anteriores</a></p>
 

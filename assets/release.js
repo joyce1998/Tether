@@ -1,10 +1,10 @@
 /* Tether 的发布信息。下载页、首页和文档按它填下载链接、版本、日期、文件大小和 SHA-256。
-   由 scripts/release.mjs 在 2026-12-24 为 0.6.1 生成，不用手改；格式见那里的 releaseJs()。 */
+   由 scripts/release.mjs 在 2026-12-24 为 0.6.2 生成，不用手改；格式见那里的 releaseJs()。 */
 window.TETHER_RELEASE = {
-  "version": "0.6.1",
+  "version": "0.6.2",
   "date": "2026-12-24",
-  "base": "https://github.com/joyce1998/Tether/releases/download/v0.6.1/",
-  "page": "https://github.com/joyce1998/Tether/releases/tag/v0.6.1",
+  "base": "https://github.com/joyce1998/Tether/releases/download/v0.6.2/",
+  "page": "https://github.com/joyce1998/Tether/releases/tag/v0.6.2",
   "platforms": {
     "mac": {
       "beta": false
@@ -18,54 +18,54 @@ window.TETHER_RELEASE = {
   },
   "files": {
     "mac-arm64-dmg": {
-      "name": "Tether-0.6.1-mac-arm64.dmg",
-      "size": 115313337,
-      "sha256": "796a1d357ff1fe11660eae8a248d5a1971b225bc5fcdfabc8d61cb7f68694215"
+      "name": "Tether-0.6.2-mac-arm64.dmg",
+      "size": 115434151,
+      "sha256": "88a58485990342c10285dc78409496adfe7337a3d17df55c424eee6c01b3c39f"
     },
     "mac-x64-dmg": {
-      "name": "Tether-0.6.1-mac-x64.dmg",
-      "size": 124049460,
-      "sha256": "bd1c82ed2bdf80848164676dd16c19f0eace16e200b1cbfb0e6928f110d00003"
+      "name": "Tether-0.6.2-mac-x64.dmg",
+      "size": 124131621,
+      "sha256": "a2ed8ef2da83ef5c6efbd5aa9a99b4db439d8f443d0d42561c74ffc0026cb21e"
     },
     "mac-arm64-zip": {
-      "name": "Tether-0.6.1-mac-arm64.zip",
-      "size": 115306428,
-      "sha256": "71e737f55e69ad0fce2ee28079010597d21c1b0e161bafb2111581d52a188abd"
+      "name": "Tether-0.6.2-mac-arm64.zip",
+      "size": 115400070,
+      "sha256": "83fdacefa66d2fd6ab08405943ebdb097bd7d3478fb0c9a2fd819bd0e656fad1"
     },
     "mac-x64-zip": {
-      "name": "Tether-0.6.1-mac-x64.zip",
-      "size": 124100125,
-      "sha256": "97d3de7e480dce6f28467430b2d897e57da0f37480895804d34cd18ac07949e8"
+      "name": "Tether-0.6.2-mac-x64.zip",
+      "size": 124129097,
+      "sha256": "bbc6deb57fd28f4491039c0b6faab402ac5acb521bd0af907b0ef98c53d0d73f"
     },
     "win-x64-nsis": {
-      "name": "Tether-0.6.1-win-x64-setup.exe",
-      "size": 101763952,
-      "sha256": "9401de6dc66c7e5758a4595c0af1c49a1d09aa7c745e58deae8b70a52061870b"
+      "name": "Tether-0.6.2-win-x64-setup.exe",
+      "size": 101770290,
+      "sha256": "56c01ae7ef6a24658df725a9433f84348c3c89544c77154ac5a6a2a3e008f971"
     },
     "win-arm64-nsis": {
-      "name": "Tether-0.6.1-win-arm64-setup.exe",
-      "size": 96800911,
-      "sha256": "6de98b3542f4927cf0a03d165593a7455388b9cf016b7b74efdc32010533e767"
+      "name": "Tether-0.6.2-win-arm64-setup.exe",
+      "size": 96794867,
+      "sha256": "8c17b746e15e94acd3668e545306a228e41773b3ed85fc37eaedc3e0e5923650"
     },
     "linux-x64-appimage": {
-      "name": "Tether-0.6.1-linux-x86_64.AppImage",
-      "size": 114725951,
-      "sha256": "71c5dda166aed70114f6bae476010c939e53c3ba961b3f7ff8ce8a62e6540d8e"
+      "name": "Tether-0.6.2-linux-x86_64.AppImage",
+      "size": 114730091,
+      "sha256": "ea5ddb1218029300322cef5512ff6d495f96751c6d48e92e3c196a893ced6790"
     },
     "linux-arm64-appimage": {
-      "name": "Tether-0.6.1-linux-arm64.AppImage",
-      "size": 114105929,
-      "sha256": "83af0d6f14d518ed04c5a26717445c229e92cf32c8f82acb6671f019ae5a6134"
+      "name": "Tether-0.6.2-linux-arm64.AppImage",
+      "size": 114106051,
+      "sha256": "5b007a368d559d063c2ccbfe7c616eb2845093359125c020144be206ce1da757"
     },
     "linux-x64-deb": {
-      "name": "Tether-0.6.1-linux-amd64.deb",
-      "size": 97730572,
-      "sha256": "ba2120b70e243a85d8236395f5ffa2eee351c314fc892cdf6107c1f3ba896d27"
+      "name": "Tether-0.6.2-linux-amd64.deb",
+      "size": 97737292,
+      "sha256": "24a19192eca37ed4f99e2a57b42b36c88753f4f595ccfd89c6560424f635c055"
     },
     "linux-arm64-deb": {
-      "name": "Tether-0.6.1-linux-arm64.deb",
-      "size": 92195452,
-      "sha256": "c9771026cd1b8bfabfc8b016a890849a94040321deed93cd0c73105bdb699d7f"
+      "name": "Tether-0.6.2-linux-arm64.deb",
+      "size": 92200520,
+      "sha256": "886ef260750135d6b967bacbac358e7565125a41e2cda089d4d07ea20d42ca0c"
     }
   }
 };

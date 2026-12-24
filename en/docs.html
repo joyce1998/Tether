@@ -517,7 +517,7 @@
       <h3>Differences between systems</h3>
       <ul>
         <li><strong>Mac:</strong> Tether needs to be in the Applications folder to update itself. If you opened it from the disk image or the Downloads folder, it asks you to drag it to Applications first. After an update, you don’t need to allow it in Privacy &amp; Security again, but macOS may ask once more whether Tether can access the local network; click Allow.</li>
-        <li id="mac-folders"><strong>Folder access on a Mac:</strong> starting with 0.6.1, “Tether Terminals” runs the programs in your terminals, so they keep their folder access when you update or quit Tether. The first time you use a terminal in Documents, Desktop, or Downloads, macOS asks whether “Tether Terminals” can access the folder; click Allow. Until you answer, programs in any terminal that read these folders wait. The dialog may be hidden behind other windows. If you clicked the wrong button, turn it on in System Settings → Privacy &amp; Security → Files &amp; Folders.</li>
+        <li id="mac-folders"><strong>Folder access on a Mac:</strong> starting with 0.6.1, “Tether Terminals” runs the programs in your terminals, so they keep their folder access when you update or quit Tether. The first time you use a terminal in Documents, Desktop, or Downloads, macOS asks whether “Tether Terminals” can access the folder; click Allow. Until you answer, programs in any terminal that read these folders wait. The dialog may be hidden behind other windows. If you clicked the wrong button, turn it on in System Settings → Privacy &amp; Security → Files &amp; Folders. From 0.6.2 on, you don’t have to grant Tether this access again after an update; macOS asks once more when you update to 0.6.2. If a dialog sits unanswered, Tether alerts you on the computer and on your phone.</li>
         <li><strong>Windows:</strong> the new version installs in the background without an installer window, and Tether opens when it’s done.</li>
         <li><strong>Linux AppImage:</strong> Tether downloads the new version to the AppImage’s folder and replaces the old file. You need to be able to write to that folder.</li>
         <li><strong>Linux .deb:</strong> the .deb is installed in system folders, which Tether can’t replace. You’re still told about new versions, with a Go to Download button: quit Tether, download the new .deb, run <code class="long">sudo apt install ./file-name</code> again, then open Tether. Your settings and terminals are kept.</li>
@@ -642,6 +642,14 @@
       <!-- Release notes -->
       <h2 id="changelog">Release notes</h2>
       <div class="changes">
+        <h3>0.6.2<span data-rel="date" data-rel-show="date" data-if-version="0.6.2" hidden></span></h3>
+        <ul>
+          <li>Folder access (Mac): until now, macOS treated each update as a new app and asked again about Documents, Desktop and Downloads. From 0.6.2 on, every version is signed with the same certificate, so macOS can tell it’s still the same app. It asks once more when you update to 0.6.2. Click Allow.</li>
+          <li>Waiting dialogs (Mac): if a system dialog sits unanswered on the computer while programs are running in your terminals, Tether tells you on the computer and on your phone, and says which display it’s on. The alert goes away once the dialog is answered.</li>
+          <li>No more freezing (Mac): while a permission dialog was waiting, sending a photo from your phone or browsing files could freeze all of Tether. Now only that folder waits. Tether tells you why after a few seconds, and your other terminals keep working.</li>
+          <li>Updating from 0.6.0 or earlier: programs in your terminals stop this one time. macOS also asks whether “Tether Terminals” can access these folders. It runs the programs in your terminals, so click Allow there too. Everything new in 0.6.1 is included.</li>
+        </ul>
+
         <h3>0.6.1<span data-rel="date" data-rel-show="date" data-if-version="0.6.1" hidden></span></h3>
         <ul>
           <li>Programs keep running (Mac): when you update Tether, programs in your terminals carry on. Tether picks them up when it reopens, including the output you missed. When you quit, choose “Quit and Keep Running” or “Stop All and Quit”. Programs still stop this one time, when you update from an older version to 0.6.1. The first time you use a terminal in Documents, Desktop or Downloads after this update, macOS asks whether “Tether Terminals” can access the folder. Click Allow; later updates won’t ask again.</li>

@@ -200,16 +200,12 @@
       <p class="note" data-hashes-missing hidden>Checksums for this version haven’t been published yet. Check back soon.</p>
       <noscript><p class="note">Turn on JavaScript to list each file’s size and SHA-256, or see them on <a href="https://github.com/joyce1998/Tether/releases/latest">GitHub’s releases page</a>.</p></noscript>
 
-      <h2 id="whats-new">What’s new in 0.6.1</h2>
+      <h2 id="whats-new">What’s new in 0.6.2</h2>
       <ul>
-        <li>Programs keep running (Mac): when you update Tether, programs in your terminals carry on. Tether picks them up when it reopens, including the output you missed. When you quit, choose “Quit and Keep Running” or “Stop All and Quit”. Programs still stop this one time, when you update from an older version to 0.6.1. The first time you use a terminal in Documents, Desktop or Downloads after this update, macOS asks whether “Tether Terminals” can access the folder. Click Allow; later updates won’t ask again.</li>
-        <li>Clickable paths and links: hold ⌘ (Ctrl on Windows and Linux) and click a file path in a terminal to preview it, even if the path wraps over several lines. Click a web address to open it in your browser, including links in Claude Code.</li>
-        <li>Open in other apps (on a computer): when you preview a file, choose which app to open it with at the top right. Tether remembers your choice for each file type. Right-click a file or a path in a terminal to open it, copy its path or show it in Finder. Previews update when another program changes the file.</li>
-        <li>Styles and fonts: five styles (Native, Obsidian, Gilt, Celadon and Mono), each in light and dark, with matching terminal colors. You can choose the terminal font. Chinese text is no longer widely spaced or cut off at the right edge.</li>
-        <li>View changes: when a terminal is in a Git repository, see uncommitted changes and the last commit file by file, line by line. You can also open them from the prompt when an AI assistant is waiting for you.</li>
-        <li>Copy and paste: copy a file or folder, then paste to insert its path. In an SSH terminal, it’s uploaded to that host first. Commands hidden in pasted text don’t run on their own. “Copy Last Command’s Output” saves you from selecting it.</li>
-        <li>Alerts: success, failure and questions have their own icons and colors, and several alerts stack together. You can turn on a sound in Settings.</li>
-        <li>Phone: you can require your face or fingerprint to open Tether (needs the HTTPS address), and each terminal keeps its own unsent text.</li>
+        <li>Folder access (Mac): until now, macOS treated each update as a new app and asked again about Documents, Desktop and Downloads. From 0.6.2 on, every version is signed with the same certificate, so macOS can tell it’s still the same app. It asks once more when you update to 0.6.2. Click Allow.</li>
+        <li>Waiting dialogs (Mac): if a system dialog sits unanswered on the computer while programs are running in your terminals, Tether tells you on the computer and on your phone, and says which display it’s on. The alert goes away once the dialog is answered.</li>
+        <li>No more freezing (Mac): while a permission dialog was waiting, sending a photo from your phone or browsing files could freeze all of Tether. Now only that folder waits. Tether tells you why after a few seconds, and your other terminals keep working.</li>
+        <li>Updating from 0.6.0 or earlier: programs in your terminals stop this one time. macOS also asks whether “Tether Terminals” can access these folders. It runs the programs in your terminals, so click Allow there too. Everything new in 0.6.1 is included.</li>
       </ul>
       <p><a class="more" href="docs.html#changelog">Earlier versions</a></p>
 

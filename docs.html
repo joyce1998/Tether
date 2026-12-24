@@ -517,7 +517,7 @@
       <h3>各系统上的区别</h3>
       <ul>
         <li><strong>Mac：</strong>Tether 要在「应用程序」文件夹里才能自己更新。从磁盘映像或「下载」文件夹里直接打开的，会提示你先把它拖进「应用程序」。更新以后不用再到「隐私与安全性」里放行，但 macOS 可能会再问一次是否允许 Tether 访问本地网络，点「允许」。</li>
-        <li id="mac-folders"><strong>Mac 的文件夹权限：</strong>从 0.6.1 开始，终端里的程序由「Tether Terminals」运行，这样更新或退出 Tether 时它们不会丢掉文件夹权限。第一次在「文稿」「桌面」「下载」里用终端时，macOS 会问是否允许「Tether Terminals」访问，点「允许」；没点之前，这个终端和其他终端里读这些文件夹的程序都会一直等着；弹窗有时会被别的窗口挡住。点错了，到「系统设置」→「隐私与安全性」→「文件与文件夹」里打开。</li>
+        <li id="mac-folders"><strong>Mac 的文件夹权限：</strong>从 0.6.1 开始，终端里的程序由「Tether Terminals」运行，这样更新或退出 Tether 时它们不会丢掉文件夹权限。第一次在「文稿」「桌面」「下载」里用终端时，macOS 会问是否允许「Tether Terminals」访问，点「允许」；没点之前，这个终端和其他终端里读这些文件夹的程序都会一直等着；弹窗有时会被别的窗口挡住。点错了，到「系统设置」→「隐私与安全性」→「文件与文件夹」里打开。从 0.6.2 开始，更新 Tether 后不用再重新给它这些权限；升级到 0.6.2 的那一次还会再问一遍。有弹窗一直没人点时，Tether 会在电脑和手机上提醒你。</li>
         <li><strong>Windows：</strong>新版本在后台安装，不会弹出安装窗口，装好后 Tether 自己打开。</li>
         <li><strong>Linux AppImage：</strong>Tether 把新版本下载到 AppImage 所在的文件夹，直接替换原来的文件。这个文件夹要是你自己能写入的。</li>
         <li><strong>Linux .deb：</strong>.deb 装在系统目录里，Tether 没法自己替换。有新版本时一样会提醒你，按钮是「前往下载」：先退出 Tether，下载新的 .deb，再运行一次 <code class="long">sudo apt install ./文件名</code>，然后打开 Tether。配置和终端都会保留。</li>
@@ -642,6 +642,14 @@
       <!-- 更新日志 -->
       <h2 id="changelog">更新日志</h2>
       <div class="changes">
+        <h3>0.6.2<span data-rel="date" data-rel-show="date" data-if-version="0.6.2" hidden></span></h3>
+        <ul>
+          <li>文件夹权限（Mac）：以前每次更新，macOS 都把 Tether 当成新的 App，重新问一遍「文稿」「桌面」「下载」的权限。从 0.6.2 起，每一版都用同一张证书签名，以后更新 macOS 认得出还是同一个 App。升级到 0.6.2 的这一次还会再问一遍，点「允许」。</li>
+          <li>弹窗提醒（Mac）：电脑屏幕上有系统弹窗一直没人点，终端里的程序又在运行时，电脑和手机上都会提醒，并写明弹窗在哪块屏幕上。弹窗点掉后，提醒自己消失。</li>
+          <li>不再跟着卡住（Mac）：权限弹窗没人点时，从手机传照片、浏览文件曾经会让整个 Tether 停住。现在只有那个文件夹要等，几秒后会告诉你原因，其他终端照常用。</li>
+          <li>从 0.6.0 或更早的版本升级：终端里的程序会停一次。macOS 还会问是否允许「Tether Terminals」访问这些文件夹，它负责运行终端里的程序，也点「允许」。0.6.1 的新功能都在这一版里。</li>
+        </ul>
+
         <h3>0.6.1<span data-rel="date" data-rel-show="date" data-if-version="0.6.1" hidden></span></h3>
         <ul>
           <li>更新、退出时不中断（Mac）：更新 Tether 时，终端里的程序照常运行，重新打开后自动接上，这期间的输出也会补上。退出时可以选「退出，程序继续运行」或「全部停止并退出」。从旧版本升级到 0.6.1 的这一次，程序仍然会停止。升级后第一次在「文稿」「桌面」「下载」里用终端时，macOS 会问是否允许「Tether Terminals」访问，点「允许」，以后更新不会再问。</li>
