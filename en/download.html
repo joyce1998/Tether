@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Download Tether</title>
+  <meta name="description" content="Download Tether for Mac (Apple silicon and Intel), Windows (x64 and ARM64), and Linux (.deb and AppImage). Includes installation steps for each system, SHA-256 checksums, and how to update and uninstall.">
+  <link rel="canonical" href="https://joyce1998.github.io/Tether/en/download.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://joyce1998.github.io/Tether/download.html">
+  <link rel="alternate" hreflang="en" href="https://joyce1998.github.io/Tether/en/download.html">
+  <link rel="alternate" hreflang="es" href="https://joyce1998.github.io/Tether/es/download.html">
+  <link rel="alternate" hreflang="de" href="https://joyce1998.github.io/Tether/de/download.html">
+  <link rel="alternate" hreflang="ja" href="https://joyce1998.github.io/Tether/ja/download.html">
+  <link rel="alternate" hreflang="fr" href="https://joyce1998.github.io/Tether/fr/download.html">
+  <link rel="alternate" hreflang="x-default" href="https://joyce1998.github.io/Tether/en/download.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tether">
+  <meta property="og:title" content="Download Tether">
+  <meta property="og:description" content="Download Tether for Mac (Apple silicon and Intel), Windows (x64 and ARM64), and Linux (.deb and AppImage). Includes installation steps for each system, SHA-256 checksums, and how to update and uninstall.">
+  <meta property="og:url" content="https://joyce1998.github.io/Tether/en/download.html">
+  <meta property="og:image" content="https://joyce1998.github.io/Tether/assets/social/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/icon/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="../assets/icon/favicon-64.png">
+  <link rel="apple-touch-icon" href="../assets/icon/apple-touch-icon.png">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a class="brand" href="index.html"><img src="../assets/icon/favicon-64.png" width="24" height="24" alt="">Tether</a>
+      <nav class="nav-links" aria-label="Site">
+        <a href="index.html">Overview</a>
+        <a href="docs.html">Docs</a>
+        <a class="btn btn-sm" href="download.html" aria-current="page">Download</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <header class="wrap dl-head">
+      <img src="../assets/icon/icon-512.png" width="112" height="112" alt="">
+      <h1>Download Tether</h1>
+      <p class="dl-meta">Version <span data-rel="version">0.6.1</span><span data-rel-show="date" hidden> · <span data-rel="date"></span></span></p>
+      <p class="dl-hint">Install it on the computer where you use the terminal. <span class="nw">Your phone doesn’t need an app:</span> <span class="nw">after pairing, open Tether in its browser.</span></p>
+      <p class="dl-mobile" data-mobile-note hidden>You’re on a phone or tablet. Tether installs on a computer: a Mac, a Windows PC, or a Linux computer. Send this page’s address to your computer and download Tether there.</p>
+    </header>
+
+    <!-- Installers for the three systems. Without JavaScript, every button points to the GitHub releases page; with it, site.js fills in the real download links and sizes from release.js and marks the visitor's system -->
+    <div class="wrap os-grid">
+      <section class="os" id="mac" data-os="mac" aria-labelledby="mac-title">
+        <p class="os-yours">Your computer</p>
+        <h2 id="mac-title">Mac<span class="tag" data-beta="mac" hidden>Beta</span></h2>
+        <p class="os-req">macOS 12 or later</p>
+        <div class="os-dl">
+          <a class="btn" href="https://github.com/joyce1998/Tether/releases/latest" data-file="mac-arm64-dmg" data-note="mac">Apple silicon<small>DMG<span data-size></span></small></a>
+          <a class="btn btn-neutral" href="https://github.com/joyce1998/Tether/releases/latest" data-file="mac-x64-dmg" data-note="mac">Intel<small>DMG<span data-size></span></small></a>
+        </div>
+        <p class="os-hint">Not sure which one? Choose About This Mac from the Apple menu. If it lists a Chip, such as Apple&nbsp;M1, choose Apple&nbsp;silicon. If it lists an Intel Processor, choose Intel.</p>
+        <p class="os-alt">ZIP: <a href="https://github.com/joyce1998/Tether/releases/latest" data-file="mac-arm64-zip" data-note="mac">Apple silicon</a> · <a href="https://github.com/joyce1998/Tether/releases/latest" data-file="mac-x64-zip" data-note="mac">Intel</a></p>
+        <p class="after-download" data-after="mac" hidden>Downloading. Tether isn’t notarized by Apple, so macOS stops it the first time you open it. <a href="#first-open">Here’s how to open it</a>.</p>
+        <a class="more os-steps" href="#install-mac">Install on Mac</a>
+      </section>
+
+      <section class="os" id="windows" data-os="windows" aria-labelledby="windows-title">
+        <p class="os-yours">Your computer</p>
+        <h2 id="windows-title">Windows<span class="tag" data-beta="windows" hidden>Beta</span></h2>
+        <p class="os-req">Windows&nbsp;10 <span class="nw">(version 1903 or later)</span> or Windows&nbsp;11</p>
+        <div class="os-dl">
+          <a class="btn" href="https://github.com/joyce1998/Tether/releases/latest" data-file="win-x64-nsis" data-note="windows">x64<small>Installer<span data-size></span></small></a>
+          <a class="btn btn-neutral" href="https://github.com/joyce1998/Tether/releases/latest" data-file="win-arm64-nsis" data-note="windows">ARM64<small>Installer<span data-size></span></small></a>
+        </div>
+        <p class="os-hint">Most PCs need x64. ARM PCs, such as Snapdragon laptops and the Surface&nbsp;Pro&nbsp;X, need ARM64. Not sure? Open Settings &gt; System &gt; About. If System type says “ARM-based processor”, choose ARM64.</p>
+        <p class="after-download" data-after="windows" hidden>Downloading. The installer isn’t code-signed, so Windows shows “Windows protected your PC”: click More info, then Run anyway. <a href="#install-windows">Full steps</a></p>
+        <a class="more os-steps" href="#install-windows">Install on Windows</a>
+      </section>
+
+      <section class="os" id="linux" data-os="linux" aria-labelledby="linux-title">
+        <p class="os-yours">Your computer</p>
+        <h2 id="linux-title">Linux<span class="tag" data-beta="linux" hidden>Beta</span></h2>
+        <p class="os-req">64-bit Ubuntu&nbsp;22.04, Debian&nbsp;12, Fedora&nbsp;39, or later</p>
+        <div class="os-dl">
+          <a class="btn" href="https://github.com/joyce1998/Tether/releases/latest" data-file="linux-x64-deb" data-kind="deb" data-note="deb">.deb<small><span data-arch>x64</span><span data-size></span></small></a>
+          <a class="btn btn-neutral" href="https://github.com/joyce1998/Tether/releases/latest" data-file="linux-x64-appimage" data-kind="appimage" data-note="appimage">AppImage<small><span data-arch>x64</span><span data-size></span></small></a>
+        </div>
+        <p class="os-hint">Use the .deb on Ubuntu, Debian, and distributions based on them (such as Linux&nbsp;Mint), and the AppImage everywhere else. Not sure which chip you have? Run <code>uname -m</code> in a terminal: x86_64 means x64, and aarch64 means arm64.</p>
+        <p class="os-alt">For <span data-arch data-alt>arm64</span>: <a href="https://github.com/joyce1998/Tether/releases/latest" data-file="linux-arm64-deb" data-kind="deb" data-alt data-note="deb">.deb</a> · <a href="https://github.com/joyce1998/Tether/releases/latest" data-file="linux-arm64-appimage" data-kind="appimage" data-alt data-note="appimage">AppImage</a></p>
+        <p class="after-download" data-after="deb" hidden>Downloading. When it’s done, open a terminal in your Downloads folder and run <code class="long">sudo apt install ./<span data-fill-name>Tether-0.6.1-linux-amd64.deb</span></code>. <a href="#install-linux">Full steps</a></p>
+        <p class="after-download" data-after="appimage" hidden>Downloading. When it’s done, make it executable with <code class="long">chmod +x <span data-fill-name>Tether-0.6.1-linux-x86_64.AppImage</span></code>, then open it. <a href="#install-linux">Full steps</a></p>
+        <a class="more os-steps" href="#install-linux">Install on Linux</a>
+      </section>
+    </div>
+
+    <nav class="wrap dl-jump" aria-label="On this page">
+      <a href="#verify">Verify your download</a>
+      <a href="#whats-new">What’s new</a>
+      <a href="#update">Update</a>
+      <a href="#uninstall">Uninstall</a>
+    </nav>
+    <p class="wrap dl-note">All installers are also on <a href="https://github.com/joyce1998/Tether/releases/latest" data-release-page>GitHub’s releases page</a>. If a download from GitHub is slow, try again later or on another network.</p>
+
+    <div class="wrap-text prose dl-body">
+
+      <h2 id="install-mac">Install on Mac</h2>
+      <ol class="steps3">
+        <li>Open the DMG file you downloaded.</li>
+        <li>In the window that appears, drag Tether to the Applications folder.</li>
+        <li>Eject the disk image, then open Tether from Applications.</li>
+      </ol>
+      <p>If you downloaded the ZIP, unzip it first (Safari does this for you; otherwise, double-click it) to get Tether.app. Drag it to Applications, then open it.</p>
+      <p class="note">Move Tether to Applications before you open it. A copy opened from the disk image or the Downloads folder can’t update itself later.</p>
+
+      <h3 id="first-open">Opening Tether for the first time</h3>
+      <p>Tether isn’t notarized by Apple. The first time you open an app from the internet that isn’t notarized, macOS blocks it. Once you allow it, you can open it with a double-click as usual.</p>
+      <p><strong>macOS 15 and later (including macOS 26):</strong></p>
+      <ol>
+        <li>Double-click Tether. When you see “Tether” Not Opened, click Done.</li>
+        <li>Open System Settings, click Privacy &amp; Security in the sidebar, and scroll down to Security.</li>
+        <li>Next to the message “Tether” was blocked to protect your Mac, click Open Anyway.</li>
+        <li>When macOS asks whether to open Tether, confirm (the button says Open Anyway or Open), then enter your login password or use Touch ID.</li>
+      </ol>
+      <p class="note">Open Anyway appears for about an hour after you try to open the app. If you can’t find it, double-click Tether again, then go back to Privacy &amp; Security.</p>
+      <p><strong>macOS 12 to 14:</strong> In the Finder, open the Applications folder, Control-click Tether, choose Open, then click Open. You can also click Open Anyway in settings: on macOS 13 and 14, it’s in System Settings &gt; Privacy &amp; Security; on macOS 12, in System Preferences &gt; Security &amp; Privacy &gt; General.</p>
+
+      <h3>“Tether” is damaged and can’t be opened</h3>
+      <p>Run this line in Terminal, then open Tether:</p>
+      <pre class="cmd"><button class="copy" type="button" data-copy="#cmd-xattr" aria-label="Copy the command that removes the quarantine flag">Copy</button><code id="cmd-xattr">xattr -dr com.apple.quarantine /Applications/Tether.app</code></pre>
+      <p>This only removes the quarantine flag that macOS adds to files downloaded from the internet. It doesn’t change the app.</p>
+
+      <h3>Allow access to your local network</h3>
+      <p>Once Tether is allowed to open, macOS asks whether to allow Tether to find devices on local networks. Click Allow. Your phone connects to your Mac over the local network, so if you choose Don’t Allow, your phone can’t connect. To change it later, go to System Settings &gt; Privacy &amp; Security &gt; Local Network and turn on Tether. macOS asks this starting with macOS 15.</p>
+      <p>Next, <a href="docs.html#pairing">connect your phone</a>.</p>
+
+      <h2 id="install-windows">Install on Windows<span class="tag" data-beta="windows" hidden>Beta</span></h2>
+      <ol>
+        <li>Run the installer you downloaded, <code class="long" data-name="win-x64-nsis">Tether-0.6.1-win-x64-setup.exe</code> (the ARM64 file has arm64 in its name).</li>
+        <li>Windows shows a blue “Windows protected your PC” window, saying that Microsoft Defender SmartScreen prevented an unrecognized app from starting. That’s because the Tether installer isn’t code-signed and hasn’t been downloaded by many people yet, so Windows doesn’t recognize it. Click More info, then click the Run anyway button that appears.</li>
+        <li>The installer starts right away. It doesn’t ask where to install and doesn’t need administrator rights. When it’s done, Tether opens, and you’ll find shortcuts in the Start menu and on the desktop.</li>
+      </ol>
+      <p>Your browser may also say the file isn’t commonly downloaded, for the same reason. In Edge, point to the file in the downloads list, click … &gt; Keep, then Show more &gt; Keep anyway.</p>
+      <p class="note">Tether installs under your own account (<code>%LOCALAPPDATA%\Programs\tether</code>). Other accounts on this computer each install it separately.</p>
+
+      <h3 id="firewall-windows">Allow Tether through the firewall</h3>
+      <p>The first time you open Tether, a Windows Security Alert says that Windows Defender Firewall has blocked some features of this app. Select Private networks and click Allow access; if Windows asks you to confirm, click Yes. If you click Cancel, your phone can’t connect.</p>
+      <p>Also make sure the <span class="nw">Wi-Fi</span> network your computer uses is set to Private. Windows often sets new networks to Public, and on a public network the firewall blocks your phone. On a network you trust, such as at home or at work, open Settings &gt; Network &amp; internet &gt; Wi-Fi, open the network’s properties, and set Network profile type to Private network. On Windows 10, click the network name and choose Private under Network profile.</p>
+      <p>To change it later, open Windows Security &gt; Firewall &amp; network protection &gt; Allow an app through firewall, click Change settings, find Tether, select Private, and click OK.</p>
+
+      <h3>Find Tether in the notification area</h3>
+      <p>When you close Tether’s window, it keeps running in the background, with its icon in the notification area at the right end of the taskbar. Windows 11 often hides new icons behind the ^ arrow; drag Tether’s icon onto the taskbar to keep it in view. Click the icon to open the status panel, double-click it to open the main window, and right-click it for the menu.</p>
+
+      <h2 id="install-linux">Install on Linux<span class="tag" data-beta="linux" hidden>Beta</span></h2>
+      <p>Use the .deb on Ubuntu, Debian, and distributions based on them (such as Linux&nbsp;Mint), and the AppImage everywhere else. On an ARM computer, choose the arm64 version.</p>
+
+      <h3 id="install-deb">.deb</h3>
+      <ol>
+        <li>Open a terminal, go to your Downloads folder (<code>cd ~/Downloads</code>; the folder may have a translated name if your system isn’t in English), and run this line. Keep the <code>./</code> in front of the file name.
+          <pre class="cmd"><button class="copy" type="button" data-copy="#cmd-apt" aria-label="Copy the install command">Copy</button><code id="cmd-apt">sudo apt install <span class="nw">./<span data-name="linux-x64-deb">Tether-0.6.1-linux-amd64.deb</span></span></code></pre>
+        </li>
+        <li>Open Tether from your app menu, or run <code>tether</code> in a terminal.</li>
+      </ol>
+      <p>Tether is installed in <code>/opt/Tether</code>. The install may end with a line that starts with <code class="long">N: Download is performed unsandboxed as root</code>. That’s apt noting that it read the package in your folder as root; it doesn’t affect the install. On Ubuntu 24.04, the install also adds an AppArmor profile so Tether can use its sandbox as usual.</p>
+
+      <h3 id="install-appimage">AppImage</h3>
+      <ol>
+        <li>Move the file you downloaded to a folder of your own, such as <code>~/Applications</code>. When Tether updates itself later, it replaces this file.</li>
+        <li>Make it executable: in your file manager, right-click it, choose Properties &gt; Permissions, and turn on Allow executing file as program. Or run this in a terminal:
+          <pre class="cmd"><button class="copy" type="button" data-copy="#cmd-chmod" aria-label="Copy the command that makes the file executable">Copy</button><code id="cmd-chmod">chmod +x ~/Applications/<wbr><span class="nw" data-name="linux-x64-appimage">Tether-0.6.1-linux-x86_64.AppImage</span></code></pre>
+        </li>
+        <li>Double-click it to open it. If your file manager doesn’t run it on a double-click, run the file from a terminal.</li>
+      </ol>
+      <p class="note">The AppImage doesn’t add itself to your app menu. Ubuntu 24.04 doesn’t let AppImages use the sandbox, so there Tether runs with its sandbox turned off; on 24.04 we recommend the .deb. If it won’t open and you see an error about FUSE, run the file in a terminal with <code>--appimage-extract-and-run</code> after it.</p>
+
+      <h3 id="tray-linux">System tray</h3>
+      <p>Tether’s icon is in the system tray. Click it to open the main window. Its menu lets you open a new terminal, pair a device, allow phone access, and prevent sleep (on some desktops you right-click the icon for the menu; on others, a click opens the menu).</p>
+      <p>GNOME has no system tray by default. Ubuntu already includes a tray extension. On stock GNOME, such as on Fedora or Debian, install the “AppIndicator and KStatusNotifierItem Support” extension first to see the icon. Tether also works without a tray: after you close its window, it keeps running in the background, and opening Tether again brings the window back (for the .deb, open it from the app menu; for the AppImage, run the file again).</p>
+
+      <h3 id="firewall-linux">Firewall</h3>
+      <p>Ubuntu doesn’t turn on its firewall by default. If you’ve turned on ufw, allow Tether’s port (7420 by default):</p>
+      <pre class="cmd"><button class="copy" type="button" data-copy="#cmd-ufw" aria-label="Copy the ufw command">Copy</button><code id="cmd-ufw">sudo ufw allow 7420/tcp</code></pre>
+      <p>On distributions that use firewalld (such as Fedora and openSUSE), run this if your phone can’t connect:</p>
+      <pre class="cmd"><button class="copy" type="button" data-copy="#cmd-firewalld" aria-label="Copy the firewall-cmd command">Copy</button><code id="cmd-firewalld">sudo <span class="nw">firewall-cmd</span> <span class="nw">--permanent</span> <span class="nw">--add-port=7420/tcp</span> &amp;&amp; sudo <span class="nw">firewall-cmd</span> <span class="nw">--reload</span></code></pre>
+
+      <h2 id="verify">Verify your download</h2>
+      <p>After downloading, you can check that the file is complete and hasn’t been tampered with: compute its SHA-256 and compare it with the one listed below. They should match exactly. In the command, use the name of the file you downloaded.</p>
+      <p><strong>Mac:</strong> in Terminal, run</p>
+      <pre class="cmd"><button class="copy" type="button" data-copy="#cmd-shasum" aria-label="Copy the checksum command for Mac">Copy</button><code id="cmd-shasum">shasum -a 256 ~/Downloads/<wbr><span class="nw" data-name="mac-arm64-dmg">Tether-0.6.1-mac-arm64.dmg</span></code></pre>
+      <p><strong>Windows:</strong> in PowerShell, run this. It prints uppercase letters, but case doesn’t matter when you compare.</p>
+      <pre class="cmd"><button class="copy" type="button" data-copy="#cmd-hash-win" aria-label="Copy the checksum command for Windows">Copy</button><code id="cmd-hash-win">Get-FileHash "$HOME\Downloads\<wbr><span class="nw"><span data-name="win-x64-nsis">Tether-0.6.1-win-x64-setup.exe</span>"</span> <span class="nw">-Algorithm SHA256</span></code></pre>
+      <p><strong>Linux:</strong> in a terminal, run</p>
+      <pre class="cmd"><button class="copy" type="button" data-copy="#cmd-hash-linux" aria-label="Copy the checksum command for Linux">Copy</button><code id="cmd-hash-linux">sha256sum ~/Downloads/<wbr><span class="nw" data-name="linux-x64-deb">Tether-0.6.1-linux-amd64.deb</span></code></pre>
+      <ul class="hashes" data-hashes aria-label="Size and SHA-256 of each file"></ul>
+      <p class="note" data-hashes-missing hidden>Checksums for this version haven’t been published yet. Check back soon.</p>
+      <noscript><p class="note">Turn on JavaScript to list each file’s size and SHA-256, or see them on <a href="https://github.com/joyce1998/Tether/releases/latest">GitHub’s releases page</a>.</p></noscript>
+
+      <h2 id="whats-new">What’s new in 0.6.1</h2>
+      <ul>
+        <li>Programs keep running (Mac): when you update Tether, programs in your terminals carry on. Tether picks them up when it reopens, including the output you missed. When you quit, choose “Quit and Keep Running” or “Stop All and Quit”. Programs still stop this one time, when you update from an older version to 0.6.1. The first time you use a terminal in Documents, Desktop or Downloads after this update, macOS asks whether “Tether Terminals” can access the folder. Click Allow; later updates won’t ask again.</li>
+        <li>Clickable paths and links: hold ⌘ (Ctrl on Windows and Linux) and click a file path in a terminal to preview it, even if the path wraps over several lines. Click a web address to open it in your browser, including links in Claude Code.</li>
+        <li>Open in other apps (on a computer): when you preview a file, choose which app to open it with at the top right. Tether remembers your choice for each file type. Right-click a file or a path in a terminal to open it, copy its path or show it in Finder. Previews update when another program changes the file.</li>
+        <li>Styles and fonts: five styles (Native, Obsidian, Gilt, Celadon and Mono), each in light and dark, with matching terminal colors. You can choose the terminal font. Chinese text is no longer widely spaced or cut off at the right edge.</li>
+        <li>View changes: when a terminal is in a Git repository, see uncommitted changes and the last commit file by file, line by line. You can also open them from the prompt when an AI assistant is waiting for you.</li>
+        <li>Copy and paste: copy a file or folder, then paste to insert its path. In an SSH terminal, it’s uploaded to that host first. Commands hidden in pasted text don’t run on their own. “Copy Last Command’s Output” saves you from selecting it.</li>
+        <li>Alerts: success, failure and questions have their own icons and colors, and several alerts stack together. You can turn on a sound in Settings.</li>
+        <li>Phone: you can require your face or fingerprint to open Tether (needs the HTTPS address), and each terminal keeps its own unsent text.</li>
+      </ul>
+      <p><a class="more" href="docs.html#changelog">Earlier versions</a></p>
+
+      <h2 id="update">Update to a new version</h2>
+      <p>Starting with 0.5.1, Tether checks for updates itself. When a new version is out, it tells you once. In Settings, click Update in the new version’s row: Tether downloads it, checks its signature and SHA-256, installs it, and reopens. On a Mac, starting with 0.6.1, programs in your terminals keep running during the update. On Windows and Linux, they stop, and your terminals come back in their folders with their earlier output. If any terminals are open, Tether asks first. Read more in the <a href="docs.html#update">docs</a>.</p>
+      <ul>
+        <li><strong>Mac:</strong> Tether needs to be in the Applications folder to update itself.</li>
+        <li><strong>Windows:</strong> the new version installs in the background, and Tether reopens when it’s done.</li>
+        <li><strong>Linux AppImage:</strong> Tether replaces the file in place, so keep it in a folder you can write to.</li>
+        <li><strong>Linux .deb:</strong> Tether can’t replace files in system folders. When a new version is out, it tells you; click Go to Download to come back to this page, quit Tether, download the new .deb, and run <code class="long">sudo apt install ./file-name</code> again.</li>
+      </ul>
+      <p>If you’re still on 0.5.0, update by hand this once, using the steps below. After that, you won’t need to.</p>
+
+      <h3 id="update-manual">Update from 0.5.0 by hand</h3>
+      <ol>
+        <li>In the menu bar panel, click Quit Tether, then click Quit to confirm. Tether saves all your terminals before it quits.</li>
+        <li>Download the new DMG, open it, and drag Tether to Applications. When asked about an item with the same name, choose Replace.</li>
+        <li>Open the new version. It was downloaded from the internet too, so the first time you open it, allow it once in Privacy &amp; Security.</li>
+      </ol>
+      <p>Paired phones and all settings are stored in <code>~/.tether</code>, so updating doesn’t affect them and your phone doesn’t need to pair again. Terminals come back with their names, in their folders, with their earlier output; programs that were running stop.</p>
+      <p>The interface on your phone is a web page served by your computer. After updating, close Tether on your phone and open it again to get the new version’s interface.</p>
+
+      <h2 id="uninstall">Uninstall</h2>
+      <p>First turn off Open at Login (in the menu bar panel, the notification area panel, or the tray menu), then quit Tether.</p>
+
+      <h3>Mac</h3>
+      <ol>
+        <li>Drag Tether from Applications to the Trash.</li>
+        <li>To delete its data as well, run this line in Terminal. It deletes your paired devices, settings, and saved terminals.
+          <pre class="cmd"><button class="copy" type="button" data-copy="#cmd-rm-mac" aria-label="Copy the command that deletes Tether’s data on Mac">Copy</button><code id="cmd-rm-mac">rm -rf ~/.tether ~/Library<wbr>/"Application Support"<wbr>/Tether ~/Library<wbr>/Caches<wbr>/Tether ~/Library<wbr>/Preferences<wbr>/app.tether.mac.plist</code></pre>
+        </li>
+      </ol>
+      <p class="note">If you deleted the app before turning off Open at Login, remove Tether in System Settings &gt; General &gt; Login Items &amp; Extensions (called Login Items on macOS 13 and 14); on macOS 12, it’s in System Preferences &gt; Users &amp; Groups &gt; Login Items.</p>
+
+      <h3>Windows</h3>
+      <ol>
+        <li>Open Settings &gt; Apps &gt; Installed apps, find Tether, and click … &gt; Uninstall. On Windows 10, open Settings &gt; Apps &gt; Apps &amp; features, click Tether, then click Uninstall.</li>
+        <li>To delete its data as well, run this line in PowerShell.
+          <pre class="cmd"><button class="copy" type="button" data-copy="#cmd-rm-win" aria-label="Copy the command that deletes Tether’s data on Windows">Copy</button><code id="cmd-rm-win">Remove-Item -Recurse -Force "$HOME\.tether", "$env:APPDATA\Tether", <span class="nw">"$env:LOCALAPPDATA\tether-updater"</span> <span class="nw">-ErrorAction SilentlyContinue</span></code></pre>
+        </li>
+      </ol>
+      <p class="note">If Tether still tries to start when you sign in after uninstalling, turn it off in Settings &gt; Apps &gt; Startup.</p>
+
+      <h3>Linux</h3>
+      <ol>
+        <li>.deb: run <code>sudo apt remove tether</code>. AppImage: delete the file.</li>
+        <li>To delete its data as well, run this line in a terminal.
+          <pre class="cmd"><button class="copy" type="button" data-copy="#cmd-rm-linux" aria-label="Copy the command that deletes Tether’s data on Linux">Copy</button><code id="cmd-rm-linux">rm -rf ~/.tether ~/.config/<wbr>Tether <span class="nw">~/.cache/tether-updater</span> ~/.config/<wbr>autostart/<wbr>tether.desktop</code></pre>
+        </li>
+      </ol>
+
+      <p>Finally, remove Tether’s icon from your phone’s Home Screen. Photos and files sent from your phone are in the Tether folder inside your Downloads folder. They’re your files, so the commands above leave them alone.</p>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <ul class="footer-links">
+        <li><a href="index.html">Overview</a></li>
+        <li><a href="docs.html">Documentation</a></li>
+        <li><a href="download.html">Download</a></li>
+        <li><a href="docs.html#changelog">Release Notes</a></li>
+      </ul>
+      <p>Tether <span data-rel="version">0.6.1</span>. Computers: macOS 12 or later, Windows 10 or 11, 64-bit Linux. Phones: Safari on iPhone or Chrome on Android.</p>
+      <div class="footer-end">
+        <p>Copyright © 2026 Tether</p>
+        <nav class="footer-lang" aria-label="Language">
+          <ul>
+            <li><a href="../en/download.html" hreflang="en" lang="en" data-lang="en" aria-current="page">English</a></li>
+            <li><a href="../download.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh-CN">简体中文</a></li>
+            <li><a href="../es/download.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+            <li><a href="../de/download.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+            <li><a href="../ja/download.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+            <li><a href="../fr/download.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/release.js"></script>
+  <script src="../assets/site.js"></script>
+</body>
+</html>

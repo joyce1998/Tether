@@ -6,6 +6,13 @@
   <title>使用文档 · Tether</title>
   <meta name="description" content="Tether 的使用文档：在 Mac、Windows、Linux 上安装，连接手机，出门在外和锁屏推送，分屏，提醒与一键回复，AI 助手，快捷键，设置，更新，安全设计和数据存放的位置。">
   <link rel="canonical" href="https://joyce1998.github.io/Tether/docs.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://joyce1998.github.io/Tether/docs.html">
+  <link rel="alternate" hreflang="en" href="https://joyce1998.github.io/Tether/en/docs.html">
+  <link rel="alternate" hreflang="es" href="https://joyce1998.github.io/Tether/es/docs.html">
+  <link rel="alternate" hreflang="de" href="https://joyce1998.github.io/Tether/de/docs.html">
+  <link rel="alternate" hreflang="ja" href="https://joyce1998.github.io/Tether/ja/docs.html">
+  <link rel="alternate" hreflang="fr" href="https://joyce1998.github.io/Tether/fr/docs.html">
+  <link rel="alternate" hreflang="x-default" href="https://joyce1998.github.io/Tether/en/docs.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Tether">
   <meta property="og:title" content="使用文档 · Tether">
@@ -42,7 +49,7 @@
   <main id="main" class="docs">
     <header class="page-head">
       <h1>使用文档</h1>
-      <p>适用于 Tether 0.5.1 的 Mac、Windows 和 Linux 版。从安装、连接手机，到提醒、快捷键、更新和数据存放的位置，都在这一页。</p>
+      <p>适用于 Tether 0.6.1 的 Mac、Windows 和 Linux 版。从安装、连接手机，到提醒、快捷键、更新和数据存放的位置，都在这一页。</p>
     </header>
 
     <nav class="toc" data-toc aria-label="本页目录">
@@ -54,6 +61,10 @@
         <li><a href="#pairing">连接手机</a></li>
         <li><a href="#tailscale">出门在外</a></li>
         <li><a href="#daily">日常使用</a></li>
+        <li><a href="#ssh">SSH 主机</a></li>
+        <li><a href="#files">文件和远程文件</a></li>
+        <li><a href="#forward">端口转发</a></li>
+        <li><a href="#snippets">命令片段</a></li>
         <li><a href="#split">分屏</a></li>
         <li><a href="#alerts">提醒与一键回复</a></li>
         <li><a href="#ai">AI 助手</a></li>
@@ -104,7 +115,7 @@
 
       <h3 id="install-linux">Linux</h3>
       <ul>
-        <li><strong>Ubuntu、Debian：</strong>下载 .deb，在终端里运行 <code class="long">sudo apt install <span class="nw">./<span data-name="linux-x64-deb">Tether-0.5.1-linux-amd64.deb</span></span></code>，然后在应用菜单里打开 Tether，或者运行 <code>tether</code>。</li>
+        <li><strong>Ubuntu、Debian：</strong>下载 .deb，在终端里运行 <code class="long">sudo apt install <span class="nw">./<span data-name="linux-x64-deb">Tether-0.6.1-linux-amd64.deb</span></span></code>，然后在应用菜单里打开 Tether，或者运行 <code>tether</code>。</li>
         <li><strong>其他发行版：</strong>下载 AppImage，加上运行权限（<code>chmod +x</code>），再打开。</li>
       </ul>
       <p>GNOME 要装托盘扩展才能看到 Tether 的图标（Ubuntu 已经带了），见<a href="#faq-linux-tray">常见问题</a>。开着防火墙的话，要放行 7420 端口。<a href="download.html#install-linux">完整步骤</a></p>
@@ -182,7 +193,7 @@
       <p>按 <kbd data-pc="Ctrl+Shift+\">⇧⌘\</kbd>，或者点工具栏上的概览按钮，所有终端以实时缩略图平铺，每个缩略图上写着名字、目录和状态。点一下放大，再按一次缩回概览。等你回答的终端，回答按钮就在缩略图下面。也可以用方向键在缩略图之间移动，按回车放大。</p>
 
       <h3>查找</h3>
-      <p><kbd data-pc="Ctrl+Shift+F">⌘F</kbd> 在终端输出里查找，所有匹配都会标出来，并显示第几个、共几个。<kbd data-pc="Ctrl+Shift+G">⌘G</kbd> 和 <kbd data-pc="Ctrl+Shift+H">⇧⌘G</kbd> 跳到下一个、上一个，在查找框里按回车、Shift+回车也一样（Windows 和 Linux 上还可以按 F3、Shift+F3），<kbd>Esc</kbd> 关闭。先选中一段文字再按 <kbd data-pc="Ctrl+Shift+F">⌘F</kbd>，会直接查它。查找时有新的输出进来，也会停在当前的匹配上。手机上在「⋯」菜单里选「在终端中查找」。</p>
+      <p><kbd data-pc="Ctrl+Shift+F">⌘F</kbd> 在终端输出里查找，所有匹配都会标出来，并显示第几个、共几个。<kbd data-pc="Ctrl+Shift+G">⌘G</kbd> 和 <kbd data-pc="Ctrl+Shift+H">⇧⌘G</kbd> 跳到下一个、上一个，在查找框里按回车、Shift+回车也一样（Windows 和 Linux 上还可以按 F3、Shift+F3），<kbd>Esc</kbd> 关闭。先选中一段文字再按 <kbd data-pc="Ctrl+Shift+F">⌘F</kbd>，会直接查它。查找时有新的输出进来，也会停在当前的匹配上。手机上在「⋯」菜单里选「在终端中查找」。在宽屏上，侧栏的搜索框可以按名字、目录、命令和输出筛选终端。</p>
 
       <h3>历史联想</h3>
       <p>在提示符后打字时，光标后面会出现灰色的补全，按 <kbd>→</kbd> 接受。打了两个字以上，下面还会列出匹配的历史命令：<kbd>↓</kbd> 选择，回车填入，<kbd>Esc</kbd> 收起。手机上，联想显示在键盘上方，点一下填进输入框。</p>
@@ -207,13 +218,13 @@
         <li><kbd data-pc="Ctrl+Shift+X">⇧⌘C</kbd> 把终端里的文字放进一个窗口，可以随便选，也可以「复制全部」。手机上在「⋯」菜单里选「复制文本」，长按选择。</li>
         <li><kbd data-pc="Ctrl+Shift+K">⌘K</kbd> 清屏。在终端里点右键，有拷贝（Windows 和 Linux 上叫「复制」）、粘贴、全选、清屏和「复制终端文本…」。</li>
         <li><kbd data-pc="Ctrl+=">⌘=</kbd> 放大字号，<kbd data-pc="Ctrl+-">⌘-</kbd> 缩小，<kbd data-pc="Ctrl+0">⌘0</kbd> 恢复默认。</li>
-        <li>按住 <kbd data-pc="Ctrl">⌘</kbd> 点终端里的网址，用浏览器打开。</li>
+        <li>点终端里的网址，用浏览器打开。按住 <kbd data-pc="Ctrl">⌘</kbd> 点文件路径，在文件面板里预览；没写 https:// 的网址也是按住 <kbd data-pc="Ctrl">⌘</kbd> 点。</li>
       </ul>
 
       <h3 id="quit">关掉窗口和退出</h3>
       <p>关掉主窗口，终端照常运行，Tether 留在菜单栏（Windows 上是通知区域，Linux 上是系统托盘）里，手机照样能连。在 Windows 和 Linux 上第一次关掉窗口时，Tether 会发一条通知，告诉你图标在哪里。</p>
       <p>要真正退出，按 <kbd data-pc="Ctrl+Shift+Q">⌘Q</kbd>，或者在 Tether 图标的面板或菜单里点「退出 Tether」。有终端开着时会先问你；关机、重启、注销时不会问，Tether 存好终端就退出。</p>
-      <p>下次打开时，终端按原来的名字回到原来的目录，之前的输出也在（每个终端最近约一千行）。Windows 上之前的输出在新的提示符上面，往上滚一下就能看到。退出时还在运行的程序不会恢复，要你重新运行。不需要这个功能的话，在「设置」→「重新打开时恢复终端」里关掉，已经存下的内容会一起删除。</p>
+      <p>下次打开时，终端按原来的名字回到原来的目录，之前的输出也在（每个终端最近约一千行）。Windows 上之前的输出在新的提示符上面，往上滚一下就能看到。在 Mac 上，从 0.6.1 开始，退出时可以选「退出，程序继续运行」，下次打开会接上，程序不中断；选「全部停止并退出」，或者电脑重启过，程序就停了，要你重新运行。Windows 和 Linux 上，退出时还在运行的程序会停止。不需要这个功能的话，在「设置」→「重新打开时恢复终端」里关掉，已经存下的内容会一起删除。</p>
 
       <h3 id="menubar">菜单栏、通知区域和系统托盘</h3>
       <p>Tether 的图标在 Mac 的菜单栏里、Windows 任务栏右下角的通知区域里、Linux 的系统托盘里。</p>
@@ -228,6 +239,46 @@
         <li><strong>防止休眠：</strong>默认打开。电脑不会因为闲置而睡眠，屏幕照常可以关。</li>
         <li><strong>登录时自动启动：</strong>开机登录后，Tether 只在后台运行，不弹出窗口。</li>
       </ul>
+
+      <!-- SSH 主机 -->
+      <h2 id="ssh">SSH 主机</h2>
+      <p>Tether 可以像管理本机终端一样管理 SSH 连接。连接用的是电脑上自带的 OpenSSH，从电脑发起：手机锁屏、断网都不影响，电脑上和手机上看的是同一个终端。</p>
+      <ul>
+        <li><strong>读取配置和添加主机：</strong>自动读取 <code>~/.ssh/config</code>（包括 <code>Include</code> 和跳板机）。在侧栏的「SSH 主机」里可以添加主机（地址、用户、端口、密钥文件、跳板机、连接后执行的命令）；手机上点右上角的 +，选「连接 SSH 主机…」。超过 5 台主机时，菜单上方有搜索框，可以按名字、用户名、地址或端口筛选；主机列表加载失败时可以重试。</li>
+        <li><strong>第一次连接：</strong>会显示主机指纹，按钮是「信任并连接」。在等密码时，手机的输入框切成密码模式，不显示、也不进历史和联想。同一台主机的第二个终端会复用已有的连接，不用再输一遍密码（macOS、Linux）。</li>
+        <li><strong>断开和重连：</strong>连接断了，终端不会消失，会显示「连接已断开」并推送提醒你。按回车或点「重新连接」再连，回到断开前远程所在的目录；分屏里的终端可以直接在那一格里重连。勾选「保持会话」的主机连上后进入 tmux，重连回到原来的屏幕。重启 Tether 后，SSH 终端恢复成「已断开」，不会自动连接。</li>
+        <li><strong>认出手动 ssh：</strong>在终端里自己输入的 <code>ssh user@host</code>、<code>mosh</code> 也会认出来，列表里显示连到哪；远程报告的目录不会被当成这台电脑的目录。</li>
+        <li><strong>Mosh：</strong>在主机的选项里打开「用 Mosh 连接」，网络切换、电脑休眠后会自动接上。需要电脑和服务器上都装了 mosh（Mac 上 <code>brew install mosh</code>）。</li>
+        <li><strong>记住密码：</strong>默认不记。在主机详情里填了密码，或者登录时在提示条、文件浏览和端口转发的登录框里打开「记住密码」，登录成功后才记；以后登录这台主机时自动填上。可以随时在主机详情里删除。记住的密码留在电脑上，不发给手机。</li>
+        <li><strong>SSH 密钥：</strong>在主机列表底部（电脑上是侧栏「SSH 主机」旁的钥匙按钮）可以查看 <code>~/.ssh</code> 里的密钥和公钥、生成新的 Ed25519 密钥（可以设密码）、把公钥装到主机上（像 ssh-copy-id）、移到废纸篓。私钥不会离开电脑。</li>
+      </ul>
+
+      <!-- 文件和远程文件 -->
+      <h2 id="files">文件和远程文件</h2>
+      <p>文件面板可以浏览、预览和传输电脑上的文件；连着 SSH 主机时，也能直接浏览那台主机上的文件，电脑宽屏上还能左右双栏互传。</p>
+      <ul>
+        <li><strong>打开文件面板：</strong>手机上点输入栏的回形针（或终端的 ⋯ 菜单），从当前终端的目录开始；电脑窗口里点工具栏的文件夹按钮，在终端右边打开，拖左边缘可以调宽度。SSH 终端里打开的是远程主机上的文件，从远程当前的目录开始。</li>
+        <li><strong>预览：</strong>代码有行号和语法高亮，点行号可以选中几行；Markdown 可以在渲染和源码之间切换；图片可以双指缩放；PDF 一页一页显示（有密码的 PDF 输入密码打开）；音频和视频直接播放；Mac 上的 Office、Keynote、设计稿这类文件显示 Quick Look 预览图。预览的内容只在内存里，不进浏览器缓存。</li>
+        <li><strong>用别的应用打开（电脑上）：</strong>预览文件时，右上角可以选用哪个应用打开，Tether 会按文件类型记住。文件列表和终端里的路径，右键就能打开、复制路径，或在访达里显示。文件被别的程序改了，预览自己更新。</li>
+        <li><strong>加入终端：</strong>预览里点「加入终端」，按终端里在跑什么给出几种写法：Claude Code 等 AI 助手里是 <code>@路径</code>，shell 里是加好引号的相对路径或打开命令，终端空闲时还可以 <code>cd</code>。只放进输入框，不会按回车；SSH 终端里填的是远程的路径。</li>
+        <li><strong>管理文件：</strong>文件夹的 ⋯ 菜单里可以上传文件、上传文件夹、新建文件夹；长按（电脑上右键）一个文件可以重命名、删除。从访达（资源管理器）把文件夹拖进文件面板，会保留子文件夹结构一起上传；上传和复制都显示进度，可以随时取消。重名时自动改名，不会覆盖。电脑上的文件删除时移到废纸篓，可以放回原处；远程主机没有废纸篓，删除前会说明不能恢复。</li>
+        <li><strong>双栏传输：</strong>浏览 SSH 主机或其他电脑的文件时，点标题栏的双栏按钮：左边是这台电脑，右边是远程。两栏之间可以拖动文件或文件夹，也可以在右键菜单里选「复制到」，重名时自动改名。</li>
+        <li><strong>其他电脑：</strong>在「其他电脑」那台电脑的窗口里配对过它以后，侧栏里那台电脑旁的文件夹按钮（右键菜单里的「浏览文件」）可以在当前窗口的文件面板里直接查看、预览和上传那台电脑上的文件，不用再开一个窗口。</li>
+      </ul>
+
+      <!-- 端口转发 -->
+      <h2 id="forward">端口转发</h2>
+      <p>在主机详情、侧栏 SSH 主机的右键菜单或 SSH 终端的 ⋯ 菜单里打开「端口转发」：</p>
+      <ul>
+        <li><strong>本地：</strong>在电脑上用 <code>localhost:端口</code> 打开远程服务器上的服务，比如远程的开发服务器。</li>
+        <li><strong>远程：</strong>让服务器能访问这台电脑上的服务。</li>
+        <li><strong>SOCKS 代理：</strong>经这台主机转发浏览器的流量。</li>
+      </ul>
+      <p>转发借用这台主机的连接，不用再登录；打开「同一网络里的设备也能访问」后，手机可以直接点「打开」。规则会保存，重启 Tether 后要再打开一次。Windows 自带的 OpenSSH 不支持连接复用，暂时不能用端口转发。</p>
+
+      <!-- 命令片段 -->
+      <h2 id="snippets">命令片段</h2>
+      <p>常用的命令可以存成片段（终端的 ⋯ 菜单 →「命令片段」）：点一下填进终端，点「运行」直接执行；可以写多行。打字时片段也会出现在输入联想里，排在历史命令前面。片段存在电脑上，所有设备共用。</p>
 
       <!-- 分屏 -->
       <h2 id="split">分屏</h2>
@@ -426,7 +477,7 @@
       <ul>
         <li><strong>重新打开时恢复终端：</strong>默认打开。</li>
         <li><strong>允许手机访问：</strong>和 Tether 图标的面板、菜单里的开关是同一个。</li>
-        <li><strong>手机访问地址：</strong>留空时自动用局域网和 Tailscale 地址。填了以后，配对窗口里会多一个用这个地址的「自定义地址」。</li>
+        <li><strong>手机访问地址：</strong>留空时自动用局域网和 Tailscale 地址。填了以后，配对窗口里会多一个用这个地址的标签：https 开头的地址显示为「HTTPS 地址」，其他的显示为「手机访问地址」。</li>
         <li><strong>出门在外也能用：</strong>打开<a href="#tailscale">出门在外</a>的向导。</li>
         <li><strong>新终端使用：</strong>只在 Windows 上有。默认「自动」：装了 PowerShell 7 就用它，没有就用系统自带的 Windows PowerShell；也可以选「PowerShell 7」「Windows PowerShell」或「命令提示符」（cmd）。只影响之后新开的终端。</li>
         <li><strong>版本和更新：</strong>Tether 的版本、「自动检查更新」开关，以及检查和安装更新的按钮，见<a href="#update">更新</a>。</li>
@@ -457,15 +508,16 @@
       <ol>
         <li>打开「设置」，在「有新版本 x.y.z」那一行点「更新」。点那条通知，或者在 Tether 图标的菜单里选「更新到 x.y.z…」，都会打开这一行。</li>
         <li>Tether 下载新版本，设置里显示下载进度。下载好以后核对签名和 SHA-256，对不上就不装，并告诉你哪里不对。</li>
-        <li>有终端开着时，Tether 会先问你：「更新 Tether 会关闭 N 个终端」。点「更新并重新打开」继续；点「取消」就先不更新，下次再点会直接用已经下好的文件。</li>
+        <li>有终端开着时，Tether 会先问你，并写明终端里的程序会不会停。点「更新并重新打开」继续；点「取消」就先不更新，下次再点会直接用已经下好的文件。</li>
         <li>Tether 存好所有终端，退出，换上新版本，再自己打开，提示「已更新到 x.y.z」。</li>
       </ol>
-      <p>终端会按原来的名字回到原来的目录，之前的输出也在；正在运行的程序会停止，要你重新运行，所以最好等手头的命令跑完再更新。关掉了「重新打开时恢复终端」的话，更新后终端不会回来，确认框里也会写明。</p>
+      <p>在 Mac 上，从 0.6.1 开始，更新时终端里的程序照常运行，Tether 重新打开后自动接上（从更早的版本升级到 0.6.1 的那一次，程序仍然会停止）。Windows 和 Linux 上，终端会按原来的名字回到原来的目录，之前的输出也在，但正在运行的程序会停止，所以最好等手头的命令跑完再更新。关掉了「重新打开时恢复终端」的话，更新后终端不会回来，确认框里也会写明。</p>
       <p>更新时手机会断开，Tether 重新打开后几秒内自己连回来，配对不受影响。手机上的界面是电脑提供的网页，在手机上把 Tether 关掉再打开一次，就是新版本的界面。</p>
 
       <h3>各系统上的区别</h3>
       <ul>
         <li><strong>Mac：</strong>Tether 要在「应用程序」文件夹里才能自己更新。从磁盘映像或「下载」文件夹里直接打开的，会提示你先把它拖进「应用程序」。更新以后不用再到「隐私与安全性」里放行，但 macOS 可能会再问一次是否允许 Tether 访问本地网络，点「允许」。</li>
+        <li id="mac-folders"><strong>Mac 的文件夹权限：</strong>从 0.6.1 开始，终端里的程序由「Tether Terminals」运行，这样更新或退出 Tether 时它们不会丢掉文件夹权限。第一次在「文稿」「桌面」「下载」里用终端时，macOS 会问是否允许「Tether Terminals」访问，点「允许」；没点之前，这个终端和其他终端里读这些文件夹的程序都会一直等着；弹窗有时会被别的窗口挡住。点错了，到「系统设置」→「隐私与安全性」→「文件与文件夹」里打开。</li>
         <li><strong>Windows：</strong>新版本在后台安装，不会弹出安装窗口，装好后 Tether 自己打开。</li>
         <li><strong>Linux AppImage：</strong>Tether 把新版本下载到 AppImage 所在的文件夹，直接替换原来的文件。这个文件夹要是你自己能写入的。</li>
         <li><strong>Linux .deb：</strong>.deb 装在系统目录里，Tether 没法自己替换。有新版本时一样会提醒你，按钮是「前往下载」：先退出 Tether，下载新的 .deb，再运行一次 <code class="long">sudo apt install ./文件名</code>，然后打开 Tether。配置和终端都会保留。</li>
@@ -535,7 +587,7 @@
         <p>不能。电脑睡着了，手机就连不上。「防止休眠」只阻止闲置睡眠，合上盖子还是会睡，除非接着外接显示器、在合盖模式下用。有的 Windows 笔记本用的是「新式待机」，屏幕关掉以后也可能进入睡眠，这时手机会断开。</p>
 
         <h3>退出 Tether 之后，终端里的程序呢</h3>
-        <p>会停止。重新打开时，终端回到原来的目录，名字和最近的输出也在，程序要你重新启动。只是关掉窗口的话，什么都不会停。</p>
+        <p>在 Mac 上由你选：「退出，程序继续运行」会让它们在后台接着跑，下次打开 Tether 时接上；「全部停止并退出」会停掉它们。电脑重启后，程序都会停止。Windows 和 Linux 上，退出后程序会停止；重新打开时，终端回到原来的目录，名字和最近的输出也在，程序要你重新启动。只是关掉窗口的话，什么都不会停。</p>
 
         <h3>提示端口 7420 被占用或者不能用</h3>
         <p>多半是已经有一个 Tether 在运行，比如在终端里用命令行启动的那个，先把它关掉，再打开 App。如果是别的程序占了 7420，可以把数据目录里 <code>config.json</code> 的 <code>"port"</code> 改成别的数字再打开 Tether，手机要用新地址重新配对。</p>
@@ -590,6 +642,28 @@
       <!-- 更新日志 -->
       <h2 id="changelog">更新日志</h2>
       <div class="changes">
+        <h3>0.6.1<span data-rel="date" data-rel-show="date" data-if-version="0.6.1" hidden></span></h3>
+        <ul>
+          <li>更新、退出时不中断（Mac）：更新 Tether 时，终端里的程序照常运行，重新打开后自动接上，这期间的输出也会补上。退出时可以选「退出，程序继续运行」或「全部停止并退出」。从旧版本升级到 0.6.1 的这一次，程序仍然会停止。升级后第一次在「文稿」「桌面」「下载」里用终端时，macOS 会问是否允许「Tether Terminals」访问，点「允许」，以后更新不会再问。</li>
+          <li>点开路径和网址：按住 ⌘（Windows、Linux 上是 Ctrl）点终端里的文件路径就能预览，太长折成几行的、紧挨着中文的也认得。网址点一下就用浏览器打开，包括 Claude Code 里的链接。</li>
+          <li>用别的应用打开（电脑上）：预览文件时，右上角可以选用哪个应用打开，Tether 会按文件类型记住。文件列表和终端里的路径，右键就能打开、复制路径，或在访达里显示。文件被别的程序改了，预览自己更新。</li>
+          <li>界面风格和字体：原生、曜石、鎏金、青瓷、墨白五种风格，都有浅色和深色，终端配色一起换。终端字体可以自己选；汉字之间不再空一截，右边的字不再被切掉一半。</li>
+          <li>查看改动：终端在 Git 仓库里时，可以按文件逐行看未提交的改动和最近一次提交。AI 助手等你回答时，提示条上也能直接看。</li>
+          <li>粘贴和复制：复制文件或文件夹后直接粘贴，就填入路径；在 SSH 终端里会先传到那台主机。粘贴内容里藏着的命令不会自己执行。「复制上一条命令的输出」不用再拖选。</li>
+          <li>提醒：成功、失败、等你回答用不同的图标和颜色，几条提醒会叠在一起；提示音可以在设置里打开。</li>
+          <li>手机：可以要求打开时验证面容或指纹（要用 HTTPS 地址）；没发出去的内容，每个终端各自留着。</li>
+        </ul>
+
+        <h3>0.6.0<span data-rel="date" data-rel-show="date" data-if-version="0.6.0" hidden></span></h3>
+        <ul>
+          <li>SSH 主机：自动读取 <code>~/.ssh/config</code>（包括 Include 和跳板机），也可以在 Tether 里添加主机；第一次连接显示主机指纹，断线后按回车或点「重新连接」回到原来的目录，可以勾选「保持会话」用 tmux 保留屏幕，支持 Mosh、记住密码和 SSH 密钥管理。</li>
+          <li>远程文件（SFTP）和双栏互传：在 SSH 终端里浏览远程文件，预览、上传、下载、改名、删除；电脑宽屏上左边本机、右边远程，可以拖动文件或选「复制到」，重名时自动改名。</li>
+          <li>文件面板：可以上传整个文件夹并保留子目录结构；「其他电脑」里的文件也能在当前窗口的文件面板查看、预览和上传。</li>
+          <li>端口转发（本地、远程和 SOCKS 代理）、命令片段（同时出现在输入联想里）、SSH 密钥管理。</li>
+          <li>认出手动输入的 <code>ssh</code>、<code>mosh</code>；SSH 主机菜单超过 5 台时有搜索框；宽屏可以搜索会话，分屏里的终端断线后可以直接在那一格里重连。</li>
+          <li>修复：端口转发启动中关不掉、SFTP 首次连接超时后一直等待、多台主机的命令历史互相覆盖、推送订阅没有超时、Windows 上更新取消后 Tether 不会自动回来、其他电脑列表定时刷新时焦点和滚动位置丢失等问题。</li>
+        </ul>
+
         <h3>0.5.1<span data-rel="date" data-rel-show="date" data-if-version="0.5.1" hidden></span></h3>
         <ul>
           <li>有了 Windows 版和 Linux 版。Windows 上默认用 PowerShell；快捷键是 Ctrl+Shift 加一个键，单按 Ctrl 的组合照常发给终端。</li>
@@ -634,8 +708,20 @@
         <li><a href="download.html">下载</a></li>
         <li><a href="docs.html#changelog">更新日志</a></li>
       </ul>
-      <p>Tether <span data-rel="version">0.5.1</span>。电脑：macOS 12 或更高版本、Windows 10 或 11、64 位 Linux；手机：iPhone 上的 Safari 或安卓手机上的 Chrome。</p>
-      <p>Copyright © 2026 Tether</p>
+      <p>Tether <span data-rel="version">0.6.1</span>。电脑：macOS 12 或更高版本、Windows 10 或 11、64 位 Linux；手机：iPhone 上的 Safari 或安卓手机上的 Chrome。</p>
+      <div class="footer-end">
+        <p>Copyright © 2026 Tether</p>
+        <nav class="footer-lang" aria-label="语言">
+          <ul>
+            <li><a href="en/docs.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+            <li><a href="docs.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh-CN" aria-current="page">简体中文</a></li>
+            <li><a href="es/docs.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+            <li><a href="de/docs.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+            <li><a href="ja/docs.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+            <li><a href="fr/docs.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+          </ul>
+        </nav>
+      </div>
     </div>
   </footer>
 

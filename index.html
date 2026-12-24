@@ -6,6 +6,13 @@
   <title>Tether：电脑上的终端，在手机上接着用</title>
   <meta name="description" content="Tether 装在你的 Mac、Windows 或 Linux 电脑上。终端照旧在电脑上运行，手机用浏览器打开就是同一个会话，输出实时同步。程序问你 (y/n)、Claude Code、Codex 等 AI 助手等你回话时，Tether 会提醒你。不用账号，数据端到端加密。">
   <link rel="canonical" href="https://joyce1998.github.io/Tether/">
+  <link rel="alternate" hreflang="zh-CN" href="https://joyce1998.github.io/Tether/">
+  <link rel="alternate" hreflang="en" href="https://joyce1998.github.io/Tether/en/">
+  <link rel="alternate" hreflang="es" href="https://joyce1998.github.io/Tether/es/">
+  <link rel="alternate" hreflang="de" href="https://joyce1998.github.io/Tether/de/">
+  <link rel="alternate" hreflang="ja" href="https://joyce1998.github.io/Tether/ja/">
+  <link rel="alternate" hreflang="fr" href="https://joyce1998.github.io/Tether/fr/">
+  <link rel="alternate" hreflang="x-default" href="https://joyce1998.github.io/Tether/en/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Tether">
   <meta property="og:title" content="Tether：电脑上的终端，在手机上接着用">
@@ -67,8 +74,8 @@
           </div>
           <p class="after-download pick-after" data-pick-after="mac" hidden>正在下载。Tether 没有经过 Apple 公证，第一次打开时 macOS 会拦一下，<a href="download.html#first-open">看看怎么放行</a>。</p>
           <p class="after-download pick-after" data-pick-after="windows" hidden>正在下载。安装程序没有代码签名，运行时 Windows 会显示「Windows 已保护你的电脑」：点「更多信息」，再点「仍要运行」。<a href="download.html#install-windows">完整步骤</a></p>
-          <p class="after-download pick-after" data-pick-after="deb" hidden>正在下载。下载好以后，在终端里进入下载文件夹，运行 <code class="long">sudo apt install ./<span data-fill-name>Tether-0.5.1-linux-amd64.deb</span></code>。<a href="download.html#install-linux">完整步骤</a></p>
-          <p class="after-download pick-after" data-pick-after="appimage" hidden>正在下载。下载好以后，先给它加上运行权限：<code class="long">chmod +x <span data-fill-name>Tether-0.5.1-linux-x86_64.AppImage</span></code>，再打开它。<a href="download.html#install-linux">完整步骤</a></p>
+          <p class="after-download pick-after" data-pick-after="deb" hidden>正在下载。下载好以后，在终端里进入下载文件夹，运行 <code class="long">sudo apt install ./<span data-fill-name>Tether-0.6.1-linux-amd64.deb</span></code>。<a href="download.html#install-linux">完整步骤</a></p>
+          <p class="after-download pick-after" data-pick-after="appimage" hidden>正在下载。下载好以后，先给它加上运行权限：<code class="long">chmod +x <span data-fill-name>Tether-0.6.1-linux-x86_64.AppImage</span></code>，再打开它。<a href="download.html#install-linux">完整步骤</a></p>
           <p class="pick-more"><a class="more" href="download.html">Intel 芯片、ARM64、AppImage 等其他版本</a><a class="more" href="docs.html">使用文档</a></p>
         </div>
         <p class="cta-note"><span class="nw">装在你平时用终端的那台电脑上。</span><span class="nw">手机不用装 App。</span></p>
@@ -180,7 +187,7 @@
       <div class="wrap-text statement">
         <h2 class="h2" id="restore-title">重启以后终端都还在。</h2>
         <p class="lead">装了新版本，或者电脑重启了，再打开 Tether 时，每个终端都按原来的名字回到原来的目录，之前的输出也还在。旧输出下面有一行「以上是 Tether 重启前的输出」，分得清哪些是之前的。</p>
-        <p>Tether 每 15 秒存一次，就算被强制关掉，最多丢最后十几秒的输出。正在运行的程序会停止，要你重新运行。只是关掉窗口的话，什么都不会停：Tether 留在菜单栏（Windows 上是通知区域，Linux 上是系统托盘）里，手机照样能连。</p>
+        <p>Tether 每 15 秒存一次，就算被强制关掉，最多丢最后十几秒的输出。Mac 上更新 Tether 时，终端里的程序不会停；退出时也可以让它们在后台继续运行。电脑重启后，程序要你重新运行；Windows 和 Linux 上，退出或更新后也是这样。只是关掉窗口的话，什么都不会停：Tether 留在菜单栏（Windows 上是通知区域，Linux 上是系统托盘）里，手机照样能连。</p>
       </div>
     </section>
 
@@ -219,6 +226,26 @@
           <h2 class="h2" id="more-title"><span class="nw">还有一些</span><span class="nw">顺手的地方。</span></h2>
         </div>
         <ul class="grid">
+          <li>
+            <h3>SSH 主机</h3>
+            <p>自动读取 <code>~/.ssh/config</code>，也可以在 Tether 里添加主机。第一次连接显示主机指纹；断线后按回车或点「重新连接」回到原来的目录，支持 tmux 保持会话、Mosh、记住密码和 SSH 密钥管理。</p>
+          </li>
+          <li>
+            <h3>远程文件和双栏互传</h3>
+            <p>SSH 主机上的文件也能预览、上传、下载、改名和删除。电脑宽屏上左边本机、右边远程，拖动文件或选「复制到」就能互传，重名自动改名，不会覆盖。</p>
+          </li>
+          <li>
+            <h3>端口转发</h3>
+            <p>本地、远程和 SOCKS 代理，借用这台主机的连接，不用重新登录。打开「同一网络里的设备也能访问」后，手机也能直接连。</p>
+          </li>
+          <li>
+            <h3>命令片段</h3>
+            <p>常用命令存成片段，点一下填进终端，「运行」直接执行；打字时也会出现在输入联想里，排在历史命令前面，所有设备共用。</p>
+          </li>
+          <li>
+            <h3>上传文件夹，其他电脑的文件</h3>
+            <p>把文件夹拖进文件面板，连同子目录一起上传；「其他电脑」上的文件也能在当前窗口直接浏览、预览和上传，不用再开一个窗口。</p>
+          </li>
           <li>
             <h3>查找</h3>
             <p><kbd data-pc="Ctrl+Shift+F">⌘F</kbd> 在输出里找，所有匹配都标出来，显示第几个、共几个。手机上也能查。</p>
@@ -264,7 +291,7 @@
       <div class="wrap">
         <img src="assets/icon/icon-512.png" width="96" height="96" alt="" loading="lazy">
         <h2 class="h2" id="get-title">下载 Tether</h2>
-        <p><span data-rel="version">0.5.1</span> 版<span data-rel-show="date" hidden>，<span data-rel="date"></span>发布</span>。<span class="nw">适用于 macOS 12 或更高版本、</span><span class="nw">Windows 10 和 11，</span><span class="nw">以及 64 位的 Linux。</span></p>
+        <p><span data-rel="version">0.6.1</span> 版<span data-rel-show="date" hidden>，<span data-rel="date"></span>发布</span>。<span class="nw">适用于 macOS 12 或更高版本、</span><span class="nw">Windows 10 和 11，</span><span class="nw">以及 64 位的 Linux。</span></p>
         <div class="pick" data-pick-group>
           <div class="pick-row" role="group" aria-label="选择电脑的系统，下载 Tether">
             <div class="pick-os">
@@ -282,8 +309,8 @@
           </div>
           <p class="after-download pick-after" data-pick-after="mac" hidden>正在下载。Tether 没有经过 Apple 公证，第一次打开时 macOS 会拦一下，<a href="download.html#first-open">看看怎么放行</a>。</p>
           <p class="after-download pick-after" data-pick-after="windows" hidden>正在下载。安装程序没有代码签名，运行时 Windows 会显示「Windows 已保护你的电脑」：点「更多信息」，再点「仍要运行」。<a href="download.html#install-windows">完整步骤</a></p>
-          <p class="after-download pick-after" data-pick-after="deb" hidden>正在下载。下载好以后，在终端里进入下载文件夹，运行 <code class="long">sudo apt install ./<span data-fill-name>Tether-0.5.1-linux-amd64.deb</span></code>。<a href="download.html#install-linux">完整步骤</a></p>
-          <p class="after-download pick-after" data-pick-after="appimage" hidden>正在下载。下载好以后，先给它加上运行权限：<code class="long">chmod +x <span data-fill-name>Tether-0.5.1-linux-x86_64.AppImage</span></code>，再打开它。<a href="download.html#install-linux">完整步骤</a></p>
+          <p class="after-download pick-after" data-pick-after="deb" hidden>正在下载。下载好以后，在终端里进入下载文件夹，运行 <code class="long">sudo apt install ./<span data-fill-name>Tether-0.6.1-linux-amd64.deb</span></code>。<a href="download.html#install-linux">完整步骤</a></p>
+          <p class="after-download pick-after" data-pick-after="appimage" hidden>正在下载。下载好以后，先给它加上运行权限：<code class="long">chmod +x <span data-fill-name>Tether-0.6.1-linux-x86_64.AppImage</span></code>，再打开它。<a href="download.html#install-linux">完整步骤</a></p>
           <p class="pick-more"><a class="more" href="download.html">Intel 芯片、ARM64、AppImage 等其他版本</a><a class="more" href="download.html#whats-new">这一版的新变化</a></p>
         </div>
       </div>
@@ -299,8 +326,20 @@
         <li><a href="download.html">下载</a></li>
         <li><a href="docs.html#changelog">更新日志</a></li>
       </ul>
-      <p>Tether <span data-rel="version">0.5.1</span>。电脑：macOS 12 或更高版本、Windows 10 或 11、64 位 Linux；手机：iPhone 上的 Safari 或安卓手机上的 Chrome。</p>
-      <p>Copyright © 2026 Tether</p>
+      <p>Tether <span data-rel="version">0.6.1</span>。电脑：macOS 12 或更高版本、Windows 10 或 11、64 位 Linux；手机：iPhone 上的 Safari 或安卓手机上的 Chrome。</p>
+      <div class="footer-end">
+        <p>Copyright © 2026 Tether</p>
+        <nav class="footer-lang" aria-label="语言">
+          <ul>
+            <li><a href="en/index.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+            <li><a href="index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh-CN" aria-current="page">简体中文</a></li>
+            <li><a href="es/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+            <li><a href="de/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+            <li><a href="ja/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+            <li><a href="fr/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+          </ul>
+        </nav>
+      </div>
     </div>
   </footer>
 

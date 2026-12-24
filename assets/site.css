@@ -43,7 +43,21 @@
   --w-wide: 1180px;
   --gutter: 22px;
   --nav-h: 52px;
+
+  /* 日文字体：Mac 是冬青黑体，Windows 是 Yu Gothic UI 和 Meiryo，Linux 是思源黑体的日文版 */
+  --font-ja: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Segoe UI Variable Text", "Segoe UI", "Yu Gothic UI", "Meiryo", system-ui, "Noto Sans", "Noto Sans CJK JP", "Noto Sans JP", "Helvetica Neue", sans-serif;
 }
+
+/* 日文页面：汉字要用日文的字形，所以换掉字体里的苹方和微软雅黑。
+   别的语言的页面里夹着的一小段中文、日文（页脚的语言列表、顶部的语言提示条）按它自己的语言选字体 */
+:root:lang(ja) {
+  --font: var(--font-ja);
+  --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Segoe UI Variable Display", "Segoe UI", "Yu Gothic UI", "Meiryo", system-ui, "Noto Sans", "Noto Sans CJK JP", "Noto Sans JP", "Helvetica Neue", sans-serif;
+}
+:not(:root)[lang="ja"] { font-family: var(--font-ja); }
+/* 日文正文按词组换行，不把一个词从中间拆开（Chrome 119 起支持；不支持的浏览器照常按字换行） */
+:root:lang(ja) body { word-break: auto-phrase; }
+:not(:root)[lang="zh-CN"] { font-family: "PingFang SC", "Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", var(--font); }
 
 /* 浅色（默认） */
 :root,
@@ -242,7 +256,7 @@ kbd { font-family: var(--font); font-size: 1em; white-space: nowrap; }
 .brand img { width: 24px; height: 24px; border-radius: 5.5px; box-shadow: 0 0 0 0.5px var(--icon-ring); }
 .nav-links { display: flex; align-items: center; gap: var(--sp-5); }
 /* 文字链接是灰色的；「下载」是蓝底白字的小按钮，任何状态下都保持白字 */
-.nav-links a:not(.btn) { font-size: var(--fs-small); color: var(--label-2); }
+.nav-links a:not(.btn) { font-size: var(--fs-small); color: var(--label-2); white-space: nowrap; }
 .nav-links a:not(.btn):hover { color: var(--label); text-decoration: none; }
 .nav-links a:not(.btn)[aria-current="page"] { color: var(--label); }
 
@@ -626,7 +640,11 @@ td { color: var(--label); }
 .prose .hashes li + li { margin-top: 0; }
 .hashes li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 0 var(--sp-3); padding-top: var(--sp-3); border-top: 1px solid var(--sep); }
 .hashes .file { font-size: var(--fs-small); color: var(--label-2); overflow-wrap: anywhere; }
-.hashes .copy { margin-right: -10px; }
+/* 「拷贝」的字和这一行的右边对齐：按钮右边不留内边距，不伸出这一行；悬停时右边那 10px 底色用阴影补上，
+   阴影不占地方，看起来和两边都有内边距一样。键盘聚焦时换回两边一样的内边距，焦点框才对称（负外边距抵掉多出的宽度，旁边的东西不动） */
+.hashes .copy { padding-right: 0; }
+.hashes .copy:hover { box-shadow: 10px 0 0 var(--fill); }
+.hashes .copy:focus-visible { padding-right: 10px; margin-right: -10px; box-shadow: none; }
 .hashes code { grid-column: 1 / -1; display: block; white-space: normal; font-size: 13px; line-height: 1.5; word-break: break-all; }
 
 .steps3 {
@@ -655,6 +673,65 @@ td { color: var(--label); }
 .footer-links { display: flex; flex-wrap: wrap; gap: var(--sp-2) var(--sp-5); list-style: none; font-size: var(--fs-fine); }
 .footer-links a { color: var(--label); }
 .footer p { margin-top: var(--sp-3); font-size: var(--fs-fine); line-height: 1.5; color: var(--label-2); }
+/* 最下面一行：左边是版权，右边是语言列表（每种语言写它自己的名字，当前的是深色）。窄屏时上下排 */
+.footer-end {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-2) var(--sp-6);
+  margin-top: var(--sp-4);
+  padding-top: var(--sp-3);
+  border-top: 1px solid var(--sep);
+}
+.footer .footer-end p { margin-top: 0; }
+.footer-lang ul { --lang-gap: var(--sp-4); display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--lang-gap); list-style: none; font-size: var(--fs-fine); line-height: 1.5; }
+.footer-lang ul::before {
+  content: "";
+  width: 13px;
+  height: 13px;
+  margin-inline-end: calc(var(--sp-2) - var(--lang-gap));
+  background: var(--label-2);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='1.2'%3E%3Ccircle cx='8' cy='8' r='6.9'/%3E%3Cellipse cx='8' cy='8' rx='2.9' ry='6.9'/%3E%3Cpath d='M1.1 8h13.8M2.2 4.4h11.6M2.2 11.6h11.6'/%3E%3C/svg%3E") no-repeat center / contain;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='1.2'%3E%3Ccircle cx='8' cy='8' r='6.9'/%3E%3Cellipse cx='8' cy='8' rx='2.9' ry='6.9'/%3E%3Cpath d='M1.1 8h13.8M2.2 4.4h11.6M2.2 11.6h11.6'/%3E%3C/svg%3E") no-repeat center / contain;
+}
+/* 链接上下留出空间：点按区域至少 24px 高 */
+.footer-lang a { display: inline-block; padding-block: 3px; color: var(--label-2); }
+.footer-lang a:hover { color: var(--label); }
+.footer-lang a[aria-current="page"] { color: var(--label); font-weight: 600; }
+
+/* ---------- 语言提示条 ---------- */
+/* 浏览器的语言和页面不同时，页面最上面的一条：用访客的语言说这一页还有那种语言的版本。由 site.js 加上 */
+.lang-banner { background: var(--bg-2); border-bottom: 1px solid var(--sep); }
+.lang-banner-in {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-2) var(--sp-4);
+  min-height: 52px;
+  padding: var(--sp-2) 40px;
+  text-align: center;
+}
+.lang-banner p { font-size: var(--fs-small); line-height: 1.4; color: var(--label); }
+.lang-banner-close {
+  position: absolute;
+  top: 50%;
+  right: -8px;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  margin-top: -18px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--label-2);
+  cursor: pointer;
+}
+.lang-banner-close:hover { background: var(--fill); color: var(--label); }
 
 /* ---------- 中屏 ---------- */
 @media (max-width: 1068px) {
@@ -788,11 +865,15 @@ td { color: var(--label); }
   .dl-jump { margin-top: var(--sp-7); gap: var(--sp-2) var(--sp-4); }
   .keys { font-size: 14px; }
   .cmd { font-size: 13px; }
+  /* 第三列要放得下 Ctrl+Shift+PageDown（表头是 13px，11em 约 143px）。多出的宽度从第一列来：
+     第一列的右边距减到 12px，每行能放的字数和原来一样 */
   .keys thead th:nth-child(2) { width: 5.8em; }
-  .keys thead th:nth-child(3) { width: 10.4em; }
+  .keys thead th:nth-child(3) { width: 11em; }
+  .keys th:first-child { padding-right: var(--sp-3); }
   .steps3 { grid-template-columns: minmax(0, 1fr); gap: var(--sp-4); }
   .nav-links { gap: var(--sp-4); }
   .brand { font-size: 17px; }
+  .footer-lang ul { --lang-gap: 10px; }
 }
 
 @media (max-width: 374px) {

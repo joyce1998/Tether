@@ -1,0 +1,731 @@
+<!doctype html>
+<html lang="ja" class="docs-page">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ドキュメント · Tether</title>
+  <meta name="description" content="Tether のドキュメントです。Mac、Windows、Linux へのインストール、スマートフォンの接続、リモートアクセスとロック画面の通知、分割表示、通知とワンタップの返答、Claude Code や Codex などの AI アシスタント、キーボードショートカット、設定、アップデート、セキュリティ、データの保存場所について説明しています。">
+  <link rel="canonical" href="https://joyce1998.github.io/Tether/ja/docs.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://joyce1998.github.io/Tether/docs.html">
+  <link rel="alternate" hreflang="en" href="https://joyce1998.github.io/Tether/en/docs.html">
+  <link rel="alternate" hreflang="es" href="https://joyce1998.github.io/Tether/es/docs.html">
+  <link rel="alternate" hreflang="de" href="https://joyce1998.github.io/Tether/de/docs.html">
+  <link rel="alternate" hreflang="ja" href="https://joyce1998.github.io/Tether/ja/docs.html">
+  <link rel="alternate" hreflang="fr" href="https://joyce1998.github.io/Tether/fr/docs.html">
+  <link rel="alternate" hreflang="x-default" href="https://joyce1998.github.io/Tether/en/docs.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tether">
+  <meta property="og:title" content="ドキュメント · Tether">
+  <meta property="og:description" content="Tether のドキュメントです。Mac、Windows、Linux へのインストール、スマートフォンの接続、リモートアクセスとロック画面の通知、分割表示、通知とワンタップの返答、Claude Code や Codex などの AI アシスタント、キーボードショートカット、設定、アップデート、セキュリティ、データの保存場所について説明しています。">
+  <meta property="og:url" content="https://joyce1998.github.io/Tether/ja/docs.html">
+  <meta property="og:image" content="https://joyce1998.github.io/Tether/assets/social/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/icon/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="../assets/icon/favicon-64.png">
+  <link rel="apple-touch-icon" href="../assets/icon/apple-touch-icon.png">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script>document.documentElement.className += ' js';</script>
+</head>
+<body>
+  <a class="skip" href="#main">本文へスキップ</a>
+
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a class="brand" href="index.html"><img src="../assets/icon/favicon-64.png" width="24" height="24" alt="">Tether</a>
+      <nav class="nav-links" aria-label="サイト">
+        <a href="index.html">概要</a>
+        <a href="docs.html" aria-current="page">ガイド</a>
+        <a class="btn btn-sm" href="download.html">ダウンロード</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="docs">
+    <header class="page-head">
+      <h1>ドキュメント</h1>
+      <p>Mac、Windows、Linux 版 Tether 0.6.1&nbsp;のドキュメントです。インストールやスマートフォンの接続から、通知、ショートカット、アップデート、データの保存場所まで、すべてこのページで説明しています。</p>
+    </header>
+
+    <nav class="toc" data-toc aria-label="このページの内容">
+      <button class="toc-toggle" type="button" data-toc-toggle aria-expanded="false" aria-controls="toc-list"><b>目次</b><span data-toc-current>システム要件</span></button>
+      <p class="toc-title" aria-hidden="true">このページの内容</p>
+      <ol class="toc-list" id="toc-list">
+        <li><a href="#requirements">システム要件</a></li>
+        <li><a href="#install">インストール</a></li>
+        <li><a href="#pairing">スマートフォンの接続</a></li>
+        <li><a href="#tailscale">リモートアクセス</a></li>
+        <li><a href="#daily">日常の使い方</a></li>
+        <li><a href="#ssh">SSH ホスト</a></li>
+        <li><a href="#files">ファイルとリモートファイル</a></li>
+        <li><a href="#forward">ポート転送</a></li>
+        <li><a href="#snippets">コマンドスニペット</a></li>
+        <li><a href="#split">分割表示</a></li>
+        <li><a href="#alerts">通知とワンタップの返答</a></li>
+        <li><a href="#ai">AI アシスタント</a></li>
+        <li><a href="#phone">スマートフォンでの操作</a></li>
+        <li><a href="#shortcuts">キーボードショートカット</a></li>
+        <li><a href="#settings">設定</a></li>
+        <li><a href="#update">アップデート</a></li>
+        <li><a href="#security">セキュリティ</a></li>
+        <li><a href="#privacy">データとプライバシー</a></li>
+        <li><a href="#faq">よくある質問</a></li>
+        <li><a href="#changelog">リリースノート</a></li>
+      </ol>
+    </nav>
+
+    <article class="prose">
+
+      <!-- システム要件 -->
+      <h2 id="requirements">システム要件</h2>
+      <ul>
+        <li><strong>Mac：</strong>macOS 12 Monterey 以降。Appleシリコンと Intel プロセッサの Mac&nbsp;に対応しています。お使いの Mac&nbsp;に合ったバージョンをダウンロードしてください。</li>
+        <li><strong>Windows：</strong>Windows 10（バージョン 1903 以降）または Windows 11。x64 または ARM64&nbsp;の PC&nbsp;に対応しています。<span data-beta="windows" hidden>Windows 版は現在ベータ版です。<a href="#faq-beta">よくある質問</a>をご覧ください。</span></li>
+        <li><strong>Linux：</strong>64&nbsp;ビット（x64 または arm64）のデスクトップ Linux。Ubuntu 22.04、Debian 12、Fedora 39 以降など。<span data-beta="linux" hidden>Linux 版は現在ベータ版です。<a href="#faq-beta">よくある質問</a>をご覧ください。</span></li>
+        <li><strong>スマートフォン：</strong>iPhone&nbsp;の Safari、または Android スマートフォンの Chrome。システムとブラウザは最新の状態にしておいてください。iPad&nbsp;や Android タブレットでも使えます。</li>
+        <li><strong>ネットワーク：</strong>スマートフォンとコンピュータが同じ <span class="nw">Wi-Fi</span>&nbsp;に接続していること。そうでない場合も、両方に Tailscale&nbsp;をインストールすれば接続できます。<a href="#tailscale">リモートアクセス</a>をご覧ください。</li>
+        <li><strong>シェル：</strong>Mac&nbsp;と Linux&nbsp;では、ターミナルはログインシェルを使い、zsh&nbsp;と bash&nbsp;に完全に対応しています。Tether&nbsp;は、コマンドの開始と終了、終了コード、現在のフォルダを認識します。Windows&nbsp;ではデフォルトで PowerShell&nbsp;を使い、同じように連携します。ほかのシェルも使えますが、一部の機能は使えません。<a href="#faq-shell">よくある質問</a>をご覧ください。</li>
+      </ul>
+      <p>コンピュータがスリープしている間は、スマートフォンから接続できません。Tether&nbsp;はデフォルトで、アイドル状態のコンピュータがスリープしないようにします。<a href="#menubar">メニューバー、通知領域、システムトレイ</a>をご覧ください。</p>
+
+      <!-- インストール -->
+      <h2 id="install">インストール</h2>
+      <p><a href="download.html">ダウンロードページ</a>でお使いのシステムを選んでください。システムごとの詳しい手順はそちらにあります。ここでは要点を説明します。</p>
+
+      <h3 id="install-mac">Mac</h3>
+      <ol>
+        <li>Appleシリコン搭載の Mac&nbsp;には Appleシリコン版を、Intel プロセッサ搭載の Mac&nbsp;には Intel 版をダウンロードします。DMG&nbsp;を開き、Tether&nbsp;を「アプリケーション」フォルダにドラッグします。</li>
+        <li>ディスクイメージを取り出し、「アプリケーション」フォルダの Tether&nbsp;を開きます。</li>
+      </ol>
+      <p id="first-open">Tether&nbsp;は Apple&nbsp;の公証を受けていないため、初めて開くときに macOS&nbsp;にブロックされます。一度だけ許可してください。macOS 15 以降では「システム設定」&gt;「プライバシーとセキュリティ」で「このまま開く」をクリックし、macOS 12〜14&nbsp;では「アプリケーション」フォルダで Control キーを押しながら Tether&nbsp;をクリックして「開く」を選びます。<a href="download.html#first-open">詳しい手順</a></p>
+      <p>続いて、ローカルネットワーク上のデバイスの検出を Tether&nbsp;に許可するかどうか、macOS から確認されます。「許可」をクリックしてください。許可しないと、スマートフォンから接続できません。通知の送信について確認されたときも「許可」を選ぶと、メインウインドウが前面にないときでも通知と返答ボタンを受け取れます。</p>
+
+      <h3 id="install-windows">Windows</h3>
+      <ol>
+        <li>ほとんどの PC&nbsp;は x64 版、Snapdragon 搭載のノート PC などの ARM 版 PC&nbsp;は ARM64 版です。インストーラーを実行します。</li>
+        <li>インストーラーにはコード署名がないため、「Windows&nbsp;によって PC&nbsp;が保護されました」と表示されます。「詳細情報」をクリックしてから「実行」をクリックします。</li>
+        <li>管理者権限は必要ありません。完了すると Tether&nbsp;が開きます。</li>
+      </ol>
+      <p>初めて Tether&nbsp;を開くと、ネットワーク上での通信を Tether&nbsp;に許可するかどうか、Windows ファイアウォールから確認されます。「プライベート ネットワーク」を選択して「アクセスを許可する」をクリックしてください。また、コンピュータが使っている <span class="nw">Wi-Fi</span> ネットワークもプライベートに設定する必要があります。そうしないと、スマートフォンから接続できません。<a href="download.html#firewall-windows">ダウンロードページ</a>をご覧ください。</p>
+
+      <h3 id="install-linux">Linux</h3>
+      <ul>
+        <li><strong>Ubuntu、Debian：</strong>.deb&nbsp;をダウンロードして、ターミナルで <code class="long">sudo apt install <span class="nw">./<span data-name="linux-x64-deb">Tether-0.6.1-linux-amd64.deb</span></span></code>&nbsp;を実行してから、アプリケーションメニューから Tether&nbsp;を開くか、<code>tether</code>&nbsp;を実行します。</li>
+        <li><strong>その他のディストリビューション：</strong>AppImage&nbsp;をダウンロードし、実行可能にして（<code>chmod +x</code>）開きます。</li>
+      </ul>
+      <p>GNOME&nbsp;で Tether&nbsp;のアイコンを表示するには、トレイの拡張機能が必要です（Ubuntu&nbsp;には入っています）。<a href="#faq-linux-tray">よくある質問</a>をご覧ください。ファイアウォールが有効な場合は、ポート 7420&nbsp;を許可してください。<a href="download.html#install-linux">詳しい手順</a></p>
+
+      <p>Tether&nbsp;を開くとメインウインドウが表示され、メニューバー（Windows&nbsp;では通知領域、Linux&nbsp;ではシステムトレイ）に Tether&nbsp;のアイコンが表示されます。ウインドウを閉じても、Tether&nbsp;はバックグラウンドで動作し続けます。</p>
+
+      <!-- スマートフォンの接続 -->
+      <h2 id="pairing">スマートフォンの接続</h2>
+      <ol>
+        <li>コンピュータでペアリングのウインドウを開きます。メインウインドウのサイドバー下部にある「ペアリング」をクリックするか、<kbd data-pc="Ctrl+Shift+P">⇧⌘P</kbd>&nbsp;を押します。メニューバー（Windows&nbsp;では通知領域、Linux&nbsp;ではシステムトレイ）の Tether アイコンをクリックし、開いたパネルで「ペアリング…」をクリックするか、メニューから「新しいデバイスをペアリング…」を選ぶこともできます。</li>
+        <li>ウインドウに表示された QR コードをスマートフォンのカメラで読み取り、見つかったリンクを開くと、ペアリングが自動的に完了します。LINE&nbsp;や WeChat など、ほかのアプリに内蔵されたスキャナではなく、カメラアプリを使ってください。そうしたアプリはリンクを独自のブラウザで開くため、コードは使用済みになるのに、Tether&nbsp;をホーム画面に追加できません。読み取れない場合は、ウインドウに表示されたアドレス（<code>192.168.1.8:7420</code> など）をスマートフォンのブラウザで開き、6&nbsp;桁のペアリングコードを入力してください。</li>
+        <li>iPhone&nbsp;では、ペアリングが完了すると、Tether&nbsp;をホーム画面に追加するよう案内されます。Safari&nbsp;の共有メニューから「ホーム画面に追加」を選んでください。案内が表示されている間に追加すれば、ホーム画面の Tether&nbsp;はサインインした状態で開きます。Android&nbsp;では、Chrome&nbsp;のメニューから「ホーム画面に追加」を選びます。</li>
+      </ol>
+      <p>QR コードもペアリングコードも 1&nbsp;回限りで、5&nbsp;分で有効期限が切れます。ペアリングコードを 5&nbsp;回続けて間違えると、そのコードは使えなくなります。その場合は QR コードを読み取るか、コンピュータで「再生成」をクリックしてください。</p>
+      <p>ペアリングのウインドウの「リンクをコピー」を使うと、ペアリングリンクをスマートフォンに送れます。Safari（Android&nbsp;では Chrome）で開けば、QR コードを読み取ったときと同じように使えます。メッセージアプリで自分に送った場合は、そのアプリの中で開かずに、コピーしてブラウザにペーストしてください。5&nbsp;分以内に最初にリンクを開いた人がペアリングできるので、グループチャットには投稿しないでください。</p>
+      <p>Mac&nbsp;と iPhone&nbsp;の間では、ユニバーサルクリップボードでペーストできます。ホーム画面の Tether&nbsp;で、「ペアリングリンクをペースト」の下の欄にペーストしてください。</p>
+      <p>コンピュータに複数のアドレスがある場合（<span class="nw">Wi-Fi</span>&nbsp;と Tailscale など）は、ペアリングのウインドウの上部で切り替えられます。スマートフォンは、読み取った QR コードのアドレスを使い続けます。スマートフォンでアドレスを開けない場合は、ファイアウォールかネットワークの設定でブロックされている可能性があります。<a href="#faq-connect">よくある質問</a>をご覧ください。</p>
+
+      <h3 id="devices"><span class="nw">ペアリング済みの</span><span class="nw">デバイスの管理</span></h3>
+      <p>メインウインドウのサイドバー下部にある「デバイス」をクリックするか、Tether アイコンのメニューから「ペアリング済みのデバイス…」を選びます。各デバイスがオンラインかどうか、遅延、プッシュ通知がオンかどうか、ペアリングした日を確認できます。デバイスの名前を変更したり、アクセス権を取り消したりすることもできます。取り消したデバイスはすぐに切断され、再び接続するにはもう一度ペアリングする必要があります。スマートフォン側でも、「設定」&gt;「このデバイスのペアリングを解除」で解除できます。</p>
+
+      <h3><span class="nw">複数のコンピュータに</span><span class="nw">接続する</span></h3>
+      <p>コンピュータごとに 1&nbsp;回ずつペアリングします。コンピュータごとにアドレスが異なるので、ホーム画面にはそれぞれ別の Tether アイコンができます。ホーム画面に追加するときにコンピュータの名前を付けておけば、すべてが「Tether」という名前になるのを避けられます。</p>
+
+      <!-- リモートアクセス -->
+      <h2 id="tailscale">リモートアクセス</h2>
+      <p>スマートフォンとコンピュータが同じ <span class="nw">Wi-Fi</span>&nbsp;に接続していないときは、<a href="https://tailscale.com" rel="noopener">Tailscale</a> 経由で接続できます。Tailscale&nbsp;は自分のデバイスどうしを暗号化されたネットワークで結ぶサービスで、個人利用は無料です。設定すれば、スマートフォンからどこでもコンピュータに接続でき、ロック画面でも通知を受け取れます。</p>
+      <p>Tether&nbsp;のガイドが手順を案内します。コンピュータで Tether&nbsp;の「設定」を開き、「リモートアクセスを設定」をクリックしてください。ペアリングのウインドウの「外出先から使うには？」や、Tether アイコンのパネルとメニューの「リモートアクセス」から開くこともできます。ガイドは数秒ごとに状態を確認し、終わったステップに自動でチェックを付けます。</p>
+      <ol>
+        <li>コンピュータに Tailscale&nbsp;をインストールします。</li>
+        <li>Tailscale&nbsp;にサインインします。</li>
+        <li>スマートフォンにも Tailscale&nbsp;をインストールし、同じアカウントでサインインします。</li>
+        <li>HTTPS アドレスをオンにします。「オンにする」をクリックしてください。このアドレスを開けるのは、同じ Tailscale アカウントでサインインしているデバイスだけです。インターネット上のほかの人はアクセスできません。</li>
+        <li>そのアドレスをスマートフォン用アドレスに設定します。以後、ペアリング用の QR コードとリンクではこのアドレスが使われます。</li>
+        <li>新しいペアリング用 QR コードをスマートフォンで読み取ってホーム画面に追加し、今後はこの新しいアイコンから Tether&nbsp;を開きます。</li>
+        <li>スマートフォンでプッシュ通知をオンにします。下の<a href="#push">ロック画面の通知</a>をご覧ください。</li>
+      </ol>
+      <p class="note">中国本土の App Store&nbsp;には iPhone 版 Tailscale&nbsp;がありません。ほかの国または地域の Apple アカウントでダウンロードしてください。独自の HTTPS アドレスをすでにお持ちの場合は、「設定」&gt;「スマートフォン用アドレス」に入力すると、ガイドの最初の 5&nbsp;ステップは省略されます。</p>
+
+      <h3 id="tailscale-mac">Mac&nbsp;に Tailscale&nbsp;をインストール</h3>
+      <p><a href="https://tailscale.com/download/mac" rel="noopener">tailscale.com</a> からダウンロードするか、Mac App Store からインストールします。次に、画面右上のメニューバーにある Tailscale アイコンをクリックし、「Log in…」を選んでサインインします。</p>
+
+      <h3 id="tailscale-windows">Windows&nbsp;に Tailscale&nbsp;をインストール</h3>
+      <p><a href="https://tailscale.com/download/windows" rel="noopener">tailscale.com</a> からインストーラーをダウンロードするか、PowerShell&nbsp;で次を実行します。</p>
+      <pre class="cmd"><button class="copy" type="button" data-copy="#cmd-winget" aria-label="winget のインストールコマンドをコピー">コピー</button><code id="cmd-winget">winget install <span class="nw">--id Tailscale.Tailscale</span> -e</code></pre>
+      <p>次に、タスクバー右端の通知領域にある Tailscale アイコン（^ の中に隠れている場合があります）をクリックし、「Log in…」を選んでサインインします。</p>
+
+      <h3 id="tailscale-linux">Linux&nbsp;に Tailscale&nbsp;をインストール</h3>
+      <p>ターミナルで Tailscale 公式のインストールスクリプトを実行します。途中でパスワードを求められます。</p>
+      <pre class="cmd"><button class="copy" type="button" data-copy="#cmd-ts-install" aria-label="Tailscale のインストールコマンドをコピー">コピー</button><code id="cmd-ts-install">curl -fsSL <span class="nw">https://tailscale.com/install.sh</span> | sh</code></pre>
+      <p>次に、この 1&nbsp;行を実行してサインインします。リンクが表示されるので、ブラウザで開いて Tailscale アカウントにサインインしてください。</p>
+      <pre class="cmd"><button class="copy" type="button" data-copy="#cmd-ts-up" aria-label="tailscale up コマンドをコピー">コピー</button><code id="cmd-ts-up">sudo tailscale up <span class="nw">--operator=$USER</span></code></pre>
+      <p><code>--operator=$USER</code>&nbsp;を付けると自分のアカウントで Tailscale&nbsp;を管理できるようになり、ガイドの「オンにする」が sudo なしで動作します。以前に Tailscale&nbsp;にサインインしたことがある場合は、<code class="long">sudo tailscale set <span class="nw">--operator=$USER</span></code>&nbsp;を 1&nbsp;回実行するだけで済みます。必要なときはガイドでも案内されます。</p>
+
+      <p>スマートフォンから見ると、ローカルネットワークのアドレスと Tailscale&nbsp;のアドレスは別々の Web アドレスです。そのため、それぞれでペアリングすることになり、ホーム画面にはアイコンが 2&nbsp;つできます。外出することが多いなら、Tailscale&nbsp;のアドレスだけで十分です。自宅でもそのまま使えます。</p>
+
+      <h3 id="push">ロック画面の通知</h3>
+      <p>スマートフォンで Tether&nbsp;を開いている間は、通知が画面の上から表示されます。スマートフォンがロックされているときやほかのアプリを使っているときにも受け取るには、プッシュ通知をオンにします。ブラウザでプッシュ通知を使えるのは HTTPS アドレスだけで、iPhone&nbsp;ではさらにホーム画面から Tether&nbsp;を開く必要があります（iOS 16.4 以降）。そのため、先に上のガイドで HTTPS アドレスを設定し、ホーム画面の新しいアイコンから Tether&nbsp;を開いてください。</p>
+      <p>次に、スマートフォンでターミナル一覧の左上にある ⋯ をタップし、「設定」をタップします。「プッシュ通知」で「オンにする」をタップし、通知を許可してください。「テスト送信」をタップすると、通知が届くか確認できます。コンピュータのガイドの最後のステップから、スマートフォンにテスト通知を送ることもできます。</p>
+      <p>プッシュ通知には、通知のタイトルと 1&nbsp;行の要約が含まれます。内容は暗号化され、Apple または Google&nbsp;のプッシュサービスを経由してスマートフォンに届きます。Android&nbsp;では Google&nbsp;のプッシュサービスを経由するため、中国本土や Google&nbsp;のサービスがないスマートフォンでは通常届きません。Tether&nbsp;を開いている間の通知には影響しません。</p>
+
+      <!-- 日常の使い方 -->
+      <h2 id="daily">日常の使い方</h2>
+      <p>Tether&nbsp;のメニューにある「セッション」は、このページでいうターミナルのことです。このページのショートカットは、お使いのコンピュータに合わせて表示しています。一覧は<a href="#shortcuts">キーボードショートカット</a>にあります。</p>
+
+      <h3>新規作成、名前の変更、終了</h3>
+      <ul>
+        <li><kbd data-pc="Ctrl+Shift+T">⌘T</kbd>&nbsp;を押すと、現在のターミナルのフォルダで新しいターミナルが開きます。サイドバー上部の + とスマートフォンの + では、ホームフォルダから始まります。</li>
+        <li>ターミナルの名前は、デフォルトでは現在のフォルダ名になり、cd&nbsp;で移動すると一緒に変わります。ホームフォルダでは「ホーム」と表示されます。Windows&nbsp;で <code>\\server\share</code>&nbsp;のようなネットワークパスに移動したときは、直前のフォルダの名前のままです。名前を変更するには、<kbd data-pc="Ctrl+Shift+R">⇧⌘R</kbd>&nbsp;を押すか、サイドバーで右クリックします。名前を空欄にすると、フォルダ名に戻ります。</li>
+        <li><kbd data-pc="Ctrl+Shift+W">⌘W</kbd>&nbsp;を押すと、現在のターミナルを閉じます。先に確認があり、まだ実行中のプログラムがあれば、その名前も表示されます。</li>
+        <li>同時に開けるターミナルは 30&nbsp;個までです。</li>
+      </ul>
+
+      <h3 id="overview">ターミナル一覧</h3>
+      <p><kbd data-pc="Ctrl+Shift+\">⇧⌘\</kbd>&nbsp;を押すか、ツールバーの一覧ボタンをクリックすると、すべてのターミナルが名前、フォルダ、状態付きのライブのサムネイルで表示されます。クリックすると拡大し、もう一度ショートカットを押すと一覧に戻ります。答えを待っているターミナルでは、サムネイルのすぐ下に返答ボタンがあります。矢印キーでサムネイル間を移動し、Enter&nbsp;で拡大することもできます。</p>
+
+      <h3>検索</h3>
+      <p><kbd data-pc="Ctrl+Shift+F">⌘F</kbd>&nbsp;を押すとターミナルの出力を検索し、一致する箇所をすべてハイライトして、今どれを見ていて全部でいくつあるかを表示します。<kbd data-pc="Ctrl+Shift+G">⌘G</kbd>&nbsp;と <kbd data-pc="Ctrl+Shift+H">⇧⌘G</kbd>&nbsp;で次と前の一致に移動します。検索欄の Enter&nbsp;と Shift+Enter（Windows&nbsp;と Linux&nbsp;では F3&nbsp;と Shift+F3&nbsp;も）でも同じです。<kbd>Esc</kbd>&nbsp;で閉じます。テキストを選択してから <kbd data-pc="Ctrl+Shift+F">⌘F</kbd>&nbsp;を押すと、すぐにそのテキストを検索します。検索中に新しい出力があっても、現在の一致の位置はそのままです。スマートフォンでは、⋯ メニューから「ターミナル内を検索」を選びます。広い画面では、サイドバーの検索欄で名前、フォルダ、コマンド、出力からターミナルを絞り込めます。</p>
+
+      <h3>履歴からの候補</h3>
+      <p>プロンプトで入力していると、カーソルの後ろに灰色の補完候補が表示されます。<kbd>→</kbd>&nbsp;を押すと確定します。2&nbsp;文字以上入力すると、履歴の中から一致するコマンドが下に一覧表示されます。<kbd>↓</kbd>&nbsp;で選び、Enter&nbsp;で入力し、<kbd>Esc</kbd>&nbsp;で閉じます。スマートフォンでは候補がキーボードの上に表示され、タップすると入力欄に入ります。</p>
+      <p>候補は、いつものシェルの履歴（zsh&nbsp;では <code>~/.zsh_history</code>、bash&nbsp;では <code>~/.bash_history</code>、PowerShell&nbsp;では PSReadLine&nbsp;の履歴、または <code>$HISTFILE</code>&nbsp;のファイル）と、Tether&nbsp;で実行したばかりのコマンドから出てきます。スペースで始まるコマンドは候補に追加されません。履歴ファイルに書き込まれるかどうかは、zsh&nbsp;の <code>HIST_IGNORE_SPACE</code> などシェルの設定によります。</p>
+
+      <h3>ファイルやフォルダのドラッグ</h3>
+      <p>Finder、エクスプローラー、ファイルマネージャーからファイルやフォルダをターミナルにドラッグすると、2&nbsp;つの選択肢が表示されます。</p>
+      <ul>
+        <li><strong>パスを挿入：</strong>フルパスをカーソル位置に入力します。スペースや特殊文字は現在のシェルに合わせてエスケープされます。複数のファイルはスペースで区切られます。</li>
+        <li><strong>このフォルダに移動：</strong>ターミナルでそのフォルダに cd します。ファイルをドラッグした場合は、そのファイルがあるフォルダに移動します。ターミナルでプログラムが実行中のときは使えません。</li>
+      </ul>
+      <p>サイドバーにドロップすると、そのフォルダで新しいターミナルが開きます。分割表示では、ドロップしたペインが対象になります。ブラウザではファイルのパスを取得できないため、ドラッグはコンピュータの Tether&nbsp;のウインドウでのみ使えます。</p>
+
+      <h3 id="size">ターミナルのサイズ</h3>
+      <p>同じターミナルでも、コンピュータのウインドウとスマートフォンでは幅が異なります。Tether&nbsp;では、使っている画面に合わせてレイアウトが変わります。スマートフォンでターミナルを開いたり入力したりするとスマートフォンの幅に切り替わり、スマートフォンでそのターミナルから離れるか、コンピュータでそのターミナルに切り替えたり入力したりすると、コンピュータのウインドウの幅に戻ります。答えを待っているターミナルを開いてもサイズは変わらないので、質問の表示が崩れることはありません。</p>
+      <p>コンピュータのウインドウのツールバーの右端には、ターミナルの現在の列数と行数が表示されます。サイズがほかのデバイスに合わせられているときは「iPhone&nbsp;のサイズ」のように表示され、クリックするとこのウインドウに合わせ直します。スマートフォンでは、同じ状況で「タップして合わせる」と表示されます。</p>
+      <p>スマートフォンでコンピュータのレイアウトを変えたくない場合は、スマートフォンの「設定」&gt;「ターミナルのサイズ」で「Mac」を選び（Windows&nbsp;や Linux&nbsp;のコンピュータに接続しているときは「コンピュータ」）、幅の広い内容は横にスワイプして確認してください。</p>
+
+      <h3><span class="nw">コピー、</span><span class="nw">ペースト、</span><span class="nw">画面のクリア、</span><span class="nw">文字サイズ</span></h3>
+      <ul>
+        <li>選択したテキストをコピーするには、Mac&nbsp;では <kbd>⌘C</kbd>&nbsp;を押します。Windows&nbsp;と Linux&nbsp;では <kbd>Ctrl+Shift+C</kbd>&nbsp;でコピーし、<kbd>Ctrl+Shift+V</kbd>&nbsp;で貼り付けます（<kbd>Ctrl+Insert</kbd>&nbsp;と <kbd>Shift+Insert</kbd>&nbsp;も使えます）。通常の <kbd>Ctrl+C</kbd>&nbsp;は、これまでどおりターミナルに送られ、プログラムを中断します。</li>
+        <li><kbd data-pc="Ctrl+Shift+X">⇧⌘C</kbd>&nbsp;を押すと、ターミナルのテキストがウインドウに表示され、好きな部分を選択したり「すべてコピー」したりできます。スマートフォンでは、⋯ メニューから「テキストをコピー」を選び、長押しで選択します。</li>
+        <li><kbd data-pc="Ctrl+Shift+K">⌘K</kbd>&nbsp;で画面をクリアします。「コピー」「ペースト」「すべてを選択」「画面をクリア」「ターミナルのテキストをコピー…」は、ターミナルで右クリックしたときのメニューにもあります。</li>
+        <li><kbd data-pc="Ctrl+=">⌘=</kbd>&nbsp;で文字が大きく、<kbd data-pc="Ctrl+-">⌘-</kbd>&nbsp;で小さくなり、<kbd data-pc="Ctrl+0">⌘0</kbd>&nbsp;でデフォルトのサイズに戻ります。</li>
+        <li>ターミナル内の Web アドレスをクリックすると、ブラウザで開きます。<kbd data-pc="Ctrl">⌘</kbd>&nbsp;を押しながらファイルパスをクリックすると、ファイルパネルでプレビューできます。https:// のないアドレスも、<kbd data-pc="Ctrl">⌘</kbd>&nbsp;を押しながらクリックします。</li>
+      </ul>
+
+      <h3 id="quit">ウインドウを閉じる、終了する</h3>
+      <p>メインウインドウを閉じても、ターミナルは動作し続けます。Tether&nbsp;はメニューバー（Windows&nbsp;では通知領域、Linux&nbsp;ではシステムトレイ）に残り、スマートフォンからも引き続き接続できます。Windows&nbsp;と Linux&nbsp;では、初めてウインドウを閉じたときに、アイコンの場所を知らせる通知が表示されます。</p>
+      <p>完全に終了するには、<kbd data-pc="Ctrl+Shift+Q">⌘Q</kbd>&nbsp;を押すか、Tether アイコンのパネルまたはメニューで「Tether&nbsp;を終了」をクリックします。ターミナルが開いている場合は、先に確認があります。システム終了、再起動、ログアウトのときは確認せずに、ターミナルを保存してから終了します。</p>
+      <p>次に Tether&nbsp;を開くと、ターミナルは元の名前と元のフォルダで、以前の出力（それぞれ最後の約 1,000&nbsp;行）とともに戻ってきます。Windows&nbsp;では、以前の出力は新しいプロンプトの上にあるので、上にスクロールすると見られます。Mac&nbsp;では 0.6.1&nbsp;以降、終了時に「実行したまま終了」を選ぶと、プログラムは実行を続け、次に開いたときにつながります。「すべて停止して終了」を選んだ場合や、コンピュータを再起動した場合は停止するので、もう一度実行してください。Windows&nbsp;と Linux&nbsp;では、終了時に実行中だったプログラムは停止します。この動作が不要な場合は、「設定」&gt;「次回起動時にターミナルを復元」をオフにしてください。保存済みの内容も削除されます。</p>
+
+      <h3 id="menubar"><span class="nw">メニューバー、</span><span class="nw">通知領域、</span><span class="nw">システムトレイ</span></h3>
+      <p>Tether&nbsp;のアイコンは、Mac&nbsp;ではメニューバー、Windows&nbsp;ではタスクバー右端の通知領域、Linux&nbsp;ではシステムトレイにあります。</p>
+      <ul>
+        <li><strong>Mac：</strong>アイコンをクリックするとパネルが開き、開いているターミナルの数、接続中のデバイスの数とその遅延、スマートフォンから使えるアドレス（クリックするとコピー）が表示されます。パネル上部のスイッチでスマートフォン接続を一時停止でき、その下に「ログイン時に開く」と「Mac&nbsp;をスリープさせない」があります。アイコンを右クリックすると、ほぼ同じ内容のメニューが開き、新しいターミナルやペアリング済みのデバイスも開けます。</li>
+        <li><strong>Windows：</strong>アイコンをクリックすると同じパネルが、ダブルクリックするとメインウインドウが開き、右クリックするとメニューが開きます。スリープのスイッチは「コンピュータをスリープさせない」という名前です。Windows 11&nbsp;では新しいアイコンが ^ の中に隠れるので、Tether&nbsp;のアイコンをタスクバーにドラッグしておけます。</li>
+        <li><strong>Linux：</strong>パネルはありません。アイコンをクリックすると通常はメインウインドウが開き（デスクトップ環境によってはメニューが開きます）、パネルのスイッチは「設定…」や「アドレスをコピー」とともにメニューにあります。スリープのスイッチは「自動でスリープさせない」という名前です。GNOME&nbsp;でトレイアイコンを表示するには AppIndicator 拡張機能が必要です。<a href="#faq-linux-tray">よくある質問</a>をご覧ください。トレイがない場合は、ウインドウを閉じたあとにもう一度 Tether&nbsp;を開くとウインドウが戻ります（AppImage&nbsp;の場合はファイルをもう一度実行します）。</li>
+      </ul>
+      <p>入力を待っているターミナルがあるとき、Mac&nbsp;ではメニューバーのアイコンの横と Dock&nbsp;のアイコンにその数が表示されます。Windows&nbsp;では通知領域のアイコンとタスクバーのボタンに、Linux&nbsp;ではトレイアイコンにバッジが付きます。</p>
+      <ul>
+        <li><strong>スマートフォン接続を許可：</strong>オフにすると、すべてのスマートフォンがすぐに切断され、ターミナルは動作し続けます。オンに戻すと、数秒でスマートフォンが再接続します。</li>
+        <li><strong>スリープの防止：</strong>デフォルトでオンです。アイドル状態でもコンピュータはスリープしませんが、ディスプレイはいつもどおりオフになります。</li>
+        <li><strong>ログイン時に開く：</strong>ログイン後、Tether&nbsp;はウインドウを開かずにバックグラウンドで動作します。</li>
+      </ul>
+
+      <!-- SSH ホスト -->
+      <h2 id="ssh">SSH ホスト</h2>
+      <p>Tether では、ローカルのターミナルと同じように SSH 接続を管理できます。接続にはコンピュータに入っている OpenSSH を使い、コンピュータから接続するので、スマートフォンの画面がロックされたりネットワークが切れたりしても影響しません。コンピュータとスマートフォンでは同じターミナルを見ています。</p>
+      <ul>
+        <li><strong>設定の読み込みとホストの追加：</strong><code>~/.ssh/config</code> を自動で読み込みます（<code>Include</code> や踏み台ホストも含みます）。サイドバーの「SSH ホスト」からホストを追加できます（アドレス、ユーザー、ポート、鍵ファイル、踏み台ホスト、接続後に実行するコマンド）。スマートフォンでは右上の + を押して「SSH ホストに接続…」を選びます。ホストが 5 台を超えると検索欄が表示され、名前、ユーザー名、アドレス、ポートで絞り込めます。ホスト一覧の読み込みに失敗したときは再試行できます。</li>
+        <li><strong>初回の接続：</strong>最初にホストのフィンガープリントが表示され、ボタンは「信頼して接続」になります。パスワードの入力を待っている間、スマートフォンの入力欄はパスワードモードになり、入力内容は表示されず、履歴や予測変換にも入りません。同じホストへの 2 つ目のターミナルは既存の接続を再利用するので、パスワードをもう一度入力する必要はありません（macOS と Linux）。</li>
+        <li><strong>切断と再接続：</strong>接続が切れてもターミナルは消えず、「切断されました」と表示され、通知が届きます。Enter を押すか「再接続」を押すと、切断前にいたリモートのフォルダへ戻って再接続します。分割表示のターミナルはそのペインの中で再接続できます。「セッションを保持」をオンにしたホストでは接続後に tmux に入るため、再接続すると元の画面に戻ります。Tether を再起動すると、SSH ターミナルは「切断されました」の状態で復元され、自動では接続しません。</li>
+        <li><strong>手動の ssh：</strong>ターミナルで自分で入力した <code>ssh user@host</code> や <code>mosh</code> も認識し、一覧に接続先が表示されます。リモート側が報告したフォルダは、このコンピュータのフォルダとして扱われません。</li>
+        <li><strong>Mosh：</strong>ホストのオプションで「Mosh で接続」をオンにすると、ネットワークの切り替えやコンピュータのスリープ後も自動でつなぎ直します。コンピュータとサーバーの両方に mosh がインストールされている必要があります（Mac では <code>brew install mosh</code>）。</li>
+        <li><strong>パスワードを保存：</strong>既定では保存しません。ホストの詳細でパスワードを入力するか、ログイン時に「パスワードを保存」をオンにします（ターミナルの通知バー、ファイル閲覧やポート転送のログインボックスにあります）。ログインに成功したときだけ保存され、次回から自動で入力されます。ホストの詳細からいつでも削除できます。保存したパスワードはコンピュータに残り、スマートフォンには送られません。</li>
+        <li><strong>SSH 鍵：</strong>ホスト一覧の下（コンピュータではサイドバーの「SSH ホスト」の横の鍵ボタン）から、<code>~/.ssh</code> の鍵と公開鍵の確認、新しい Ed25519 鍵の作成（パスフレーズ任意）、公開鍵のホストへの登録（ssh-copy-id のように）、ゴミ箱への移動ができます。秘密鍵がコンピュータの外に出ることはありません。</li>
+      </ul>
+
+      <!-- ファイルとリモートファイル -->
+      <h2 id="files">ファイルとリモートファイル</h2>
+      <p>ファイルパネルでは、コンピュータのファイルを閲覧、プレビュー、転送できます。SSH ホストに接続しているときはそのホストのファイルも直接閲覧でき、コンピュータの広い画面では左右 2 ペインで相互に転送できます。</p>
+      <ul>
+        <li><strong>ファイルパネルを開く：</strong>スマートフォンでは入力欄のクリップ（またはターミナルの ⋯ メニュー）を押すと、現在のターミナルのフォルダから開きます。コンピュータのウインドウでは、ツールバーのフォルダボタンを押すとターミナルの右側に開きます。左端をドラッグすると幅を変えられます。SSH ターミナルでは、リモートホストの現在のフォルダからファイルを表示します。</li>
+        <li><strong>プレビュー：</strong>コードには行番号と構文ハイライトが付き、行番号を押すと行を選択できます。Markdown はレンダリング表示とソースを切り替えられ、画像はピンチで拡大でき、PDF は 1 ページずつ表示されます（パスワード付きは入力して開けます）。音声と動画はそのまま再生でき、Mac では Office や Keynote、デザインファイルに Quick Look のプレビューが出ます。プレビューの内容はメモリ内だけに置かれ、ブラウザのキャッシュには入りません。</li>
+        <li><strong>別のアプリで開く（パソコン）：</strong>ファイルのプレビュー中に、右上で開くアプリを選べます。選んだアプリはファイルの種類ごとに記憶されます。ファイルやターミナル内のパスを右クリックすると、開く、パスをコピー、Finder で表示ができます。ほかのプログラムがファイルを変更すると、プレビューも更新されます。</li>
+        <li><strong>ターミナルに挿入：</strong>プレビューの「ターミナルに挿入」を押すと、ターミナルで動いているものに合わせて入力例が表示されます。Claude Code などの AI アシスタントでは <code>@パス</code>、シェルでは引用符付きの相対パスや開くコマンド、ターミナルが待機中なら <code>cd</code> です。入力欄に入るだけで Enter は押されません。SSH ターミナルではリモートのパスになります。</li>
+        <li><strong>ファイルの管理：</strong>フォルダの ⋯ メニューからファイルやフォルダのアップロード、新しいフォルダの作成ができます。ファイルを長押し（コンピュータでは右クリック）すると、名前の変更や削除ができます。Finder やエクスプローラーからフォルダをドラッグすると、サブフォルダごとアップロードされます。アップロードとコピーは進行状況が表示され、いつでもキャンセルできます。名前が重複するときは上書きせず、別の名前にします。コンピュータのファイルは削除してもゴミ箱に移るので元に戻せますが、リモートホストにはゴミ箱がないため、削除前に元に戻せないことを説明します。</li>
+        <li><strong>2 ペインの転送：</strong>SSH ホストや別のパソコンのファイルを表示しているときに、タイトルバーの 2 ペインボタンを押します。左がこのコンピュータ、右がリモートです。ペイン間でファイルやフォルダをドラッグするか、右クリックメニューの「コピー先」を選びます。名前が重複するときは別の名前にしてコピーします。</li>
+        <li><strong>別のパソコン：</strong>「別のパソコン」でそのパソコンのウインドウ内でペアリングを済ませておくと、サイドバーのそのパソコンの横にあるフォルダボタン（右クリックメニューでは「ファイルを閲覧」）から、別のウインドウを開かずにこのウインドウのファイルパネルでそのパソコンのファイルを表示、プレビュー、アップロードできます。</li>
+      </ul>
+
+      <!-- ポート転送 -->
+      <h2 id="forward">ポート転送</h2>
+      <p>ホストの詳細、サイドバーの SSH ホストの右クリックメニュー、または SSH ターミナルの ⋯ メニューから「ポート転送」を開きます。</p>
+      <ul>
+        <li><strong>ローカル：</strong>コンピュータの <code>localhost:ポート</code> で、リモートサーバーのサービス（リモートの開発サーバーなど）を開けるようにします。</li>
+        <li><strong>リモート：</strong>サーバーからこのコンピュータのサービスにアクセスできるようにします。</li>
+        <li><strong>SOCKS プロキシ：</strong>このホスト経由でブラウザーの通信を転送します。</li>
+      </ul>
+      <p>転送はホストの接続を借りるので、もう一度ログインする必要はありません。「同じネットワーク内のデバイスからもアクセスできるようにする」をオンにすると、スマートフォンから直接「開く」を押せます。ルールは保存されますが、Tether を再起動したあとはもう一度開始する必要があります。Windows 付属の OpenSSH は接続の再利用に対応していないため、ポート転送は当面使えません。</p>
+
+      <!-- コマンドスニペット -->
+      <h2 id="snippets">コマンドスニペット</h2>
+      <p>よく使うコマンドはスニペットとして保存できます（ターミナルの ⋯ メニュー →「コマンドスニペット」）。クリックするとターミナルに入力され、「実行」を押すとそのまま実行されます。複数行にもできます。入力中はスニペットが入力候補にも表示され、履歴より前に並びます。スニペットはコンピュータに保存され、すべてのデバイスで共有されます。</p>
+
+      <!-- 分割表示 -->
+      <h2 id="split">分割表示</h2>
+      <p>コンピュータの Tether&nbsp;のウインドウは最大 9&nbsp;個のペインに分割でき、それぞれに 1&nbsp;つのターミナルを表示できます。スマートフォンでは、常に 1&nbsp;つのターミナルを表示します。</p>
+      <ul>
+        <li><strong>ドラッグで配置：</strong>サイドバーのターミナルをペインにドラッグします。端の近くにドロップするとその側に、中央にドロップするとそのペインに表示します。ほかのペインに表示中のターミナルはそこから移動するので、同じターミナルが 2&nbsp;か所に表示されることはありません。</li>
+        <li><strong>新しく開く：</strong><kbd data-pc="Ctrl+Shift+D">⌘D</kbd>&nbsp;で選択中のペインの右に、<kbd data-pc="Ctrl+Shift+O">⇧⌘D</kbd>&nbsp;で下に、現在のフォルダの新しいターミナルを開きます。サイドバーのターミナルを右クリックして、「右に分割して開く」または「下に分割して開く」を選ぶこともできます。</li>
+        <li><strong>ペインの切り替え：</strong>ペインをクリックすると、そこに入力できます。<kbd data-pc="Ctrl+Shift+]">⌘]</kbd>&nbsp;と <kbd data-pc="Ctrl+Shift+[">⌘[</kbd>&nbsp;でペインを順に移動し、<kbd data-pc="Ctrl+Shift+矢印キー">⌥⌘ 矢印キー</kbd>&nbsp;で左右上下のペインに移動します。</li>
+        <li><strong>サイズの変更：</strong>ペインの境界線をドラッグします。ダブルクリックすると両側が同じ大きさになります。「ペインを均等にする」を選ぶと、すべてのペインが同じ大きさになります。</li>
+        <li><strong>ペインを閉じる：</strong>ペインのタイトルの × をクリックします。そのターミナルはバックグラウンドで動作し続けます。Mac&nbsp;では <kbd>⇧⌘W</kbd>&nbsp;でも閉じられます。「分割を解除」を選ぶと選択中のペインだけが残り、ほかのターミナルはバックグラウンドで動作し続けます。</li>
+      </ul>
+      <p>「ペインを均等にする」「分割を解除」「このペインを閉じる」は、ツールバー右端の ⋯ メニューと、Mac&nbsp;の「ターミナル」メニューにあります。ウインドウの幅が狭くなると選択中のペインだけが表示され、広げると元のレイアウトに戻ります。分割のレイアウトは、次に開いたときのために記憶されます。</p>
+      <p class="note">Windows&nbsp;と Linux&nbsp;では、Ctrl+Shift&nbsp;と矢印キーでペインを切り替えられるのは、ウインドウが分割されているときだけです。それ以外のときはいつもどおりターミナルに送られ、たとえば PowerShell&nbsp;で単語単位の選択に使えます。</p>
+
+      <!-- 通知とワンタップの返答 -->
+      <h2 id="alerts">通知とワンタップの返答</h2>
+      <p>Tether&nbsp;は次のようなときにお知らせします。</p>
+      <ul>
+        <li>コマンドが終了したとき：設定した時間（デフォルトは 10&nbsp;秒）より長く動いたコマンドが終わると、終了コードと所要時間を添えて通知します。</li>
+        <li>プログラムが入力を待っているとき：(y/n)&nbsp;や yes/no&nbsp;の確認、番号付きのメニュー、パスワードの入力、「Press Enter to continue」、inquirer&nbsp;や clack などのツールからの質問、terraform&nbsp;の <code>Enter a value:</code> など。</li>
+        <li>AI アシスタントがひと区切りついて、返信を待っているとき。<a href="#ai">AI アシスタント</a>をご覧ください。</li>
+        <li>ターミナルのベルが鳴ったとき、またはプログラムが独自の通知（OSC 9、OSC 777）を送ったとき。</li>
+        <li>設定したキーワードが出力に現れたとき。同じキーワードの通知は 1&nbsp;分に 1&nbsp;回までです。</li>
+      </ul>
+
+      <h3>通知が表示される場所</h3>
+      <ul>
+        <li>コンピュータの Tether&nbsp;のウインドウが前面にあり、別のターミナルを見ているときは、ウインドウ内にバナーが表示されます。</li>
+        <li>ウインドウが前面にないときは、システムの通知が届きます。Mac&nbsp;と Windows&nbsp;では、答えが必要な通知は、答えるか閉じるまで表示されたままになります。知らせるだけの通知は、数秒で自動的に消えます。</li>
+        <li>スマートフォンで Tether&nbsp;を開いている間は、画面の上からバナーが表示されます。上にスワイプすると閉じます。</li>
+        <li>スマートフォンがロックされているときやほかのアプリを使っているときは、プッシュ通知が必要です。<a href="#push">ロック画面の通知</a>をご覧ください。</li>
+      </ul>
+      <p>今見ているターミナルのバナーは表示されません。入力を待っているターミナルがあると、メニューバー、通知領域、システムトレイの Tether アイコンにバッジが付き、Mac&nbsp;では Dock&nbsp;のアイコンに数が表示されます。スマートフォンでは、ターミナル左上の戻るボタンに数が表示されます。</p>
+
+      <h3>ワンタップの返答</h3>
+      <p>答えが必要な通知には、ボタンが付きます。ボタンは、ウインドウ内のバナー、システムの通知（Linux&nbsp;を除く）、ターミナル一覧、一覧表示のサムネイル、ターミナル上部のバーに表示されます。ボタンの種類は質問によって変わります。</p>
+      <ul>
+        <li>(y/n)&nbsp;の質問：「y · はい」と「n · いいえ」。</li>
+        <li>ssh&nbsp;で初めて接続するときのフィンガープリントの確認など、単語での答えを求める質問：ボタンは yes または no&nbsp;をそのまま送ります。</li>
+        <li>番号付きのメニュー：選択肢がボタンになります。スペースが足りない場合は、最初のいくつかだけが表示されます。ターミナル上部のバーと一覧表示のサムネイルには、Esc ボタンもあります。シェルの番号付きメニューでは、Enter&nbsp;も自動的に送られます。</li>
+        <li>パスワードの入力：ワンタップで Enter&nbsp;を押すボタンはありません。ボタンを押すとターミナルに移動するので、ご自身で入力してください。</li>
+        <li>その他の質問：「Enter&nbsp;を押す」。</li>
+      </ul>
+      <p>システムの通知には、選択肢が 3&nbsp;つまで表示されます。それより多い場合は、通知をクリックしてターミナルを開き、そこで答えてください。Mac&nbsp;の通知の「あとで」は、通知を閉じるだけです。ロック中のスマートフォンのプッシュ通知にはボタンがありません。タップすると、そのターミナルに直接移動します。Linux&nbsp;のシステム通知にもボタンはありません。クリックするとそのターミナルが開きます（<a href="#faq-linux-notify">よくある質問</a>をご覧ください）。</p>
+      <p>どこか 1&nbsp;か所で質問に答えると、ほかの場所のボタンやバナーは使えなくなり、表示中の通知も取り下げられます。古いボタンをタップしても何も送られず、「この質問にはすでに回答済みです」と表示されるだけなので、y&nbsp;が次に動くプログラムに届くことはありません。</p>
+
+      <h3>通知の調整</h3>
+      <p>通知は「設定」の「通知」で調整できます。この設定はすべてのデバイスで共通です。「コマンドの終了」「プログラムの入力待ち」「ベルとプログラムからの通知」をそれぞれオフにしたり、どのくらい動いたコマンドを長いとみなすか（5&nbsp;秒〜5&nbsp;分）を選んだり、ERROR などのキーワードを追加したりできます。</p>
+
+      <!-- AI アシスタント -->
+      <h2 id="ai">AI アシスタント</h2>
+      <p>Tether&nbsp;は、次の AI コーディングアシスタントを認識します：Claude Code、Codex、Gemini、Aider、OpenCode、Cursor（cursor-agent）、Amp、Goose、Qwen Code、Droid、Crush、Kimi、pi、Copilot。プロセス名と入力したコマンドで判別し、npx、bunx、pnpm dlx&nbsp;で起動した場合も認識します。</p>
+      <p>これらのターミナルでは、状態がよりふさわしい言葉で表示されます。</p>
+      <ul>
+        <li><strong>作業中：</strong>アシスタントが処理中で、画面に「esc to interrupt」などのヒントが表示されています。</li>
+        <li><strong>返信待ち：</strong>今回の処理が終わりました。</li>
+        <li><strong>承認待ち：</strong>操作を許可するかどうか尋ねています。</li>
+      </ul>
+      <p>アシスタントがひと区切りつくと、Tether&nbsp;が返答の最後の行を添えてお知らせします。「返信」をクリックすると、そのターミナルが開き、カーソルが入力欄に移動します。Mac&nbsp;のシステム通知では、通知の中で直接返信を入力できます。テキストと Enter&nbsp;は別々に送られるので、アシスタントが Enter&nbsp;をペーストされた改行と取り違えることはありません。その時点でターミナルがアシスタントを実行していない場合（シェルに戻っている場合など）は、メッセージがクリップボードにコピーされてターミナルが開くので、コマンドとして実行されることはありません。</p>
+      <p>承認のメニュー（1. Yes、2. No など）では、ボタンは対応する番号を押すだけで、Enter&nbsp;は送りません。アシスタントの入力欄に入力して手を止めても答えたことにはならず、通知が繰り返されることもありません。Enter&nbsp;を押して送信したときだけ、答えたとみなされます。</p>
+
+      <h3><span class="nw">スマートフォンで</span><span class="nw">長いプロンプトを書く</span></h3>
+      <p>ショートカットバーの「編集」を使うと、複数行のエディタが開きます。書き終えたら「送信」をタップすると、全文が 1&nbsp;回のペーストとして入力されるので、改行が別々のコマンドとして実行されることはありません。Enter&nbsp;を押さずに入力だけするには「ペーストのみ」をタップします。スマートフォンで ⌥ をタップしてから ⏎ をタップすると、Esc&nbsp;と Enter&nbsp;が送られます。これは Claude Code&nbsp;では改行になります。</p>
+
+      <h3><span class="nw">アシスタントに</span><span class="nw">スクリーンショットを</span><span class="nw">渡す</span></h3>
+      <p>スマートフォンで入力バーの左にあるクリップをタップし、写真やファイルを選びます。ファイルはコンピュータの「ダウンロード」フォルダ内の Tether フォルダに送られ、そのパスが入力欄に入ります。「このスクリーンショットを見て」などのひとことを添えて、まとめて送信してください。</p>
+
+      <!-- スマートフォンでの操作 -->
+      <h2 id="phone">スマートフォンでの操作</h2>
+
+      <h3>ターミナル一覧</h3>
+      <ul>
+        <li>新しい出力があるターミナルには青い点が付きます。入力を待っているターミナルには、質問と返答ボタンが表示されます。</li>
+        <li>下部の検索欄では、名前、フォルダ、コマンド、最新の出力行でターミナルを探せます。右上の絞り込みボタンを使うと、「実行中」または「入力待ち」のターミナルだけを表示できます。</li>
+        <li>左上の ⋯ には「ホストと接続」と「設定」があります。上部中央のタイトルをタップしても「ホストと接続」が開き、接続中のコンピュータ、接続がローカルネットワーク経由か Tailscale 経由か、その遅延を確認できます。</li>
+      </ul>
+
+      <h3>ターミナルの中で</h3>
+      <ul>
+        <li>上部のタイトルをタップすると、ほかのターミナルにすばやく切り替えられます。左上の戻るボタンの数字は、入力を待っているか新しい出力があるほかのターミナルの数です。</li>
+        <li>画面の左端から右にスワイプすると、一覧に戻ります。</li>
+        <li>1&nbsp;本指で上下にスワイプすると、以前の出力を慣性付きでスクロールできます。less、man、git log などの全画面プログラムでは、スワイプが矢印キーやスクロールホイールの操作に変わるので、そのままページを送れます。</li>
+        <li>ピンチで文字の大きさを変えられます。右上の Aa&nbsp;を押すと、いくつかのサイズを順に切り替えます。</li>
+      </ul>
+
+      <h3>入力バーとショートカットバー</h3>
+      <ul>
+        <li>ショートカットバーのいちばん左のボタンで、2&nbsp;つの入力モードを切り替えます。「行入力」では、入力欄に書いてから送信するので、長いコマンドや日本語入力に向いています。「即時入力」では、キーを押すたびにそのままターミナルに送られるので、vim などの全画面プログラムやメニューの操作に向いています。</li>
+        <li>ショートカットバーには、デフォルトで「キーボード」「編集」、⌃、⌥、⇧、Esc、Tab、4&nbsp;つの矢印キー、^C、「ペースト」、<code>|</code> <code>~</code> <code>/</code> <code>-</code>、⏎ が並んでいます。</li>
+        <li>⌃ ⌥ ⇧ は、タップすると次に押すキーに適用されます。⌃ のあとに c&nbsp;で Ctrl-C、⌥ と左右の矢印キーで単語単位の移動、⇧ と Tab&nbsp;で逆方向の補完になります。</li>
+        <li>「設定」&gt;「ショートカットバー」でカスタマイズできます。≡ をドラッグして並べ替え、− をタップして削除、下のキーをタップして追加します。^D、^R、^Z、^L、Home、End、PgUp、PgDn、よく使う記号も追加できます。</li>
+        <li>「ペースト」キーでクリップボードを直接読み取れるのは、HTTPS アドレス（Tailscale&nbsp;の HTTPS アドレスなど）で Tether&nbsp;を開いているときだけです。ローカルネットワークのアドレスでは、入力欄を長押ししてペーストしてください。</li>
+        <li>ブラウザが音声認識に対応している場合は、入力バーの左にマイクのボタンが表示されます。キーボード自体の音声入力も使えます。</li>
+      </ul>
+
+      <h3>写真やファイルの送信</h3>
+      <p>入力バーの左にあるクリップをタップして、写真やファイルを選びます。ファイルはコンピュータの「ダウンロード」フォルダ内の Tether フォルダに、ファイル名の先頭に時刻を付けて送られ、そのパスが入力欄に入ります。1&nbsp;つのファイルは 50&nbsp;MB までです。</p>
+
+      <h3>iPad&nbsp;とタブレット</h3>
+      <p>iPad、Android タブレット、横向きにしたスマートフォンでは、いずれもこのタッチ操作用のレイアウトになります。iPad&nbsp;にキーボードとトラックパッドを接続すると、コンピュータのウインドウと同じレイアウトに切り替わり、ターミナルに直接入力できます。</p>
+
+      <!-- キーボードショートカット -->
+      <h2 id="shortcuts">キーボードショートカット</h2>
+      <p>Mac&nbsp;のショートカットは ⌘ を使います。Windows&nbsp;と Linux&nbsp;では、Tether&nbsp;のショートカットはすべて Ctrl+Shift&nbsp;とキーの組み合わせなので、通常の Ctrl&nbsp;の組み合わせ（Ctrl+C、Ctrl+R、Ctrl+D など）はいつもどおりターミナルに送られます。例外は、文字サイズを変える Ctrl+=、Ctrl+-、Ctrl+0 だけです。</p>
+      <p>コンピュータのブラウザで Tether&nbsp;を開いた場合、一部のショートカットはブラウザが使います。Windows&nbsp;と Linux&nbsp;では、ターミナルの新規作成と終了、前と次のターミナル、フルスクリーン、終了のショートカットがこれに当たります（たとえば Ctrl+Shift+T&nbsp;は閉じたタブを開き直します）。Mac&nbsp;では、検索、ターミナル一覧、分割表示、ペインの切り替えのショートカットだけが使えます。それ以外は、サイドバーとツールバーのボタンを使ってください。</p>
+
+      <div class="table-wrap">
+        <table class="keys">
+          <caption>ターミナル</caption>
+          <thead><tr><th scope="col">操作</th><th scope="col">Mac</th><th scope="col">Windows、Linux</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><span class="nw">新規ターミナル</span><span class="nw">（現在の</span><span class="nw">ターミナルの</span><span class="nw">フォルダで）</span></th><td><kbd>⌘T</kbd></td><td><kbd>Ctrl+Shift+T</kbd></td></tr>
+            <tr><th scope="row"><span class="nw">ターミナルを</span><span class="nw">閉じる</span></th><td><kbd>⌘W</kbd></td><td><kbd>Ctrl+Shift+W</kbd></td></tr>
+            <tr><th scope="row"><span class="nw">ターミナルの</span><span class="nw">名前を変更</span></th><td><kbd>⇧⌘R</kbd></td><td><kbd>Ctrl+Shift+R</kbd></td></tr>
+            <tr><th scope="row"><span class="nw">ターミナル</span> <span class="nw">1〜9&nbsp;に移動</span></th><td><kbd>⌘1</kbd>〜<kbd>⌘9</kbd></td><td><kbd>Ctrl+Shift+1</kbd>〜<kbd>Ctrl+Shift+9</kbd></td></tr>
+            <tr><th scope="row"><span class="nw">前のターミナル、</span><span class="nw">次のターミナル</span></th><td><kbd>⇧⌘[</kbd> <kbd>⇧⌘]</kbd></td><td><kbd>Ctrl+Shift+PageUp</kbd> <kbd>Ctrl+Shift+PageDown</kbd></td></tr>
+            <tr><th scope="row">画面をクリア</th><td><kbd>⌘K</kbd></td><td><kbd>Ctrl+Shift+K</kbd></td></tr>
+            <tr><th scope="row"><span class="nw">ターミナルの</span><span class="nw">テキストを</span><span class="nw">コピー</span></th><td><kbd>⇧⌘C</kbd></td><td><kbd>Ctrl+Shift+X</kbd></td></tr>
+            <tr><th scope="row"><span class="nw">選択した</span><span class="nw">テキストを</span><span class="nw">コピー</span></th><td><kbd>⌘C</kbd></td><td><kbd>Ctrl+Shift+C</kbd></td></tr>
+            <tr><th scope="row">ペースト</th><td><kbd>⌘V</kbd></td><td><kbd>Ctrl+Shift+V</kbd></td></tr>
+            <tr><th scope="row"><span class="nw">ターミナルの</span><span class="nw">内容を</span><span class="nw">すべて選択</span></th><td><kbd>⌘A</kbd></td><td><kbd>Ctrl+Shift+A</kbd></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-wrap">
+        <table class="keys">
+          <caption>表示と分割</caption>
+          <thead><tr><th scope="col">操作</th><th scope="col">Mac</th><th scope="col">Windows、Linux</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><span class="nw">一覧と</span><span class="nw">拡大表示を</span><span class="nw">切り替え</span></th><td><kbd>⇧⌘\</kbd></td><td><kbd>Ctrl+Shift+\</kbd></td></tr>
+            <tr><th scope="row"><span class="nw">サイドバーを</span><span class="nw">表示/非表示</span></th><td><kbd>⌃⌘S</kbd></td><td><kbd>Ctrl+Shift+B</kbd></td></tr>
+            <tr><th scope="row"><span class="nw">右に分割</span><span class="nw">（現在の</span><span class="nw">フォルダで</span><span class="nw">新規ターミナル）</span></th><td><kbd>⌘D</kbd></td><td><kbd>Ctrl+Shift+D</kbd></td></tr>
+            <tr><th scope="row"><span class="nw">下に分割</span><span class="nw">（現在の</span><span class="nw">フォルダで</span><span class="nw">新規ターミナル）</span></th><td><kbd>⇧⌘D</kbd></td><td><kbd>Ctrl+Shift+O</kbd></td></tr>
+            <tr><th scope="row"><span class="nw">次のペイン、</span><span class="nw">前のペイン</span></th><td><kbd>⌘]</kbd> <kbd>⌘[</kbd></td><td><kbd>Ctrl+Shift+]</kbd> <kbd>Ctrl+Shift+[</kbd></td></tr>
+            <tr><th scope="row"><span class="nw">左、右、上、</span><span class="nw">下のペイン</span></th><td><kbd>⌥⌘</kbd>＋矢印キー</td><td><kbd>Ctrl+Shift</kbd>＋矢印キー</td></tr>
+            <tr><th scope="row"><span class="nw">選択中の</span><span class="nw">ペインを</span><span class="nw">閉じる</span></th><td><kbd>⇧⌘W</kbd></td><td>ペインのタイトルの ×、または ⋯ メニューの「このペインを閉じる」</td></tr>
+            <tr><th scope="row"><span class="nw">文字を</span><span class="nw">大きく、</span><span class="nw">小さく、</span><span class="nw">デフォルトの</span><span class="nw">サイズに</span></th><td><kbd>⌘=</kbd> <kbd>⌘-</kbd> <kbd>⌘0</kbd></td><td><kbd>Ctrl+=</kbd>（<kbd>Ctrl+Shift+=</kbd>&nbsp;も可）<kbd>Ctrl+-</kbd> <kbd>Ctrl+0</kbd></td></tr>
+            <tr><th scope="row">フルスクリーン</th><td><kbd>⌃⌘F</kbd></td><td><kbd>F11</kbd></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-wrap">
+        <table class="keys">
+          <caption>検索と編集</caption>
+          <thead><tr><th scope="col">操作</th><th scope="col">Mac</th><th scope="col">Windows、Linux</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><span class="nw">ターミナルの</span><span class="nw">出力を検索</span></th><td><kbd>⌘F</kbd></td><td><kbd>Ctrl+Shift+F</kbd></td></tr>
+            <tr><th scope="row"><span class="nw">次の一致、</span><span class="nw">前の一致</span></th><td><kbd>⌘G</kbd> <kbd>⇧⌘G</kbd></td><td><kbd>Ctrl+Shift+G</kbd> <kbd>Ctrl+Shift+H</kbd>。検索欄では <kbd>F3</kbd> <kbd>Shift+F3</kbd>&nbsp;も使えます</td></tr>
+            <tr><th scope="row">単語単位で移動</th><td><kbd>⌥←</kbd> <kbd>⌥→</kbd></td><td><kbd>Alt+←</kbd> <kbd>Alt+→</kbd>、または <kbd>Ctrl+←</kbd> <kbd>Ctrl+→</kbd></td></tr>
+            <tr><th scope="row">行頭、行末に移動</th><td><kbd>⌘←</kbd> <kbd>⌘→</kbd></td><td><kbd>Home</kbd> <kbd>End</kbd></td></tr>
+            <tr><th scope="row">行頭まで削除</th><td><kbd>⌘⌫</kbd></td><td>bash&nbsp;と zsh&nbsp;では <kbd>Ctrl+U</kbd>、PowerShell&nbsp;では <kbd>Ctrl+Home</kbd></td></tr>
+            <tr><th scope="row"><span class="nw">ターミナル内の</span> <span class="nw">Web アドレスを</span><span class="nw">開く</span></th><td><kbd>⌘</kbd>&nbsp;を押しながらクリック</td><td><kbd>Ctrl</kbd>&nbsp;を押しながらクリック</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-wrap">
+        <table class="keys">
+          <caption>Tether</caption>
+          <thead><tr><th scope="col">操作</th><th scope="col">Mac</th><th scope="col">Windows、Linux</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><span class="nw">デバイスを</span><span class="nw">ペアリング</span></th><td><kbd>⇧⌘P</kbd></td><td><kbd>Ctrl+Shift+P</kbd></td></tr>
+            <tr><th scope="row">設定</th><td><kbd>⌘,</kbd></td><td><kbd>Ctrl+Shift+,</kbd></td></tr>
+            <tr><th scope="row">Tether&nbsp;を終了</th><td><kbd>⌘Q</kbd></td><td><kbd>Ctrl+Shift+Q</kbd></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">一覧表示では、矢印キーでサムネイルを選び、Enter&nbsp;で拡大します。履歴からの候補では、<kbd>→</kbd>&nbsp;で灰色の補完候補を確定し、<kbd>↓</kbd>&nbsp;で候補を選び、Enter&nbsp;で入力し、<kbd>Esc</kbd>&nbsp;で閉じます。Mac&nbsp;では、ターミナル内で ⌥ が Meta キーとして働きます。Windows&nbsp;と Linux&nbsp;では、<kbd>Alt+F4</kbd> または閉じるボタンでウインドウを閉じても、Tether&nbsp;はバックグラウンドに残ります。Microsoft Pinyin&nbsp;や fcitx5&nbsp;を使っていると、入力メソッドが <kbd>Ctrl+Shift+F</kbd>&nbsp;を使うことがあります。<a href="#faq-ime">よくある質問</a>をご覧ください。</p>
+
+      <!-- 設定 -->
+      <h2 id="settings">設定</h2>
+      <p>コンピュータでは、<kbd data-pc="Ctrl+Shift+,">⌘,</kbd>&nbsp;を押すか、サイドバー下部の「設定」をクリックします。スマートフォンでは、ターミナル一覧の左上にある ⋯ をタップして「設定」を選びます。</p>
+
+      <h3>通知（すべてのデバイスで共通）</h3>
+      <ul>
+        <li><strong>コマンドの終了：</strong>終了コードと所要時間も表示します。</li>
+        <li><strong>長いコマンドの基準：</strong>5&nbsp;秒、10&nbsp;秒、30&nbsp;秒、1&nbsp;分、5&nbsp;分のどれ以上動いたら長いコマンドとみなすかを選びます。デフォルトは 10&nbsp;秒です。</li>
+        <li><strong>プログラムの入力待ち：</strong>y/n&nbsp;の確認、パスワードの入力、メニューの選択など。</li>
+        <li><strong>ベルとプログラムからの通知：</strong>ターミナルのベル、またはプログラムが自分で送る通知。</li>
+        <li><strong>出力内のキーワード：</strong>20&nbsp;個まで登録できます。同じキーワードの通知は 1&nbsp;分に 1&nbsp;回までです。</li>
+      </ul>
+
+      <h3>ターミナル（このデバイスのみ）</h3>
+      <ul>
+        <li><strong>配色：</strong>「自動」「ライト」「ダーク」から選べます。変わるのはターミナル部分だけで、それ以外の画面はシステムの外観に従います。</li>
+        <li><strong>フォントサイズ：</strong>8〜22。</li>
+        <li><strong>ターミナルのサイズ：</strong>スマートフォンで、サイズが異なるときに優先する画面として「スマートフォン」か「Mac」（Windows&nbsp;や Linux&nbsp;のコンピュータに接続しているときは「コンピュータ」）を選びます。</li>
+        <li><strong>入力モード：</strong>スマートフォンで「行入力」か「即時入力」を選びます。</li>
+        <li><strong>ショートカットバー：</strong>スマートフォンで、表示するキーとその順番を選びます。</li>
+      </ul>
+
+      <h3>このコンピュータ（コンピュータのみ）</h3>
+      <p>Mac&nbsp;では、このグループは「この Mac」という名前です。</p>
+      <ul>
+        <li><strong>次回起動時にターミナルを復元：</strong>デフォルトでオンです。</li>
+        <li><strong>スマートフォン接続を許可：</strong>Tether アイコンのパネルやメニューにあるスイッチと同じです。</li>
+        <li><strong>スマートフォン用アドレス：</strong>空欄のときは、ローカルネットワークと Tailscale&nbsp;のアドレスが自動的に使われます。入力すると、ペアリングのウインドウでもこのアドレスを選べるようになり、「HTTPS アドレス」（http:// のアドレスの場合は「スマートフォン用アドレス」）と表示されます。</li>
+        <li><strong>リモートアクセスを設定：</strong><a href="#tailscale">リモートアクセス</a>のガイドを開きます。</li>
+        <li><strong>新規ターミナルのシェル：</strong>Windows&nbsp;のみ。デフォルトは「自動」で、PowerShell 7&nbsp;がインストールされていればそれを、なければ Windows&nbsp;に付属の Windows PowerShell&nbsp;を使います。PowerShell 7、Windows PowerShell、コマンド プロンプト（cmd）を選ぶこともできます。この設定は、あとから開くターミナルにだけ適用されます。</li>
+        <li><strong>バージョンとアップデート：</strong>Tether&nbsp;のバージョン、「アップデートを自動的に確認」のスイッチ、アップデートの確認とインストールのボタンがあります。<a href="#update">アップデート</a>をご覧ください。</li>
+        <li>ここでは、コンピュータの名前を確認したり、「デバイスを管理」や「ペアリング」を開いたりすることもできます。</li>
+      </ul>
+
+      <h3>スマートフォンのみの設定</h3>
+      <ul>
+        <li><strong>プッシュ通知：</strong>「オンにする」と「テスト送信」があります。<a href="#push">ロック画面の通知</a>をご覧ください。</li>
+        <li><strong>セキュリティ：</strong>このデバイスの ID、接続先のコンピュータとそのバージョン、「このデバイスのペアリングを解除」があります。</li>
+      </ul>
+      <p>「ログイン時に開く」とスリープの防止は、Tether アイコンのパネルとメニューにあります。<a href="#menubar">メニューバー、通知領域、システムトレイ</a>をご覧ください。</p>
+
+      <!-- アップデート -->
+      <h2 id="update">アップデート</h2>
+      <p>0.5.1 以降、Tether&nbsp;は自分でアップデートを確認します。0.5.0&nbsp;にはこの機能がないため、一度だけ<a href="download.html#update-manual">手動でアップデート</a>する必要があります。</p>
+
+      <h3>自動確認</h3>
+      <p>Tether&nbsp;は開いている間、GitHub&nbsp;で新しいバージョンを確認します。起動から 30&nbsp;秒後に確認し、その後は 6&nbsp;時間ごとに確認します。コンピュータがスリープから復帰したとき、前回の確認から 6&nbsp;時間以上たっていれば、すぐに確認します。新しいバージョンがあると、次のようになります。</p>
+      <ul>
+        <li>「Tether x.y.z&nbsp;が利用可能です」というシステムの通知が、リリース内容の短い要約とともに届きます。お知らせはバージョンごとに 1&nbsp;回だけです。通知をクリックすると、設定のアップデートの行が開きます。</li>
+        <li>アップデートするまで、「設定」ボタンに小さな点が表示されます。</li>
+        <li>Tether アイコンのメニューの「アップデートを確認…」が「x.y.z&nbsp;にアップデート…」に変わります。Mac&nbsp;と Windows&nbsp;では、アイコンのパネルの下部にも新しいバージョンがあることが表示されます。</li>
+      </ul>
+      <p>Tether&nbsp;に自動で確認させたくない場合は、設定で「アップデートを自動的に確認」をオフにします。定期的な確認は止まりますが、いつでも手動で確認できます。Mac&nbsp;では Tether メニューから、Windows&nbsp;と Linux&nbsp;では Tether アイコンのメニューから「アップデートを確認…」を選ぶか、設定のアップデートの行をクリックしてください。</p>
+
+      <h3>アップデートの流れ</h3>
+      <ol>
+        <li>設定を開き、「バージョン x.y.z&nbsp;が利用可能」の行で「アップデート」をクリックします。通知をクリックするか、Tether アイコンのメニューから「x.y.z&nbsp;にアップデート…」を選んでも、この行が開きます。</li>
+        <li>Tether&nbsp;が新しいバージョンをダウンロードし、進行状況を設定に表示します。ダウンロードが終わると署名と SHA-256&nbsp;を確認し、一致しない場合はインストールせずに、何が問題かを表示します。</li>
+        <li>ターミナルが開いている場合は、先に確認があり、実行中のプログラムが停止するかどうかも表示されます。「アップデートして再起動」をクリックすると続行し、「キャンセル」をクリックすると延期します。次回は、ダウンロード済みのファイルが使われます。</li>
+        <li>Tether&nbsp;はすべてのターミナルを保存して終了し、新しいバージョンをインストールしてから再び開き、「x.y.z&nbsp;にアップデートしました」と表示します。</li>
+      </ol>
+      <p>Mac&nbsp;では 0.6.1&nbsp;以降、アップデート中もターミナルのプログラムは実行を続け、Tether&nbsp;が再び開くと自動的につながります（以前のバージョンから 0.6.1&nbsp;にアップデートするときだけは停止します）。Windows&nbsp;と Linux&nbsp;では、ターミナルは元の名前と元のフォルダで、以前の出力とともに戻ってきますが、実行中だったプログラムは停止します。実行中のコマンドが終わってからアップデートするのがおすすめです。「次回起動時にターミナルを復元」をオフにしている場合、アップデート後にターミナルは戻らず、確認の画面にもそのことが表示されます。</p>
+      <p>アップデート中はスマートフォンの接続が切れますが、Tether&nbsp;が再び開いてから数秒で自動的に再接続します。ペアリングには影響しません。スマートフォンの画面はコンピュータが提供する Web ページなので、スマートフォンで Tether&nbsp;を閉じてから開き直すと、新しいバージョンの画面になります。</p>
+
+      <h3>システムごとの違い</h3>
+      <ul>
+        <li><strong>Mac：</strong>自動でアップデートするには、Tether&nbsp;が「アプリケーション」フォルダにある必要があります。ディスクイメージや「ダウンロード」フォルダから開いた場合は、先に「アプリケーション」フォルダにドラッグするよう案内されます。アップデート後に「プライバシーとセキュリティ」でもう一度許可する必要はありませんが、ローカルネットワークへのアクセスについて macOS からもう一度確認されることがあります。「許可」をクリックしてください。</li>
+        <li id="mac-folders"><strong>Mac のフォルダへのアクセス：</strong>0.6.1&nbsp;以降、ターミナルのプログラムは「Tether Terminals」が実行します。Tether&nbsp;をアップデートしたり終了したりしても、フォルダへのアクセス権は失われません。「書類」「デスクトップ」「ダウンロード」でターミナルを初めて使うとき、「Tether Terminals」のアクセスを許可するか macOS に確認されるので、「許可」をクリックしてください。答えるまで、ほかのターミナルも含め、これらのフォルダを読むプログラムは待機します。確認画面がほかのウインドウに隠れていることもあります。間違えたときは、「システム設定」→「プライバシーとセキュリティ」→「ファイルとフォルダ」でオンにできます。</li>
+        <li><strong>Windows：</strong>新しいバージョンはインストーラーのウインドウを表示せずにバックグラウンドでインストールされ、完了すると Tether&nbsp;が開きます。</li>
+        <li><strong>Linux（AppImage）：</strong>Tether&nbsp;は新しいバージョンを AppImage&nbsp;のあるフォルダにダウンロードし、古いファイルを置き換えます。そのフォルダに書き込める必要があります。</li>
+        <li><strong>Linux（.deb）：</strong>.deb&nbsp;はシステムフォルダにインストールされるため、Tether&nbsp;はファイルを置き換えられません。新しいバージョンのお知らせは届き、「ダウンロードページへ」ボタンが表示されます。Tether&nbsp;を終了して新しい .deb&nbsp;をダウンロードし、もう一度 <code class="long">sudo apt install ./file-name</code>&nbsp;を実行してから Tether&nbsp;を開いてください。設定とターミナルはそのまま残ります。</li>
+      </ul>
+      <p>アップデートの確認に失敗する場合は、<a href="#faq-update">よくある質問</a>をご覧ください。</p>
+
+      <!-- セキュリティ -->
+      <h2 id="security">セキュリティ</h2>
+      <ul>
+        <li>ターミナルのデータはすべて NaCl secretbox（XSalsa20-Poly1305）で暗号化されます。接続ごとに新しいセッション鍵を使い、どのメッセージにも増え続けるカウンタが付いているので、再送されたメッセージや順序を入れ替えたメッセージは拒否されます。</li>
+        <li>QR コードを読み取ってペアリングする場合、鍵は QR コードのリンクの <code>#</code> より後ろの部分にだけ含まれます。ブラウザは <code>#</code> より後ろの部分をネットワークに送りません。</li>
+        <li>6&nbsp;桁のコードでペアリングする場合は、スマートフォンとコンピュータがまず一度限りの X25519 鍵交換を行い、そのあとでペアリングコードをハンドシェイクの鍵に混ぜ込みます。同じネットワークで通信を傍受しても共有鍵は手に入らないので、6&nbsp;桁のコードをすべてオフラインで試すことはできません。オンラインでの推測も制限されています。ペアリングコードごとに誤入力は 5&nbsp;回までで、1&nbsp;つの IP アドレスから 5&nbsp;分以内に 10&nbsp;回失敗すると、そのアドレスはしばらく試せなくなります。</li>
+        <li>ペアリング後、スマートフォンには専用のデバイス鍵が割り当てられ、スマートフォンのブラウザに保存されます。この鍵はコンピュータからいつでも取り消せます。</li>
+        <li>WebSocket&nbsp;はクロスサイトの接続を拒否します。コンピュータの Tether&nbsp;のウインドウは、別のローカルキーを使います。</li>
+        <li>データフォルダは自分のユーザフォルダにあり、Mac&nbsp;と Linux&nbsp;では自分のアカウントだけが読み書きできます。</li>
+        <li>アップデート情報は Ed25519&nbsp;で署名されていて、公開鍵は Tether&nbsp;に組み込まれています。署名が一致しないアップデート情報は無視されます。ダウンロードしたインストーラーは、署名された情報の SHA-256&nbsp;と一致した場合にだけインストールされます。</li>
+      </ul>
+      <p class="note"><strong>公衆 <span class="nw">Wi-Fi</span>&nbsp;では：</strong>ターミナルの内容は常に暗号化されますが、ローカルネットワークでは、Web ページ自体は HTTP&nbsp;でコンピュータから読み込まれます。ホテルやカフェなど信頼できないネットワークでは、途中でページが改ざんされるおそれがあります。そうした場所では Tailscale 経由で接続してください。</p>
+
+      <!-- データとプライバシー -->
+      <h2 id="privacy">データとプライバシー</h2>
+      <p>Tether&nbsp;にはアカウントも独自のサーバもなく、利用データも収集しません。ターミナルの内容は、コンピュータとペアリングしたデバイスの間でだけやり取りされます。それ以外の場所を通るのは次の 2&nbsp;つだけです。Tailscale&nbsp;を使う場合、データは自分の Tailscale ネットワークを通り、最後まで暗号化されています。ロック画面の通知をオンにした場合、通知のタイトルと要約が暗号化され、Apple または Google&nbsp;のプッシュサービスを経由してスマートフォンに届きます。</p>
+      <p>Tether 自体がインターネットに接続するのは、アップデートの確認とダウンロードのときだけです。GitHub から公開のバージョン情報ファイルをダウンロードし、「アップデート」をクリックしたときにだけインストーラーをダウンロードします。これはブラウザで Web ページを開くのとほぼ同じです。GitHub からは IP アドレス、システムの種類、言語、Tether&nbsp;のバージョン番号が見えますが、ターミナルやペアリングしたデバイスなどの情報は見えません。これらのリクエストでは Cookie&nbsp;を送信も保存もしないので、GitHub&nbsp;が Cookie&nbsp;を使って、毎回の確認が同じコンピュータからのものだと識別することはできません。Tether&nbsp;に確認させたくない場合は、設定で「アップデートを自動的に確認」をオフにしてください。</p>
+
+      <h3>データの保存場所</h3>
+      <dl>
+        <dt>データフォルダ</dt>
+        <dd>Mac&nbsp;と Linux&nbsp;では <code>~/.tether</code>、Windows&nbsp;では <code>%USERPROFILE%\.tether</code>&nbsp;です。<code>config.json</code>&nbsp;にはポート、ローカルキー、通知の設定、プッシュ通知用の鍵、スマートフォン用アドレスが、<code>devices.json</code>&nbsp;にはペアリングしたデバイスとその鍵が、<code>restore/</code>&nbsp;にはターミナルを復元するために保存したフォルダ、名前、最近の出力が、<code>shell/</code>&nbsp;には Tether&nbsp;が zsh、bash、PowerShell&nbsp;で使う連携スクリプトが入っています。</dd>
+        <dt><span class="nw">スマートフォンから</span><span class="nw">送ったファイル</span></dt>
+        <dd>「ダウンロード」フォルダ内の Tether フォルダです。Mac&nbsp;では <code>~/Downloads/Tether</code>、Windows&nbsp;では <code>%USERPROFILE%\Downloads\Tether</code>（「ダウンロード」フォルダを移動している場合は移動先）、Linux&nbsp;では <code>~/Downloads/Tether</code> など「ダウンロード」フォルダの中です（日本語環境ではフォルダ名が「ダウンロード」になっている場合があります）。</dd>
+        <dt>ウインドウ自体の設定</dt>
+        <dd>分割のレイアウトなどです。Mac&nbsp;では <code class="long">~/Library/Application Support/Tether</code>、Windows&nbsp;では <code>%APPDATA%\Tether</code>、Linux&nbsp;では <code>~/.config/Tether</code>&nbsp;です。</dd>
+        <dt><span class="nw">アップデート用に</span><span class="nw">ダウンロードした</span><span class="nw">インストーラー</span></dt>
+        <dd>Mac&nbsp;では <code>~/Library/Caches/Tether</code>、Windows&nbsp;では <code>%LOCALAPPDATA%\tether-updater</code>、Linux&nbsp;では <code>~/.cache/tether-updater</code>&nbsp;です（AppImage&nbsp;は自分のあるフォルダに直接ダウンロードします）。古いものは、新しいバージョンをインストールすると削除されます。</dd>
+        <dt>スマートフォンのブラウザ</dt>
+        <dd>デバイス鍵とこのスマートフォンの設定が、その Web アドレス専用のストレージに保存されます。スマートフォンでペアリングを解除すると、鍵は削除されます。</dd>
+      </dl>
+      <p>データフォルダを別の場所に置くには、Tether&nbsp;を終了してから、環境変数 <code>TETHER_HOME</code>&nbsp;を付けてターミナルから起動します。</p>
+      <p><strong>Mac：</strong></p>
+      <pre class="cmd"><button class="copy" type="button" data-copy="#cmd-home-mac" aria-label="別のデータフォルダで Tether を起動する Mac 用のコマンドをコピー">コピー</button><code id="cmd-home-mac">TETHER_HOME=~/tether-data /Applications<wbr>/Tether.app<wbr>/Contents<wbr>/MacOS<wbr>/Tether</code></pre>
+      <p><strong>Windows（PowerShell&nbsp;で）：</strong></p>
+      <pre class="cmd"><button class="copy" type="button" data-copy="#cmd-home-win" aria-label="別のデータフォルダで Tether を起動する Windows 用のコマンドをコピー">コピー</button><code id="cmd-home-win">$env:TETHER_HOME = <span class="nw">"$HOME\tether-data";</span> &amp; "$env:LOCALAPPDATA\<wbr>Programs\<wbr>tether\<wbr>Tether.exe"</code></pre>
+      <p><strong>Linux：</strong>.deb&nbsp;の場合は下の 1&nbsp;行を使います。AppImage&nbsp;の場合は、<code>tether</code>&nbsp;をファイルのパスに置き換えてください。</p>
+      <pre class="cmd"><button class="copy" type="button" data-copy="#cmd-home-linux" aria-label="別のデータフォルダで Tether を起動する Linux 用のコマンドをコピー">コピー</button><code id="cmd-home-linux">TETHER_HOME=~/tether-data tether</code></pre>
+      <p>この設定はその起動時にだけ適用されます。「アプリケーション」フォルダ、スタート メニュー、アプリケーションメニューから開いたときや、ログイン時に起動したときは、デフォルトのデータフォルダが使われます。Mac&nbsp;と Linux&nbsp;では、起動に使ったターミナルのウインドウを閉じると、Tether&nbsp;も終了します。</p>
+      <p>履歴からの候補は、シェルの履歴ファイルを読み込んでメモリ上でだけ使い、コピーは保存しません。候補を使うと、最近の履歴（最大約 3,000&nbsp;件のコマンド）が暗号化されて入力中のデバイスに送られますが、ページのメモリにだけ置かれ、スマートフォンに保存されることはありません。Tether&nbsp;のターミナルで実行したコマンドは、いつもどおりシェルの履歴に記録されます。「次回起動時にターミナルを復元」をオフにすると、<code>restore/</code>&nbsp;に保存された内容は削除されます。</p>
+
+      <!-- よくある質問 -->
+      <h2 id="faq">よくある質問</h2>
+      <div class="faq">
+        <h3 id="faq-connect"><span class="nw">スマートフォンで</span><span class="nw">コンピュータの</span><span class="nw">アドレスを</span><span class="nw">開けない</span></h3>
+        <p>まず、スマートフォンとコンピュータが同じ <span class="nw">Wi-Fi</span>&nbsp;に接続していること、Tether&nbsp;の「スマートフォン接続を許可」がオンになっていることを確認してください。次に、コンピュータのシステムを確認します。</p>
+        <ul>
+          <li><strong>Mac：</strong>「システム設定」&gt;「プライバシーとセキュリティ」&gt;「ローカルネットワーク」で Tether&nbsp;がオンになっていることを確認します。ファイアウォールがオンの場合は、「システム設定」&gt;「ネットワーク」&gt;「ファイアウォール」&gt;「オプション…」で、Tether&nbsp;が「外部からの接続を許可」になっていることを確認してください（macOS 12&nbsp;では「システム環境設定」&gt;「セキュリティとプライバシー」&gt;「ファイアウォール」&gt;「ファイアウォールオプション…」）。</li>
+          <li><strong>Windows：</strong>コンピュータが使っている <span class="nw">Wi-Fi</span> ネットワークをプライベートに設定し、ファイアウォールでプライベート ネットワークでの Tether&nbsp;の通信を許可する必要があります。<a href="download.html#firewall-windows">ダウンロードページ</a>をご覧ください。</li>
+          <li><strong>Linux：</strong>ufw または firewalld&nbsp;が有効な場合は、ポート 7420&nbsp;を許可してください。<a href="download.html#firewall-linux">ダウンロードページ</a>をご覧ください。</li>
+        </ul>
+        <p>ゲスト用や社内のネットワークの中には、デバイスどうしの通信を禁止しているものがあります。その場合は <a href="#tailscale">Tailscale</a>&nbsp;を使ってください。スマートフォンでプロキシや VPN（Tailscale&nbsp;の出口ノードを含む）を使っていると、ローカルのアドレスまで引き受けてしまい、開けないことがあります。オフにしてもう一度試すか、ローカルのアドレスには直接接続するように設定してください。</p>
+
+        <h3><span class="nw">コンピュータのアドレスが変わり、</span><span class="nw">ホーム画面の Tether&nbsp;が接続できない</span></h3>
+        <p>ホーム画面のアイコンは、ペアリングしたときのアドレスを覚えています。ルーターがコンピュータに新しい IP アドレスを割り当てたときは、新しいアドレスでもう一度ペアリングしてください。これを避けるには、ルーターの設定でコンピュータに固定の IP アドレスを割り当てるか、変わることのない Tailscale&nbsp;のアドレスでペアリングします。</p>
+
+        <h3><span class="nw">ホーム画面から</span> <span class="nw">Tether&nbsp;を開くと、</span><span class="nw">もう一度</span><span class="nw">ペアリングを</span><span class="nw">求められる</span></h3>
+        <p>iPhone&nbsp;では、ホーム画面の Tether&nbsp;と Safari&nbsp;はストレージを共有していません。ペアリング後に表示される案内を開いたまま Tether&nbsp;をホーム画面に追加すれば、サインイン状態も引き継がれます。すでに案内を閉じてしまった場合は、ホーム画面から開いた Tether&nbsp;で 6&nbsp;桁のペアリングコードを入力して、もう一度ペアリングしてください。</p>
+
+        <h3><span class="nw">ノート&nbsp;PC&nbsp;を</span><span class="nw">閉じても、</span><span class="nw">スマートフォンから</span><span class="nw">接続できますか？</span></h3>
+        <p>できません。コンピュータがスリープしている間は、スマートフォンから接続できません。スリープの防止で止められるのはアイドル時のスリープだけで、外部ディスプレイにつないで閉じたまま使っている場合を除き、ふたを閉じるとスリープします。モダンスタンバイを使う Windows&nbsp;のノート PC&nbsp;の中には、ディスプレイがオフになるとスリープし、スマートフォンの接続が切れるものもあります。</p>
+
+        <h3><span class="nw">Tether&nbsp;を</span><span class="nw">終了すると、</span><span class="nw">ターミナルの</span><span class="nw">プログラムは</span><span class="nw">どうなりますか？</span></h3>
+        <p>Mac&nbsp;では選べます。「実行したまま終了」を選ぶと、バックグラウンドで実行を続け、次に Tether&nbsp;を開いたときにつながります。「すべて停止して終了」を選ぶと停止します。コンピュータを再起動すると、すべて停止します。Windows&nbsp;と Linux&nbsp;では、終了すると停止します。次に Tether&nbsp;を開くと、ターミナルは元のフォルダで、名前と最近の出力とともに戻ってくるので、プログラムはもう一度起動してください。ウインドウを閉じるだけなら、何も止まりません。</p>
+
+        <h3><span class="nw">ポート 7420&nbsp;が</span><span class="nw">使用中、</span><span class="nw">または</span><span class="nw">使用できないと</span><span class="nw">表示される</span></h3>
+        <p>たいていは、コマンドラインから起動したものなど、別の Tether&nbsp;がすでに実行中です。先にそれを終了してから、アプリを開いてください。ほかのプログラムが 7420&nbsp;を使っている場合は、データフォルダの <code>config.json</code>&nbsp;にある <code>"port"</code>&nbsp;を別の番号に変えてから Tether&nbsp;を開きます。その後、スマートフォンは新しいアドレスでもう一度ペアリングする必要があります。</p>
+        <p>Hyper-V、WSL、Docker&nbsp;がインストールされている Windows&nbsp;では、7420&nbsp;を含む範囲のポートがシステムに予約され、Tether&nbsp;が使えないことがあります。PowerShell&nbsp;で次の 1&nbsp;行を実行して予約されている範囲を確認し、その範囲外のポートを選んでください。</p>
+        <pre class="cmd"><button class="copy" type="button" data-copy="#cmd-ports" aria-label="予約されているポートを表示するコマンドをコピー">コピー</button><code id="cmd-ports">netsh int ipv4 show excludedportrange protocol=tcp</code></pre>
+
+        <h3 id="faq-linux-tray"><span class="nw">Linux&nbsp;で</span> <span class="nw">Tether&nbsp;の</span><span class="nw">トレイアイコンが</span><span class="nw">見当たらない</span></h3>
+        <p>GNOME&nbsp;には、標準ではシステムトレイがありません。Ubuntu&nbsp;にはトレイの拡張機能が入っているので、何もする必要はありません。Fedora&nbsp;や Debian などの標準の GNOME&nbsp;では、「AppIndicator and KStatusNotifierItem Support」拡張機能をインストールし、「拡張機能」アプリでオンにしてから、ログアウトしてもう一度ログインしてください。KDE、Xfce、Cinnamon などのデスクトップには、最初からトレイがあります。</p>
+        <p><strong>Fedora：</strong></p>
+        <pre class="cmd"><button class="copy" type="button" data-copy="#cmd-ext-dnf" aria-label="Fedora でトレイの拡張機能をインストールするコマンドをコピー">コピー</button><code id="cmd-ext-dnf">sudo dnf install <span class="nw">gnome-shell-extension-appindicator</span></code></pre>
+        <p><strong>Debian：</strong></p>
+        <pre class="cmd"><button class="copy" type="button" data-copy="#cmd-ext-apt" aria-label="Debian でトレイの拡張機能をインストールするコマンドをコピー">コピー</button><code id="cmd-ext-apt">sudo apt install <span class="nw">gnome-shell-extension-appindicator</span></code></pre>
+        <p>トレイがなくても Tether&nbsp;は使えます。ウインドウを閉じると見えなくなるだけで、バックグラウンドで動作し続け、スマートフォンからも接続できます。ウインドウを戻すには、もう一度 Tether&nbsp;を開いてください（.deb&nbsp;の場合はアプリケーションメニューから開き、AppImage&nbsp;の場合はファイルをもう一度実行します）。終了するには、ウインドウで <kbd>Ctrl+Shift+Q</kbd>&nbsp;を押します。「ログイン時に開く」がオンの場合、ログイン後に Tether&nbsp;はウインドウを開かないので、同じ方法でウインドウを表示してください。</p>
+
+        <h3 id="faq-linux-notify"><span class="nw">Linux&nbsp;の</span><span class="nw">通知に</span><span class="nw">ボタンが</span><span class="nw">ないのは</span><span class="nw">なぜですか？</span></h3>
+        <p>Linux&nbsp;で Tether&nbsp;が表示するシステムの通知には、返答ボタンも返信欄もありません。そのため、y/n&nbsp;の質問や番号付きのメニューに通知の中で答えたり、AI アシスタントへの返信を入力したりすることはできません。これらの通知の最後には「クリックしてターミナルを開き、回答してください」と表示されます。クリックすると Tether&nbsp;とそのターミナルが開き、ターミナル上部のバーに返答ボタンがあります。</p>
+        <p>通知サービスによっては（Xfce など）、通知に View などのボタンが追加されます。そのボタンをクリックしても、通知をクリックしたときと同じようにそのターミナルが開きます。</p>
+        <p>GNOME&nbsp;の Wayland セッションでは、通知やトレイメニューをクリックしても Tether&nbsp;のウインドウが前面に出ず、「“Tether”の準備ができました」と表示されることがあります。その表示をクリックしてください。</p>
+
+        <h3 id="faq-windows-shell"><span class="nw">Windows&nbsp;では、</span><span class="nw">どのシェルが</span><span class="nw">使われますか？</span></h3>
+        <p>PowerShell 7（pwsh）がインストールされていればそれを、なければ Windows&nbsp;に付属の Windows PowerShell&nbsp;を使います。代わりにコマンド プロンプト（cmd）を使うには、「設定」&gt;「新規ターミナルのシェル」で選んでください。それ以降に開くターミナルで使われます。</p>
+        <p>ARM 版の Windows PC（Snapdragon 搭載のノート PC など）では、PowerShell 7&nbsp;のインストールをおすすめします。付属の Windows PowerShell&nbsp;は ARM&nbsp;では起動がとても遅く、テストに使ったマシンでは、新しいターミナルを開くたびに起動まで 20〜30&nbsp;秒かかりましたが、PowerShell 7&nbsp;では 1&nbsp;秒未満でした。Microsoft Store&nbsp;で PowerShell&nbsp;を検索するか、<code>winget install Microsoft.PowerShell</code>&nbsp;を実行してください。インストールすると、新しいターミナルで自動的に使われます。</p>
+        <p><strong>PowerShell：</strong><code>$PROFILE</code>&nbsp;はいつもどおり読み込まれ、<span class="nw">oh-my-posh</span>&nbsp;や starship などのプロンプトも使えます。Tether&nbsp;はコマンドの開始と終了、終了コード、現在のフォルダを認識し、履歴からの候補には PSReadLine&nbsp;の履歴を使います。PSReadLine&nbsp;がない場合（スクリーンリーダーの実行中や、モジュールを削除した場合など）も、フォルダと履歴は使えますが、コマンドの実行中かどうかを Tether&nbsp;が判断できないため、コマンドの終了やプログラムの入力待ちは通知されません。</p>
+        <p><strong>コマンド プロンプト（cmd）：</strong>使えますが、一部の機能は使えません。コマンドの終了の通知には終了コードが含まれず、cmd&nbsp;には履歴ファイルがないため、候補には Tether&nbsp;で実行したコマンドだけが表示されます。Clink&nbsp;を使っている場合や、AutoRun&nbsp;でプロンプトを変えている場合は、Tether&nbsp;はコマンドの開始と終了を判断できず、現在のフォルダにも追従できません。</p>
+        <p>このバージョンでは、Git Bash&nbsp;や WSL&nbsp;をまだ直接は使えません。PowerShell&nbsp;のターミナルで <code>wsl</code>&nbsp;や <code>bash</code>&nbsp;を実行することはできますが、その中のコマンドやフォルダは Tether から認識できません。</p>
+
+        <h3 id="faq-shell"><span class="nw">fish などの</span><span class="nw">シェルを</span><span class="nw">使っている</span></h3>
+        <p>使えます。Tether&nbsp;のシェル連携は、現在 zsh、bash、PowerShell&nbsp;に対応しています。ほかのシェルでは、フォアグラウンドのプロセスを見てコマンドが実行中かどうかを判断し、終了コードと履歴からの候補はありません。Linux&nbsp;の bash&nbsp;は、ほかのターミナルと同じように <code>~/.bashrc</code>&nbsp;を読み込みます。Mac&nbsp;ではログインシェルとして実行され、<code>~/.bash_profile</code> などを読み込みます。</p>
+
+        <h3 id="faq-ime"><span class="nw">Windows&nbsp;や</span> <span class="nw">Linux&nbsp;で</span> <span class="nw">Ctrl+Shift+F&nbsp;が</span><span class="nw">効かない</span></h3>
+        <p>Microsoft Pinyin&nbsp;と fcitx5&nbsp;は、デフォルトで Ctrl+Shift+F&nbsp;を簡体字と繁体字の切り替えに使うため、その入力メソッドがオンの間は、入力メソッドが先にキーを受け取ります。入力メソッドの設定でショートカットをオフにするか、ツールバーの ⋯ メニューの「ターミナル内を検索」を使ってください。</p>
+
+        <h3><span class="nw">Intel プロセッサ搭載の</span> <span class="nw">Mac&nbsp;で</span><span class="nw">使えますか？</span></h3>
+        <p>はい。0.5.1 から使えます。ダウンロードするときに Intel 版を選んでください。</p>
+
+        <h3 id="faq-beta" data-beta-any hidden>「ベータ版」とは何ですか？</h3>
+        <p data-beta-any hidden>ダウンロードページで「ベータ版」と表示されているバージョンも、機能はほかと同じで、自動でアップデートされます。まだ多くの実機で試されていないため、一部のコンピュータでは問題が起きることがあります。</p>
+        <p data-beta="windows" hidden><strong>Windows：</strong>まだ多くのコンピュータで試されていません。一部のコンピュータでは、PowerShell&nbsp;のコマンドの認識や、システムの通知の返答ボタンが正しく動作しない場合があります。</p>
+        <p data-beta="linux" hidden><strong>Linux：</strong>ディストリビューションとデスクトップ環境の種類が多く、トレイ、通知、ウインドウの動作がそれぞれ異なります。トレイと通知については、上の 2&nbsp;つの質問をご覧ください。</p>
+
+        <h3 id="faq-update"><span class="nw">アップデートの</span><span class="nw">確認に失敗した</span></h3>
+        <p>アップデートの確認とダウンロードには、GitHub&nbsp;に接続できる必要があります。手動での確認がうまくいかないと、設定の行に「アップデートを確認できませんでした」と表示され、その下に理由が表示されます。「ネットワークに接続できませんでした。しばらくしてからもう一度お試しください。」は GitHub&nbsp;に接続できなかったことを（中国本土では GitHub&nbsp;に接続できない、または遅いことがあります）、「アップデート情報がまだありません。しばらくしてからもう一度お試しください。」は通常、新しいバージョンの公開作業中であることを、「アップデートサーバがエラーを返しました」は GitHub 側で問題が起きたことを示します。「再試行」をクリックすると、もう一度確認します。自動確認が失敗しても、作業の邪魔はしません。Tether&nbsp;はシステムのプロキシ設定を使います。</p>
+        <p>新しいバージョンのダウンロードがうまくいかない場合は、行にその理由が表示されます（「ダウンロードしたファイルの検証に失敗したため、削除しました。もう一度お試しください。」など）。「再試行」をクリックすると、もう一度ダウンロードします。それでもうまくいかない場合は、しばらくしてからもう一度試すか、<a href="download.html">ダウンロードページ</a>から新しいバージョンをダウンロードして、最初と同じ方法でインストールしてください。データとペアリングはそのまま残ります。</p>
+
+        <h3><span class="nw">Android スマートフォンに</span> <span class="nw">Chrome&nbsp;がない</span></h3>
+        <p>Tether&nbsp;が対応しているのは Android&nbsp;の Chrome&nbsp;です。ほかのブラウザでの動作は保証していません。Google&nbsp;のサービスがないスマートフォンではロック画面の通知を受け取れませんが、Tether&nbsp;を開いている間の通知はいつもどおり届きます。</p>
+
+        <h3>同じ <span class="nw">Wi-Fi</span>&nbsp;にいる人に、<span class="nw">ターミナルを</span><span class="nw">見られることは</span><span class="nw">ありますか？</span></h3>
+        <p>自宅や職場のネットワークでは見られません。ほかの人もコンピュータのアドレスを開くことはできますが、ペアリングしなければ接続できず、送られる内容は暗号化されています。ホテルやカフェなどの公衆 <span class="nw">Wi-Fi</span>&nbsp;では、<a href="#security">セキュリティ</a>の最後の注意をお読みのうえ、できれば Tailscale 経由で接続してください。不安なときは、いつでも「スマートフォン接続を許可」をオフにできます。</p>
+      </div>
+
+      <!-- リリースノート -->
+      <h2 id="changelog">リリースノート</h2>
+      <div class="changes">
+        <h3>0.6.1<span data-rel="date" data-rel-show="date" data-if-version="0.6.1" hidden></span></h3>
+        <ul>
+          <li>プログラムが止まらない（Mac）：Tether のアップデート中も、ターミナルのプログラムは実行を続けます。再び開くと自動的につながり、その間の出力も表示されます。終了するときは「実行したまま終了」か「すべて停止して終了」を選べます。以前のバージョンから 0.6.1 にアップデートする今回だけは、プログラムが停止します。アップデート後、「書類」「デスクトップ」「ダウンロード」でターミナルを初めて使うとき、「Tether Terminals」のアクセスを許可するか macOS に確認されます。「許可」をクリックすれば、次回以降のアップデートでは確認されません。</li>
+          <li>パスとリンクを開く：⌘（Windows と Linux では Ctrl）を押しながらターミナル内のファイルパスをクリックすると、プレビューできます。長くて複数行に折り返されたパスも認識します。Web アドレスは、クリックするだけでブラウザで開きます。Claude Code のリンクも同じです。</li>
+          <li>別のアプリで開く（パソコン）：ファイルのプレビュー中に、右上で開くアプリを選べます。選んだアプリはファイルの種類ごとに記憶されます。ファイルやターミナル内のパスを右クリックすると、開く、パスをコピー、Finder で表示ができます。ほかのプログラムがファイルを変更すると、プレビューも更新されます。</li>
+          <li>スタイルとフォント：標準、黒曜石、金彩、青磁、モノクロの 5 つのスタイルから選べます。どれにもライトとダークがあり、ターミナルの配色も変わります。ターミナルのフォントも選べます。漢字の間隔が広すぎる問題と、右端の文字が欠ける問題も直しました。</li>
+          <li>変更を見る：ターミナルが Git リポジトリの中にあるとき、コミットしていない変更と直前のコミットを、ファイルごとに 1 行ずつ確認できます。AI アシスタントが返答を待っているときは、その表示からも開けます。</li>
+          <li>コピーとペースト：ファイルやフォルダをコピーしてペーストすると、パスが入力されます。SSH ターミナルでは、先にそのホストへアップロードします。ペーストした文字に隠れたコマンドが勝手に実行されることはありません。「直前のコマンドの出力をコピー」で、選択の手間も省けます。</li>
+          <li>通知：成功、失敗、返答待ちをアイコンと色で見分けられ、複数の通知は重ねて表示されます。通知音は設定でオンにできます。</li>
+          <li>スマートフォン：開くときに顔または指紋での認証を求めるように設定できます（HTTPS のアドレスが必要です）。送信していない文字は、ターミナルごとに残ります。</li>
+        </ul>
+
+        <h3>0.6.0<span data-rel="date" data-rel-show="date" data-if-version="0.6.0" hidden></span></h3>
+        <ul>
+          <li>SSH ホスト：<code>~/.ssh/config</code> を自動で読み込み（Include や踏み台ホストを含む）、Tether 内からホストを追加することもできます。初回接続ではホストのフィンガープリントを表示し、切断後は Enter か「再接続」で同じフォルダに戻ります。「セッションを保持」で tmux を使って画面を残せるほか、Mosh、パスワードの保存、SSH 鍵の管理に対応します。</li>
+          <li>リモートファイル（SFTP）と 2 ペイン転送：SSH ターミナルからリモートのファイルを閲覧し、プレビュー、アップロード、ダウンロード、名前の変更、削除ができます。コンピュータの広い画面では左がこのコンピュータ、右がリモートになり、ファイルをドラッグするか「コピー先」を選んで転送でき、名前が重複するときは上書きせず別の名前にします。</li>
+          <li>ファイルパネル：フォルダ全体をサブフォルダごとアップロードできます。別のパソコンにあるファイルも、このウインドウのファイルパネルから表示、プレビュー、アップロードできます。</li>
+          <li>ポート転送（ローカル、リモート、SOCKS プロキシ）、コマンドスニペット（入力候補にも表示）、SSH 鍵の管理。</li>
+          <li>手動で入力した <code>ssh</code> や <code>mosh</code> も認識します。SSH ホストメニューは 5 台を超えると検索欄が付き、広い画面ではセッションを検索でき、分割したペインのターミナルはその場で再接続できます。</li>
+          <li>修正：起動中のポート転送を停止できない、SFTP の初回接続がタイムアウトしたあと待ち続ける、複数ホストのコマンド履歴が上書きし合う、プッシュ購読にタイムアウトがない、Windows で更新をキャンセルすると Tether が戻らない、別のパソコンの一覧が定期更新されるときにキーボードのフォーカスとスクロール位置が失われる、などの問題。</li>
+        </ul>
+
+        <h3>0.5.1<span data-rel="date" data-rel-show="date" data-if-version="0.5.1" hidden></span></h3>
+        <ul>
+          <li>Tether&nbsp;が Windows&nbsp;と Linux&nbsp;で使えるようになりました。Windows&nbsp;ではデフォルトで PowerShell&nbsp;を使います。ショートカットは Ctrl+Shift&nbsp;とキーの組み合わせなので、通常の Ctrl&nbsp;の組み合わせはいつもどおりターミナルに送られます。</li>
+          <li>Intel プロセッサ搭載の Mac&nbsp;でも動作するようになりました。</li>
+          <li>アップデートの自動確認：新しいバージョンが出ると、Tether&nbsp;が一度だけお知らせします。「アップデート」をクリックすると、Tether&nbsp;がインストールして再起動し、ターミナルを復元します。</li>
+          <li>最大 9&nbsp;個のペインによる分割表示：サイドバーのターミナルを任意のペインの端までドラッグし、<kbd data-pc="Ctrl+Shift">⌥⌘</kbd>＋矢印キーでペイン間を移動できます。すべてのペインを同じ大きさにすることもできます。</li>
+          <li>リモートアクセスのガイドが、Tailscale&nbsp;のインストール、HTTPS アドレスの有効化、スマートフォンの再ペアリング、ロック画面の通知の有効化までを順番に案内し、終わったステップには自動でチェックを付けます。</li>
+        </ul>
+
+        <h3>0.5.0<span>2026年10月11日</span></h3>
+        <ul>
+          <li>分割表示：サイドバーのターミナルを別のターミナルにドラッグすると、左右または上下に分割できます。<kbd>⌘D</kbd>&nbsp;と <kbd>⇧⌘D</kbd>&nbsp;で、現在のフォルダの新しいターミナルを開きます。</li>
+          <li>入力待ちのプログラムの検出を改善：inquirer&nbsp;や clack などのツールからの質問、ssh&nbsp;のフィンガープリントの確認、terraform&nbsp;の <code>Enter a value:</code>&nbsp;に対応しました。回答済みの質問で再び通知されることはなくなりました。</li>
+          <li>Claude Code&nbsp;への返信とその通知を修正しました。</li>
+          <li>iPad&nbsp;と Android タブレット向けのタッチ操作用レイアウトを追加しました。</li>
+          <li>スマートフォンのショートカットバーに ⌥ と ⇧ を追加しました。</li>
+          <li>アプリ全体を見直し、安定性に関する多くの問題を修正しました。ページはクラッシュしても自動的に復帰します。ターミナルは Tether&nbsp;の終了前に保存され、システム終了やログアウトのときにダイアログが表示されなくなりました。</li>
+        </ul>
+
+        <h3>0.4.1</h3>
+        <ul>
+          <li>設定を少し改善しました。ターミナルの配色の選択肢にプレビューが表示され、ページのスクロールがなめらかになりました。</li>
+        </ul>
+
+        <h3>0.4.0</h3>
+        <ul>
+          <li>終了や再起動のあとに、ターミナルが復元されるようになりました。</li>
+          <li>AI アシスタントを認識するようになりました：Claude Code、Codex、Gemini、Aider、OpenCode など。</li>
+          <li>Mac&nbsp;のシステム通知に対応し、ボタンをクリックして返答できるようになりました。</li>
+          <li><kbd>⌘F</kbd>&nbsp;で検索できるようになりました。</li>
+        </ul>
+      </div>
+
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <ul class="footer-links">
+        <li><a href="index.html">概要</a></li>
+        <li><a href="docs.html">ドキュメント</a></li>
+        <li><a href="download.html">ダウンロード</a></li>
+        <li><a href="docs.html#changelog">リリースノート</a></li>
+      </ul>
+      <p>Tether <span data-rel="version">0.6.1</span>。コンピュータ：macOS 12 以降、Windows 10 または 11、64&nbsp;ビット版 Linux。スマートフォン：iPhone&nbsp;の Safari、または Android&nbsp;の Chrome。</p>
+      <div class="footer-end">
+        <p>Copyright © 2026 Tether</p>
+        <nav class="footer-lang" aria-label="言語">
+          <ul>
+            <li><a href="../en/docs.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+            <li><a href="../docs.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh-CN">简体中文</a></li>
+            <li><a href="../es/docs.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+            <li><a href="../de/docs.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+            <li><a href="../ja/docs.html" hreflang="ja" lang="ja" data-lang="ja" aria-current="page">日本語</a></li>
+            <li><a href="../fr/docs.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/release.js"></script>
+  <script src="../assets/site.js"></script>
+</body>
+</html>

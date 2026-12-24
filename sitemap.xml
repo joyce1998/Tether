@@ -1,6 +1,201 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://joyce1998.github.io/Tether/</loc><lastmod>2026-10-13</lastmod></url>
-  <url><loc>https://joyce1998.github.io/Tether/download.html</loc><lastmod>2026-10-13</lastmod></url>
-  <url><loc>https://joyce1998.github.io/Tether/docs.html</loc><lastmod>2026-10-13</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://joyce1998.github.io/Tether/</loc>
+    <lastmod>2026-10-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://joyce1998.github.io/Tether/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joyce1998.github.io/Tether/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://joyce1998.github.io/Tether/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://joyce1998.github.io/Tether/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://joyce1998.github.io/Tether/ja/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joyce1998.github.io/Tether/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joyce1998.github.io/Tether/en/"/>
+  </url>
+  <url>
+    <loc>https://joyce1998.github.io/Tether/en/</loc>
+    <lastmod>2026-10-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://joyce1998.github.io/Tether/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joyce1998.github.io/Tether/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://joyce1998.github.io/Tether/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://joyce1998.github.io/Tether/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://joyce1998.github.io/Tether/ja/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joyce1998.github.io/Tether/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joyce1998.github.io/Tether/en/"/>
+  </url>
+  <url>
+    <loc>https://joyce1998.github.io/Tether/es/</loc>
+    <lastmod>2026-10-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://joyce1998.github.io/Tether/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joyce1998.github.io/Tether/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://joyce1998.github.io/Tether/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://joyce1998.github.io/Tether/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://joyce1998.github.io/Tether/ja/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joyce1998.github.io/Tether/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joyce1998.github.io/Tether/en/"/>
+  </url>
+  <url>
+    <loc>https://joyce1998.github.io/Tether/de/</loc>
+    <lastmod>2026-10-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://joyce1998.github.io/Tether/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joyce1998.github.io/Tether/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://joyce1998.github.io/Tether/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://joyce1998.github.io/Tether/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://joyce1998.github.io/Tether/ja/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joyce1998.github.io/Tether/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joyce1998.github.io/Tether/en/"/>
+  </url>
+  <url>
+    <loc>https://joyce1998.github.io/Tether/ja/</loc>
+    <lastmod>2026-10-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://joyce1998.github.io/Tether/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joyce1998.github.io/Tether/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://joyce1998.github.io/Tether/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://joyce1998.github.io/Tether/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://joyce1998.github.io/Tether/ja/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joyce1998.github.io/Tether/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joyce1998.github.io/Tether/en/"/>
+  </url>
+  <url>
+    <loc>https://joyce1998.github.io/Tether/fr/</loc>
+    <lastmod>2026-10-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://joyce1998.github.io/Tether/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joyce1998.github.io/Tether/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://joyce1998.github.io/Tether/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://joyce1998.github.io/Tether/de/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://joyce1998.github.io/Tether/ja/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joyce1998.github.io/Tether/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joyce1998.github.io/Tether/en/"/>
+  </url>
+  <url>
+    <loc>https://joyce1998.github.io/Tether/download.html</loc>
+    <lastmod>2026-10-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://joyce1998.github.io/Tether/download.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joyce1998.github.io/Tether/en/download.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://joyce1998.github.io/Tether/es/download.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://joyce1998.github.io/Tether/de/download.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://joyce1998.github.io/Tether/ja/download.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joyce1998.github.io/Tether/fr/download.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joyce1998.github.io/Tether/en/download.html"/>
+  </url>
+  <url>
+    <loc>https://joyce1998.github.io/Tether/en/download.html</loc>
+    <lastmod>2026-10-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://joyce1998.github.io/Tether/download.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joyce1998.github.io/Tether/en/download.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://joyce1998.github.io/Tether/es/download.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://joyce1998.github.io/Tether/de/download.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://joyce1998.github.io/Tether/ja/download.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joyce1998.github.io/Tether/fr/download.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joyce1998.github.io/Tether/en/download.html"/>
+  </url>
+  <url>
+    <loc>https://joyce1998.github.io/Tether/es/download.html</loc>
+    <lastmod>2026-10-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://joyce1998.github.io/Tether/download.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joyce1998.github.io/Tether/en/download.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://joyce1998.github.io/Tether/es/download.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://joyce1998.github.io/Tether/de/download.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://joyce1998.github.io/Tether/ja/download.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joyce1998.github.io/Tether/fr/download.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joyce1998.github.io/Tether/en/download.html"/>
+  </url>
+  <url>
+    <loc>https://joyce1998.github.io/Tether/de/download.html</loc>
+    <lastmod>2026-10-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://joyce1998.github.io/Tether/download.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joyce1998.github.io/Tether/en/download.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://joyce1998.github.io/Tether/es/download.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://joyce1998.github.io/Tether/de/download.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://joyce1998.github.io/Tether/ja/download.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joyce1998.github.io/Tether/fr/download.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joyce1998.github.io/Tether/en/download.html"/>
+  </url>
+  <url>
+    <loc>https://joyce1998.github.io/Tether/ja/download.html</loc>
+    <lastmod>2026-10-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://joyce1998.github.io/Tether/download.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joyce1998.github.io/Tether/en/download.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://joyce1998.github.io/Tether/es/download.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://joyce1998.github.io/Tether/de/download.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://joyce1998.github.io/Tether/ja/download.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joyce1998.github.io/Tether/fr/download.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joyce1998.github.io/Tether/en/download.html"/>
+  </url>
+  <url>
+    <loc>https://joyce1998.github.io/Tether/fr/download.html</loc>
+    <lastmod>2026-10-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://joyce1998.github.io/Tether/download.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joyce1998.github.io/Tether/en/download.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://joyce1998.github.io/Tether/es/download.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://joyce1998.github.io/Tether/de/download.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://joyce1998.github.io/Tether/ja/download.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joyce1998.github.io/Tether/fr/download.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joyce1998.github.io/Tether/en/download.html"/>
+  </url>
+  <url>
+    <loc>https://joyce1998.github.io/Tether/docs.html</loc>
+    <lastmod>2026-10-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://joyce1998.github.io/Tether/docs.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joyce1998.github.io/Tether/en/docs.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://joyce1998.github.io/Tether/es/docs.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://joyce1998.github.io/Tether/de/docs.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://joyce1998.github.io/Tether/ja/docs.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joyce1998.github.io/Tether/fr/docs.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joyce1998.github.io/Tether/en/docs.html"/>
+  </url>
+  <url>
+    <loc>https://joyce1998.github.io/Tether/en/docs.html</loc>
+    <lastmod>2026-10-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://joyce1998.github.io/Tether/docs.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joyce1998.github.io/Tether/en/docs.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://joyce1998.github.io/Tether/es/docs.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://joyce1998.github.io/Tether/de/docs.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://joyce1998.github.io/Tether/ja/docs.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joyce1998.github.io/Tether/fr/docs.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joyce1998.github.io/Tether/en/docs.html"/>
+  </url>
+  <url>
+    <loc>https://joyce1998.github.io/Tether/es/docs.html</loc>
+    <lastmod>2026-10-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://joyce1998.github.io/Tether/docs.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joyce1998.github.io/Tether/en/docs.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://joyce1998.github.io/Tether/es/docs.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://joyce1998.github.io/Tether/de/docs.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://joyce1998.github.io/Tether/ja/docs.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joyce1998.github.io/Tether/fr/docs.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joyce1998.github.io/Tether/en/docs.html"/>
+  </url>
+  <url>
+    <loc>https://joyce1998.github.io/Tether/de/docs.html</loc>
+    <lastmod>2026-10-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://joyce1998.github.io/Tether/docs.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joyce1998.github.io/Tether/en/docs.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://joyce1998.github.io/Tether/es/docs.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://joyce1998.github.io/Tether/de/docs.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://joyce1998.github.io/Tether/ja/docs.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joyce1998.github.io/Tether/fr/docs.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joyce1998.github.io/Tether/en/docs.html"/>
+  </url>
+  <url>
+    <loc>https://joyce1998.github.io/Tether/ja/docs.html</loc>
+    <lastmod>2026-10-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://joyce1998.github.io/Tether/docs.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joyce1998.github.io/Tether/en/docs.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://joyce1998.github.io/Tether/es/docs.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://joyce1998.github.io/Tether/de/docs.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://joyce1998.github.io/Tether/ja/docs.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joyce1998.github.io/Tether/fr/docs.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joyce1998.github.io/Tether/en/docs.html"/>
+  </url>
+  <url>
+    <loc>https://joyce1998.github.io/Tether/fr/docs.html</loc>
+    <lastmod>2026-10-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://joyce1998.github.io/Tether/docs.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joyce1998.github.io/Tether/en/docs.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://joyce1998.github.io/Tether/es/docs.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://joyce1998.github.io/Tether/de/docs.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://joyce1998.github.io/Tether/ja/docs.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://joyce1998.github.io/Tether/fr/docs.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joyce1998.github.io/Tether/en/docs.html"/>
+  </url>
 </urlset>

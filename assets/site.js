@@ -1,7 +1,9 @@
 /* Tether 网站的脚本：
    - 按发布信息（release.js 里的 window.TETHER_RELEASE）填好下载链接、版本、日期、文件大小和 SHA-256；
    - 认出访客用的系统，标出推荐的安装包（三个系统的安装包一直都在页面上）；
-   - 拷贝按钮、文档目录。
+   - 拷贝按钮、文档目录；
+   - 语言：脚本写出来的文字按 <html lang> 从 TEXT 里取。浏览器的语言和页面不一样、访客又没选过语言时，
+     顶部提示一句这一页还有哪种语言的版本。不自动跳转：搜索引擎看到的就是页面本来的样子。
    没有外部依赖，不联网，不统计访客，也不管主题（主题全由 CSS 跟随系统）。
    关掉 JavaScript 时，下载按钮都指向 GitHub 的发布页。 */
 (function () {
@@ -15,6 +17,80 @@
 
   var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
   var closest = function (el, sel) { return el && el.closest ? el.closest(sel) : null; };
+
+  /* ---------- 语言 ---------- */
+  var LOCALES = ['zh-CN', 'en', 'es', 'de', 'ja', 'fr'];
+  // 和 App 的规则一样（web/js/i18n.js 的 negotiate）：按顺序找第一个认得的语言，zh、zh-CN、zh-Hans… 是简体中文；
+  // 繁体中文（zh-TW、zh-HK、zh-MO、zh-Hant…）只是退而求其次，列表里没有别的能用的语言才用简体中文；都对不上就用英文
+  function negotiate(tags) {
+    var hant = false;
+    for (var i = 0; i < tags.length; i++) {
+      var parts = String(tags[i] || '').trim().replace(/_/g, '-').toLowerCase().split('-');
+      if (parts[0] === 'zh') {
+        var hantRegion = parts.some(function (p) { return p === 'tw' || p === 'hk' || p === 'mo'; });
+        var weak = parts.indexOf('hant') >= 0 || (parts.indexOf('hans') < 0 && hantRegion);
+        if (!weak) return 'zh-CN';
+        hant = true;
+      } else if (LOCALES.indexOf(parts[0]) > 0) {
+        return parts[0];
+      }
+    }
+    return hant ? 'zh-CN' : 'en';
+  }
+  var LANG = negotiate([document.documentElement.lang]);
+
+  // 脚本写到页面上的文字，每种语言一份。{name} 这样的是占位符。
+  // also / go / close / region 是顶部提示条的文字：提示条用访客的语言写，所以每种语言都要有
+  var TEXT = {
+    'zh-CN': {
+      pick: { 'mac-arm64-dmg': 'Apple 芯片 · DMG', 'mac-x64-dmg': 'Intel 处理器 · DMG', 'win-x64-nsis': 'x64 安装程序', 'win-arm64-nsis': 'ARM64 安装程序' },
+      mb: 'MB', bytes: '字节', onMac: 'Mac 上是 {keys}',
+      copy: '拷贝', copyHash: '拷贝 {name} 的 SHA-256', copied: '已拷贝', copiedLong: '已拷贝到剪贴板',
+      copyFailed: '请手动选择', copyFailedLong: '没能拷贝，请手动选择文字',
+      also: '这个页面也有简体中文版。', go: '切换到简体中文', close: '关闭', region: '语言'
+    },
+    en: {
+      pick: { 'mac-arm64-dmg': 'Apple silicon · DMG', 'mac-x64-dmg': 'Intel · DMG', 'win-x64-nsis': 'x64 installer', 'win-arm64-nsis': 'ARM64 installer' },
+      mb: 'MB', bytes: 'bytes', onMac: 'On a Mac: {keys}',
+      copy: 'Copy', copyHash: 'Copy the SHA-256 of {name}', copied: 'Copied', copiedLong: 'Copied to the clipboard',
+      copyFailed: 'Select it manually', copyFailedLong: 'Couldn’t copy. Select the text manually.',
+      also: 'This page is also available in English.', go: 'Switch to English', close: 'Close', region: 'Language'
+    },
+    es: {
+      pick: { 'mac-arm64-dmg': 'Chip de Apple · DMG', 'mac-x64-dmg': 'Intel · DMG', 'win-x64-nsis': 'Instalador x64', 'win-arm64-nsis': 'Instalador ARM64' },
+      mb: 'MB', bytes: 'bytes', onMac: 'En el Mac: {keys}',
+      copy: 'Copiar', copyHash: 'Copiar el SHA-256 de {name}', copied: 'Copiado', copiedLong: 'Copiado en el portapapeles',
+      copyFailed: 'Selecciónalo a mano', copyFailedLong: 'No se ha podido copiar. Selecciona el texto a mano.',
+      also: 'Esta página también está disponible en español.', go: 'Ver en español', close: 'Cerrar', region: 'Idioma'
+    },
+    de: {
+      pick: { 'mac-arm64-dmg': 'Apple Chip · DMG', 'mac-x64-dmg': 'Intel · DMG', 'win-x64-nsis': 'x64-Installer', 'win-arm64-nsis': 'ARM64-Installer' },
+      mb: 'MB', bytes: 'Byte', onMac: 'Auf dem Mac: {keys}',
+      copy: 'Kopieren', copyHash: 'SHA-256 von {name} kopieren', copied: 'Kopiert', copiedLong: 'In die Zwischenablage kopiert',
+      copyFailed: 'Bitte markieren', copyFailedLong: 'Kopieren nicht möglich. Bitte den Text von Hand markieren.',
+      also: 'Diese Seite gibt es auch auf Deutsch.', go: 'Auf Deutsch lesen', close: 'Schließen', region: 'Sprache'
+    },
+    ja: {
+      pick: { 'mac-arm64-dmg': 'Appleシリコン · DMG', 'mac-x64-dmg': 'Intel · DMG', 'win-x64-nsis': 'x64 インストーラー', 'win-arm64-nsis': 'ARM64 インストーラー' },
+      mb: 'MB', bytes: 'バイト', onMac: 'Mac では {keys}',
+      copy: 'コピー', copyHash: '{name} の SHA-256 をコピー', copied: 'コピーしました', copiedLong: 'クリップボードにコピーしました',
+      copyFailed: '手動で選択してください', copyFailedLong: 'コピーできませんでした。テキストを手動で選択してください。',
+      also: '日本語版もあります。', go: '日本語で表示', close: '閉じる', region: '言語'
+    },
+    fr: {
+      pick: { 'mac-arm64-dmg': 'Puce Apple · DMG', 'mac-x64-dmg': 'Intel · DMG', 'win-x64-nsis': 'Programme d’installation x64', 'win-arm64-nsis': 'Programme d’installation ARM64' },
+      mb: 'Mo', bytes: 'octets', onMac: 'Sur Mac\u00a0: {keys}',
+      copy: 'Copier', copyHash: 'Copier le SHA-256 de {name}', copied: 'Copié', copiedLong: 'Copié dans le presse-papiers',
+      copyFailed: 'Sélectionnez-le', copyFailedLong: 'Impossible de copier. Sélectionnez le texte manuellement.',
+      also: 'Cette page est aussi disponible en français.', go: 'Passer au français', close: 'Fermer', region: 'Langue'
+    }
+  };
+  var L = TEXT[LANG];
+  function fill(s, params) { return s.replace(/\{(\w+)\}/g, function (all, k) { return k in params ? params[k] : all; }); }
+  // 数字按页面的语言写：千位分隔符、小数点（法语、德语、西班牙语是逗号）
+  function num(n, digits) {
+    try { return new Intl.NumberFormat(LANG, { minimumFractionDigits: digits, maximumFractionDigits: digits }).format(n); } catch (e) { return n.toFixed(digits); }
+  }
 
   /* ---------- 发布信息 ---------- */
   var R = window.TETHER_RELEASE && typeof window.TETHER_RELEASE === 'object' ? window.TETHER_RELEASE : {};
@@ -37,11 +113,16 @@
   function isBeta(os) { return Boolean(R.platforms && R.platforms[os] && R.platforms[os].beta === true); }
 
   // 1 MB = 1,000,000 字节，和访达、文件管理器的算法一样
-  function mb(n) { return (n / 1e6).toFixed(1) + ' MB'; }
-  function grouped(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
+  function mb(n) { return num(n / 1e6, 1) + ' ' + L.mb; }
   function day(s) {
     var m = typeof s === 'string' && /^(\d{4})-(\d{2})-(\d{2})$/.exec(s);
-    return m ? m[1] + ' 年 ' + Number(m[2]) + ' 月 ' + Number(m[3]) + ' 日' : '';
+    if (!m) return '';
+    // 中文照旧写成「2026 年 10 月 12 日」（数字两边留空格）；其他语言用浏览器自带的写法，例如 October 12, 2026
+    if (LANG === 'zh-CN') return m[1] + ' 年 ' + Number(m[2]) + ' 月 ' + Number(m[3]) + ' 日';
+    try {
+      return new Intl.DateTimeFormat(LANG, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })
+        .format(new Date(Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3]))));
+    } catch (e) { return s; }
   }
 
   if (version) $$('[data-rel="version"]').forEach(function (el) { el.textContent = version; });
@@ -143,13 +224,12 @@
 
   /* ---------- 首页：按系统下载 ---------- */
   // 三个按钮各下载那个系统推荐的安装包（芯片按上面 pickFor 的规则），访客自己的系统是蓝色。
-  // 手机和平板上不直接下载安装包，带到下载页对应的系统
+  // 手机和平板上不直接下载安装包，带到下载页对应的系统。Linux 的几行各语言都一样
   var PICK_WHAT = {
-    'mac-arm64-dmg': 'Apple 芯片 · DMG', 'mac-x64-dmg': 'Intel 处理器 · DMG',
-    'win-x64-nsis': 'x64 安装程序', 'win-arm64-nsis': 'ARM64 安装程序',
     'linux-x64-deb': '.deb · x64', 'linux-arm64-deb': '.deb · arm64',
     'linux-x64-appimage': 'AppImage · x64', 'linux-arm64-appimage': 'AppImage · arm64'
   };
+  Object.keys(L.pick).forEach(function (k) { PICK_WHAT[k] = L.pick[k]; });
   function fillPicks() {
     $$('a[data-pick]').forEach(function (a) {
       var os = a.getAttribute('data-pick');
@@ -202,7 +282,7 @@
   $$('kbd[data-pc]').forEach(function (k) {
     var pc = k.getAttribute('data-pc');
     if (who.os === 'windows' || who.os === 'linux') {
-      k.title = 'Mac 上是 ' + k.textContent;
+      k.title = fill(L.onMac, { keys: k.textContent });
       k.textContent = pc;
     } else if (!who.os) {
       var alt = document.createElement('kbd');
@@ -243,7 +323,7 @@
         // 大小跟在文件名后面；窄屏换行时「· 99,234,567 字节」整个一起换
         var size = document.createElement('span');
         size.className = 'nw';
-        size.textContent = '· ' + grouped(f.size) + '\u00a0字节';
+        size.textContent = '· ' + num(f.size, 0) + '\u00a0' + L.bytes;
         name.appendChild(document.createTextNode(' '));
         name.appendChild(size);
       }
@@ -254,9 +334,9 @@
         var btn = document.createElement('button');
         btn.className = 'copy';
         btn.type = 'button';
-        btn.textContent = '拷贝';
+        btn.textContent = L.copy;
         btn.setAttribute('data-copy', '#' + id);
-        btn.setAttribute('aria-label', '拷贝 ' + f.name + ' 的 SHA-256');
+        btn.setAttribute('aria-label', fill(L.copyHash, { name: f.name }));
         var code = document.createElement('code');
         code.id = id;
         code.textContent = f.sha256;
@@ -303,12 +383,64 @@
     if (!target) return;
     if (!btn.hasAttribute('data-label')) btn.setAttribute('data-label', btn.textContent);
     copyText(target.textContent.trim()).then(function (ok) {
-      btn.textContent = ok ? '已拷贝' : '请手动选择';
-      status.textContent = ok ? '已拷贝到剪贴板' : '没能拷贝，请手动选择文字';
+      btn.textContent = ok ? L.copied : L.copyFailed;
+      status.textContent = ok ? L.copiedLong : L.copyFailedLong;
       clearTimeout(btn.copyTimer);
       btn.copyTimer = setTimeout(function () { btn.textContent = btn.getAttribute('data-label'); status.textContent = ''; }, 1800);
     });
   });
+
+  /* ---------- 换语言：页脚的语言列表，和顶部的提示条 ---------- */
+  // 访客选过的语言记在 localStorage 里：点了页脚的某种语言、提示条上的「切换」，或者关掉了提示条（就是留在这种语言）
+  var CHOSEN = 'tether.site.lang';
+  function chosen() { try { return window.localStorage.getItem(CHOSEN); } catch (e) { return null; } }
+  function choose(lang) { try { window.localStorage.setItem(CHOSEN, lang); } catch (e) { /* 存不了就不记 */ } }
+
+  // 各语言的页面 id 都一样：换语言时带上当前的锚点，文档读到哪一节，换过去还在哪一节
+  document.addEventListener('click', function (e) {
+    var a = closest(e.target, 'a[data-lang]');
+    if (!a) return;
+    choose(a.getAttribute('data-lang'));
+    if (location.hash && !a.hash) a.hash = location.hash;
+  });
+
+  // 浏览器的语言和页面不一样、又没选过语言时，在最上面用访客的语言说一声，链接取页脚列表里的那一项
+  var want = negotiate(navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language]);
+  var other = want !== LANG && !chosen() && document.querySelector('.footer-lang a[data-lang="' + want + '"]');
+  if (other) {
+    var say = TEXT[want];
+    var bar = document.createElement('div');
+    bar.className = 'lang-banner';
+    bar.lang = want;
+    bar.setAttribute('role', 'region');
+    bar.setAttribute('aria-label', say.region);
+    var row = document.createElement('div');
+    row.className = 'wrap lang-banner-in';
+    var text = document.createElement('p');
+    text.textContent = say.also;
+    var go = document.createElement('a');
+    go.className = 'btn btn-sm';
+    go.href = other.getAttribute('href');
+    go.hreflang = want;
+    go.setAttribute('data-lang', want);
+    go.textContent = say.go;
+    var x = document.createElement('button');
+    x.className = 'lang-banner-close';
+    x.type = 'button';
+    x.title = say.close;
+    x.setAttribute('aria-label', say.close);
+    x.innerHTML = '<svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false"><path d="M1.5 1.5l9 9m0-9l-9 9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>';
+    x.addEventListener('click', function () {
+      choose(LANG);
+      bar.parentNode.removeChild(bar);
+    });
+    row.appendChild(text);
+    row.appendChild(go);
+    row.appendChild(x);
+    bar.appendChild(row);
+    var skip = document.querySelector('.skip');
+    document.body.insertBefore(bar, skip ? skip.nextSibling : document.body.firstChild);
+  }
 
   /* ---------- 文档目录：高亮当前章节，窄屏可以收起 ---------- */
   var toc = document.querySelector('[data-toc]');

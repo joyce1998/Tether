@@ -6,6 +6,13 @@
   <title>下载 Tether</title>
   <meta name="description" content="下载 Tether：Mac（Apple 芯片和 Intel 处理器）、Windows（x64 和 ARM64）、Linux（.deb 和 AppImage）。附各系统的安装步骤、SHA-256 校验值，以及更新和卸载的说明。">
   <link rel="canonical" href="https://joyce1998.github.io/Tether/download.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://joyce1998.github.io/Tether/download.html">
+  <link rel="alternate" hreflang="en" href="https://joyce1998.github.io/Tether/en/download.html">
+  <link rel="alternate" hreflang="es" href="https://joyce1998.github.io/Tether/es/download.html">
+  <link rel="alternate" hreflang="de" href="https://joyce1998.github.io/Tether/de/download.html">
+  <link rel="alternate" hreflang="ja" href="https://joyce1998.github.io/Tether/ja/download.html">
+  <link rel="alternate" hreflang="fr" href="https://joyce1998.github.io/Tether/fr/download.html">
+  <link rel="alternate" hreflang="x-default" href="https://joyce1998.github.io/Tether/en/download.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Tether">
   <meta property="og:title" content="下载 Tether">
@@ -42,7 +49,7 @@
     <header class="wrap dl-head">
       <img src="assets/icon/icon-512.png" width="112" height="112" alt="">
       <h1>下载 Tether</h1>
-      <p class="dl-meta">版本 <span data-rel="version">0.5.1</span><span data-rel-show="date" hidden> · <span data-rel="date"></span></span></p>
+      <p class="dl-meta">版本 <span data-rel="version">0.6.1</span><span data-rel-show="date" hidden> · <span data-rel="date"></span></span></p>
       <p class="dl-hint">装在你平时用终端的那台电脑上。<span class="nw">手机不用装 App，</span><span class="nw">配对以后用浏览器打开就行。</span></p>
       <p class="dl-mobile" data-mobile-note hidden>你现在用的是手机或平板。Tether 要装在电脑上，Mac、Windows、Linux 都可以。可以把这个网址发到电脑上，在电脑上下载。</p>
     </header>
@@ -86,8 +93,8 @@
         </div>
         <p class="os-hint">Ubuntu、Debian 和基于它们的发行版（例如 Linux&nbsp;Mint）用 .deb，其他发行版用 AppImage。不确定是哪种芯片，在终端里运行 <code>uname -m</code>：x86_64 是 x64，aarch64 是 arm64。</p>
         <p class="os-alt"><span data-arch data-alt>arm64</span> 版：<a href="https://github.com/joyce1998/Tether/releases/latest" data-file="linux-arm64-deb" data-kind="deb" data-alt data-note="deb">.deb</a> · <a href="https://github.com/joyce1998/Tether/releases/latest" data-file="linux-arm64-appimage" data-kind="appimage" data-alt data-note="appimage">AppImage</a></p>
-        <p class="after-download" data-after="deb" hidden>正在下载。下载好以后，在终端里进入下载文件夹，运行 <code class="long">sudo apt install ./<span data-fill-name>Tether-0.5.1-linux-amd64.deb</span></code>。<a href="#install-linux">完整步骤</a></p>
-        <p class="after-download" data-after="appimage" hidden>正在下载。下载好以后，先给它加上运行权限：<code class="long">chmod +x <span data-fill-name>Tether-0.5.1-linux-x86_64.AppImage</span></code>，再打开它。<a href="#install-linux">完整步骤</a></p>
+        <p class="after-download" data-after="deb" hidden>正在下载。下载好以后，在终端里进入下载文件夹，运行 <code class="long">sudo apt install ./<span data-fill-name>Tether-0.6.1-linux-amd64.deb</span></code>。<a href="#install-linux">完整步骤</a></p>
+        <p class="after-download" data-after="appimage" hidden>正在下载。下载好以后，先给它加上运行权限：<code class="long">chmod +x <span data-fill-name>Tether-0.6.1-linux-x86_64.AppImage</span></code>，再打开它。<a href="#install-linux">完整步骤</a></p>
         <a class="more os-steps" href="#install-linux">在 Linux 上安装</a>
       </section>
     </div>
@@ -134,7 +141,7 @@
 
       <h2 id="install-windows">在 Windows 上安装<span class="tag" data-beta="windows" hidden>测试版</span></h2>
       <ol>
-        <li>运行下载好的安装程序 <code class="long" data-name="win-x64-nsis">Tether-0.5.1-win-x64-setup.exe</code>（ARM64 版的文件名里是 arm64）。</li>
+        <li>运行下载好的安装程序 <code class="long" data-name="win-x64-nsis">Tether-0.6.1-win-x64-setup.exe</code>（ARM64 版的文件名里是 arm64）。</li>
         <li>Windows 会显示蓝色的「Windows 已保护你的电脑」窗口，说 Microsoft Defender SmartScreen 阻止了无法识别的应用启动。这是因为 Tether 的安装程序没有代码签名，下载的人也还不多，Windows 认不出它。点「更多信息」，窗口里会多出「仍要运行」按钮，点它。</li>
         <li>安装程序直接开始安装，不问装在哪里，也不需要管理员权限。装好后 Tether 会自己打开，开始菜单和桌面上也会有 Tether 的快捷方式。</li>
       </ol>
@@ -155,7 +162,7 @@
       <h3 id="install-deb">.deb</h3>
       <ol>
         <li>打开终端，进入下载文件夹（<code>cd ~/Downloads</code>，中文系统上可能是 <code>cd ~/下载</code>），运行下面这行。文件名前面的 <code>./</code> 不能省。
-          <pre class="cmd"><button class="copy" type="button" data-copy="#cmd-apt" aria-label="拷贝安装命令">拷贝</button><code id="cmd-apt">sudo apt install <span class="nw">./<span data-name="linux-x64-deb">Tether-0.5.1-linux-amd64.deb</span></span></code></pre>
+          <pre class="cmd"><button class="copy" type="button" data-copy="#cmd-apt" aria-label="拷贝安装命令">拷贝</button><code id="cmd-apt">sudo apt install <span class="nw">./<span data-name="linux-x64-deb">Tether-0.6.1-linux-amd64.deb</span></span></code></pre>
         </li>
         <li>在应用菜单里打开 Tether，或者在终端里运行 <code>tether</code>。</li>
       </ol>
@@ -165,7 +172,7 @@
       <ol>
         <li>把下载好的文件放到一个自己的文件夹里，例如 <code>~/Applications</code>。以后自动更新时，Tether 会直接替换这个文件。</li>
         <li>给它加上运行权限：在文件管理器里右键它，选「属性」→「权限」，勾上「允许作为程序执行」；或者在终端里运行：
-          <pre class="cmd"><button class="copy" type="button" data-copy="#cmd-chmod" aria-label="拷贝加上运行权限的命令">拷贝</button><code id="cmd-chmod">chmod +x ~/Applications/<wbr><span class="nw" data-name="linux-x64-appimage">Tether-0.5.1-linux-x86_64.AppImage</span></code></pre>
+          <pre class="cmd"><button class="copy" type="button" data-copy="#cmd-chmod" aria-label="拷贝加上运行权限的命令">拷贝</button><code id="cmd-chmod">chmod +x ~/Applications/<wbr><span class="nw" data-name="linux-x64-appimage">Tether-0.6.1-linux-x86_64.AppImage</span></code></pre>
         </li>
         <li>双击打开。有的文件管理器双击不会运行它，就在终端里运行这个文件。</li>
       </ol>
@@ -184,27 +191,30 @@
       <h2 id="verify">核对文件</h2>
       <p>下载完可以核对文件是否完整、有没有被改动过：算出文件的 SHA-256，和下面列的对比，应该完全一样。命令里的文件名换成你下载的那个。</p>
       <p><strong>Mac：</strong>在「终端」里运行</p>
-      <pre class="cmd"><button class="copy" type="button" data-copy="#cmd-shasum" aria-label="拷贝 Mac 上的核对命令">拷贝</button><code id="cmd-shasum">shasum -a 256 ~/Downloads/<wbr><span class="nw" data-name="mac-arm64-dmg">Tether-0.5.1-mac-arm64.dmg</span></code></pre>
+      <pre class="cmd"><button class="copy" type="button" data-copy="#cmd-shasum" aria-label="拷贝 Mac 上的核对命令">拷贝</button><code id="cmd-shasum">shasum -a 256 ~/Downloads/<wbr><span class="nw" data-name="mac-arm64-dmg">Tether-0.6.1-mac-arm64.dmg</span></code></pre>
       <p><strong>Windows：</strong>在 PowerShell 里运行。它输出的是大写字母，对比时不用管大小写</p>
-      <pre class="cmd"><button class="copy" type="button" data-copy="#cmd-hash-win" aria-label="拷贝 Windows 上的核对命令">拷贝</button><code id="cmd-hash-win">Get-FileHash "$HOME\Downloads\<wbr><span class="nw"><span data-name="win-x64-nsis">Tether-0.5.1-win-x64-setup.exe</span>"</span> <span class="nw">-Algorithm SHA256</span></code></pre>
+      <pre class="cmd"><button class="copy" type="button" data-copy="#cmd-hash-win" aria-label="拷贝 Windows 上的核对命令">拷贝</button><code id="cmd-hash-win">Get-FileHash "$HOME\Downloads\<wbr><span class="nw"><span data-name="win-x64-nsis">Tether-0.6.1-win-x64-setup.exe</span>"</span> <span class="nw">-Algorithm SHA256</span></code></pre>
       <p><strong>Linux：</strong>在终端里运行</p>
-      <pre class="cmd"><button class="copy" type="button" data-copy="#cmd-hash-linux" aria-label="拷贝 Linux 上的核对命令">拷贝</button><code id="cmd-hash-linux">sha256sum ~/Downloads/<wbr><span class="nw" data-name="linux-x64-deb">Tether-0.5.1-linux-amd64.deb</span></code></pre>
+      <pre class="cmd"><button class="copy" type="button" data-copy="#cmd-hash-linux" aria-label="拷贝 Linux 上的核对命令">拷贝</button><code id="cmd-hash-linux">sha256sum ~/Downloads/<wbr><span class="nw" data-name="linux-x64-deb">Tether-0.6.1-linux-amd64.deb</span></code></pre>
       <ul class="hashes" data-hashes aria-label="每个文件的大小和 SHA-256"></ul>
       <p class="note" data-hashes-missing hidden>这一版的校验值还没有发布，过一会儿再来看。</p>
       <noscript><p class="note">每个文件的大小和 SHA-256 要打开 JavaScript 才会列出来，也可以在 <a href="https://github.com/joyce1998/Tether/releases/latest">GitHub 的发布页</a>上看。</p></noscript>
 
-      <h2 id="whats-new">0.5.1 的新变化</h2>
+      <h2 id="whats-new">0.6.1 的新变化</h2>
       <ul>
-        <li>有了 Windows 版和 Linux 版。在 Windows 上默认用 PowerShell。快捷键用 Ctrl+Shift 加一个键，单按 Ctrl 的组合（比如 Ctrl+C）照常发给终端。</li>
-        <li>Intel 处理器的 Mac 也能用了。</li>
-        <li>自动检查更新：有新版本时提醒一次，点「更新」，Tether 换上新版本后自己重新打开，终端会恢复。</li>
-        <li>分屏最多 9 个窗格。把侧栏里的终端拖到任意一个窗格的边上；<kbd data-pc="Ctrl+Shift+D">⌘D</kbd>、<kbd data-pc="Ctrl+Shift+O">⇧⌘D</kbd> 在聚焦的窗格旁边新开一个。</li>
-        <li>「出门在外」向导：一步步装好 Tailscale、开启 HTTPS 地址、用手机重新配对、打开锁屏推送，每一步做完自动打勾。</li>
+        <li>更新、退出时不中断（Mac）：更新 Tether 时，终端里的程序照常运行，重新打开后自动接上，这期间的输出也会补上。退出时可以选「退出，程序继续运行」或「全部停止并退出」。从旧版本升级到 0.6.1 的这一次，程序仍然会停止。升级后第一次在「文稿」「桌面」「下载」里用终端时，macOS 会问是否允许「Tether Terminals」访问，点「允许」，以后更新不会再问。</li>
+        <li>点开路径和网址：按住 ⌘（Windows、Linux 上是 Ctrl）点终端里的文件路径就能预览，太长折成几行的、紧挨着中文的也认得。网址点一下就用浏览器打开，包括 Claude Code 里的链接。</li>
+        <li>用别的应用打开（电脑上）：预览文件时，右上角可以选用哪个应用打开，Tether 会按文件类型记住。文件列表和终端里的路径，右键就能打开、复制路径，或在访达里显示。文件被别的程序改了，预览自己更新。</li>
+        <li>界面风格和字体：原生、曜石、鎏金、青瓷、墨白五种风格，都有浅色和深色，终端配色一起换。终端字体可以自己选；汉字之间不再空一截，右边的字不再被切掉一半。</li>
+        <li>查看改动：终端在 Git 仓库里时，可以按文件逐行看未提交的改动和最近一次提交。AI 助手等你回答时，提示条上也能直接看。</li>
+        <li>粘贴和复制：复制文件或文件夹后直接粘贴，就填入路径；在 SSH 终端里会先传到那台主机。粘贴内容里藏着的命令不会自己执行。「复制上一条命令的输出」不用再拖选。</li>
+        <li>提醒：成功、失败、等你回答用不同的图标和颜色，几条提醒会叠在一起；提示音可以在设置里打开。</li>
+        <li>手机：可以要求打开时验证面容或指纹（要用 HTTPS 地址）；没发出去的内容，每个终端各自留着。</li>
       </ul>
       <p><a class="more" href="docs.html#changelog">以前的版本</a></p>
 
       <h2 id="update">更新到新版本</h2>
-      <p>从 0.5.1 开始，Tether 会自己检查更新。有新版本时它会提醒你一次，在「设置」里「有新版本」那一行点「更新」，Tether 下载新版本、核对过签名和 SHA-256，换上以后自己重新打开。终端会回到原来的目录，之前的输出也在；正在运行的程序会停止，所以有终端开着时 Tether 会先问你。更多说明在<a href="docs.html#update">文档</a>里。</p>
+      <p>从 0.5.1 开始，Tether 会自己检查更新。有新版本时它会提醒你一次，在「设置」里「有新版本」那一行点「更新」，Tether 下载新版本、核对过签名和 SHA-256，换上以后自己重新打开。在 Mac 上，从 0.6.1 开始，更新时终端里的程序照常运行；Windows 和 Linux 上程序会停止，终端回到原来的目录，之前的输出也在。有终端开着时，Tether 会先问你。更多说明在<a href="docs.html#update">文档</a>里。</p>
       <ul>
         <li><strong>Mac：</strong>Tether 要在「应用程序」文件夹里才能自己更新。</li>
         <li><strong>Windows：</strong>新版本在后台安装，装好后 Tether 自己打开。</li>
@@ -264,8 +274,20 @@
         <li><a href="download.html">下载</a></li>
         <li><a href="docs.html#changelog">更新日志</a></li>
       </ul>
-      <p>Tether <span data-rel="version">0.5.1</span>。电脑：macOS 12 或更高版本、Windows 10 或 11、64 位 Linux；手机：iPhone 上的 Safari 或安卓手机上的 Chrome。</p>
-      <p>Copyright © 2026 Tether</p>
+      <p>Tether <span data-rel="version">0.6.1</span>。电脑：macOS 12 或更高版本、Windows 10 或 11、64 位 Linux；手机：iPhone 上的 Safari 或安卓手机上的 Chrome。</p>
+      <div class="footer-end">
+        <p>Copyright © 2026 Tether</p>
+        <nav class="footer-lang" aria-label="语言">
+          <ul>
+            <li><a href="en/download.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+            <li><a href="download.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh-CN" aria-current="page">简体中文</a></li>
+            <li><a href="es/download.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+            <li><a href="de/download.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+            <li><a href="ja/download.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+            <li><a href="fr/download.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+          </ul>
+        </nav>
+      </div>
     </div>
   </footer>
 

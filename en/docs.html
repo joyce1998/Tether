@@ -1,0 +1,731 @@
+<!doctype html>
+<html lang="en" class="docs-page">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Documentation · Tether</title>
+  <meta name="description" content="Tether documentation: installing on Mac, Windows, and Linux, connecting your phone, remote access and Lock Screen notifications, split view, alerts and one-tap answers, AI assistants such as Claude Code and Codex, keyboard shortcuts, settings, updates, security, and where your data is stored.">
+  <link rel="canonical" href="https://joyce1998.github.io/Tether/en/docs.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://joyce1998.github.io/Tether/docs.html">
+  <link rel="alternate" hreflang="en" href="https://joyce1998.github.io/Tether/en/docs.html">
+  <link rel="alternate" hreflang="es" href="https://joyce1998.github.io/Tether/es/docs.html">
+  <link rel="alternate" hreflang="de" href="https://joyce1998.github.io/Tether/de/docs.html">
+  <link rel="alternate" hreflang="ja" href="https://joyce1998.github.io/Tether/ja/docs.html">
+  <link rel="alternate" hreflang="fr" href="https://joyce1998.github.io/Tether/fr/docs.html">
+  <link rel="alternate" hreflang="x-default" href="https://joyce1998.github.io/Tether/en/docs.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tether">
+  <meta property="og:title" content="Documentation · Tether">
+  <meta property="og:description" content="Tether documentation: installing on Mac, Windows, and Linux, connecting your phone, remote access and Lock Screen notifications, split view, alerts and one-tap answers, AI assistants such as Claude Code and Codex, keyboard shortcuts, settings, updates, security, and where your data is stored.">
+  <meta property="og:url" content="https://joyce1998.github.io/Tether/en/docs.html">
+  <meta property="og:image" content="https://joyce1998.github.io/Tether/assets/social/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/icon/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="../assets/icon/favicon-64.png">
+  <link rel="apple-touch-icon" href="../assets/icon/apple-touch-icon.png">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script>document.documentElement.className += ' js';</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a class="brand" href="index.html"><img src="../assets/icon/favicon-64.png" width="24" height="24" alt="">Tether</a>
+      <nav class="nav-links" aria-label="Site">
+        <a href="index.html">Overview</a>
+        <a href="docs.html" aria-current="page">Docs</a>
+        <a class="btn btn-sm" href="download.html">Download</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="docs">
+    <header class="page-head">
+      <h1>Documentation</h1>
+      <p>For Tether 0.6.1 on Mac, Windows, and Linux. Everything from installing Tether and connecting your phone to alerts, shortcuts, updates, and where your data is stored is on this page.</p>
+    </header>
+
+    <nav class="toc" data-toc aria-label="On this page">
+      <button class="toc-toggle" type="button" data-toc-toggle aria-expanded="false" aria-controls="toc-list"><b>Contents</b><span data-toc-current>System requirements</span></button>
+      <p class="toc-title" aria-hidden="true">On this page</p>
+      <ol class="toc-list" id="toc-list">
+        <li><a href="#requirements">System requirements</a></li>
+        <li><a href="#install">Installation</a></li>
+        <li><a href="#pairing">Connecting your phone</a></li>
+        <li><a href="#tailscale">Remote access</a></li>
+        <li><a href="#daily">Everyday use</a></li>
+        <li><a href="#ssh">SSH hosts</a></li>
+        <li><a href="#files">Files and remote files</a></li>
+        <li><a href="#forward">Port forwarding</a></li>
+        <li><a href="#snippets">Snippets</a></li>
+        <li><a href="#split">Split view</a></li>
+        <li><a href="#alerts">Alerts and one-tap answers</a></li>
+        <li><a href="#ai">AI assistants</a></li>
+        <li><a href="#phone">On your phone</a></li>
+        <li><a href="#shortcuts">Keyboard shortcuts</a></li>
+        <li><a href="#settings">Settings</a></li>
+        <li><a href="#update">Updates</a></li>
+        <li><a href="#security">Security</a></li>
+        <li><a href="#privacy">Data and privacy</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#changelog">Release notes</a></li>
+      </ol>
+    </nav>
+
+    <article class="prose">
+
+      <!-- System requirements -->
+      <h2 id="requirements">System requirements</h2>
+      <ul>
+        <li><strong>Mac:</strong> macOS 12 Monterey or later. Works on Mac computers with Apple silicon or an Intel processor; download the version that matches yours.</li>
+        <li><strong>Windows:</strong> Windows 10 (version 1903 or later) or Windows 11, on an x64 or ARM64 PC. <span data-beta="windows" hidden>The Windows version is in beta for now; see the <a href="#faq-beta">FAQ</a>.</span></li>
+        <li><strong>Linux:</strong> 64-bit (x64 or arm64) desktop Linux, such as Ubuntu 22.04, Debian 12, Fedora 39, or later. <span data-beta="linux" hidden>The Linux version is in beta for now; see the <a href="#faq-beta">FAQ</a>.</span></li>
+        <li><strong>Phone:</strong> Safari on iPhone, or Chrome on an Android phone. Keep the system and the browser up to date. iPad and Android tablets work too.</li>
+        <li><strong>Network:</strong> your phone and computer on the same <span class="nw">Wi-Fi</span>. When they aren’t, install Tailscale on both and they can still connect; see <a href="#tailscale">Remote access</a>.</li>
+        <li><strong>Shell:</strong> on Mac and Linux, terminals use your login shell, with full integration for zsh and bash: Tether knows when a command starts and ends, its exit code, and the current folder. On Windows, terminals use PowerShell by default, with the same integration. Other shells work too, with fewer features; see the <a href="#faq-shell">FAQ</a>.</li>
+      </ul>
+      <p>Your phone can’t connect while your computer is asleep. By default, Tether keeps your computer from going to sleep when it’s idle; see <a href="#menubar">Menu bar, notification area, and system tray</a>.</p>
+
+      <!-- Installation -->
+      <h2 id="install">Installation</h2>
+      <p>Choose your system on the <a href="download.html">download page</a>. It has the full steps for each system; here are the main points.</p>
+
+      <h3 id="install-mac">Mac</h3>
+      <ol>
+        <li>Download the Apple silicon version for a Mac with Apple silicon, or the Intel version for a Mac with an Intel processor. Open the DMG and drag Tether to the Applications folder.</li>
+        <li>Eject the disk image and open Tether from Applications.</li>
+      </ol>
+      <p id="first-open">Tether isn’t notarized by Apple, so macOS blocks it the first time you open it. Allow it once: on macOS 15 and later, click Open Anyway in System Settings &gt; Privacy &amp; Security; on macOS 12 to 14, Control-click Tether in Applications and choose Open. <a href="download.html#first-open">Full steps</a></p>
+      <p>macOS then asks whether to allow Tether to find devices on local networks. Click Allow, or your phone can’t connect. When it asks whether Tether may send notifications, choose Allow too, so you get alerts and answer buttons even when the main window isn’t in front.</p>
+
+      <h3 id="install-windows">Windows</h3>
+      <ol>
+        <li>Most PCs need the x64 version; ARM PCs, such as Snapdragon laptops, need ARM64. Run the installer.</li>
+        <li>The installer isn’t code-signed, so Windows shows “Windows protected your PC”: click More info, then Run anyway.</li>
+        <li>No administrator rights are needed. When it’s done, Tether opens.</li>
+      </ol>
+      <p>The first time you open Tether, Windows Firewall asks whether Tether may communicate on networks: select Private networks and click Allow access. The <span class="nw">Wi-Fi</span> network your computer uses must also be set to Private, or your phone can’t connect; see <a href="download.html#firewall-windows">the download page</a>.</p>
+
+      <h3 id="install-linux">Linux</h3>
+      <ul>
+        <li><strong>Ubuntu, Debian:</strong> download the .deb and run <code class="long">sudo apt install <span class="nw">./<span data-name="linux-x64-deb">Tether-0.6.1-linux-amd64.deb</span></span></code> in a terminal, then open Tether from the app menu or run <code>tether</code>.</li>
+        <li><strong>Other distributions:</strong> download the AppImage, make it executable (<code>chmod +x</code>), and open it.</li>
+      </ul>
+      <p>On GNOME, you need a tray extension to see Tether’s icon (Ubuntu includes one); see the <a href="#faq-linux-tray">FAQ</a>. If a firewall is on, allow port 7420. <a href="download.html#install-linux">Full steps</a></p>
+
+      <p>When Tether opens, you see its main window, and a Tether icon appears in the menu bar (the notification area on Windows, the system tray on Linux). If you close the window, Tether keeps running in the background.</p>
+
+      <!-- Connecting your phone -->
+      <h2 id="pairing">Connecting your phone</h2>
+      <ol>
+        <li>On your computer, open the pairing window: click Pair Device at the bottom of the main window’s sidebar, or press <kbd data-pc="Ctrl+Shift+P">⇧⌘P</kbd>. You can also click the Tether icon in the menu bar (the notification area on Windows, the system tray on Linux) and click Pair Device… in the panel that opens, or choose Pair New Device… from its menu.</li>
+        <li>Scan the QR code in the window with your phone’s camera and open the link it finds; pairing finishes on its own. Use the Camera app rather than the scanner inside another app, such as WeChat: those open the link in their own browser, which uses up the code but can’t add Tether to your Home Screen. If you can’t scan, open the address shown in the window (such as <code>192.168.1.8:7420</code>) in your phone’s browser and enter the 6-digit pairing code.</li>
+        <li>On iPhone, once pairing succeeds, Tether asks you to add it to your Home Screen: in Safari’s Share menu, choose Add to Home Screen. Do it while the prompt is still open, and Tether on your Home Screen opens already signed in. On Android, choose Add to Home screen from Chrome’s menu.</li>
+      </ol>
+      <p>The QR code and the pairing code each work once and expire after 5 minutes. After 5 wrong tries in a row, the pairing code stops working; scan the QR code instead, or click Regenerate on your computer.</p>
+      <p>Copy Link in the pairing window lets you send the pairing link to your phone. Open it in Safari (Chrome on Android) and it works just like scanning. If you send it to yourself through a messaging app, don’t open it inside that app; copy it and paste it into your browser. Whoever opens the link first within those 5 minutes can pair, so don’t post it in a group chat.</p>
+      <p>Between a Mac and an iPhone, you can paste with Universal Clipboard: in Tether on your Home Screen, paste into the box under Paste Pairing Link.</p>
+      <p>When your computer has more than one address (for example, <span class="nw">Wi-Fi</span> and Tailscale), switch between them at the top of the pairing window. Your phone keeps using the address of the QR code you scan. If your phone can’t open the address, a firewall or a network setting is probably blocking it; see the <a href="#faq-connect">FAQ</a>.</p>
+
+      <h3 id="devices">Managing paired devices</h3>
+      <p>Click Devices at the bottom of the main window’s sidebar, or choose Paired Devices… from the Tether icon’s menu. Here you can see whether each device is online, its latency, whether push notifications are on, and the day it was paired. You can rename a device or revoke it: a revoked device disconnects right away and has to pair again to reconnect. On a phone, you can also remove it yourself in Settings &gt; Unpair This Device.</p>
+
+      <h3>Connecting to more than one computer</h3>
+      <p>Pair with each computer once. Each computer has its own address, so your Home Screen gets a separate Tether icon for each. When you add one to your Home Screen, you can name it after that computer so they aren’t all called Tether.</p>
+
+      <!-- Remote access -->
+      <h2 id="tailscale">Remote access</h2>
+      <p>When your phone and computer aren’t on the same <span class="nw">Wi-Fi</span>, they can connect through <a href="https://tailscale.com" rel="noopener">Tailscale</a>. Tailscale creates an encrypted network between your own devices and is free for personal use. Once it’s set up, your phone can reach your computer from anywhere and get alerts on the Lock Screen.</p>
+      <p>A guide in Tether walks you through it: on your computer, open Tether’s Settings and click Set Up Remote Access. You can also click Away from home? in the pairing window, or Remote Access in the Tether icon’s panel and menu. The guide checks every few seconds and checks off each step when it’s done:</p>
+      <ol>
+        <li>Install Tailscale on your computer.</li>
+        <li>Sign in to Tailscale.</li>
+        <li>Install Tailscale on your phone too, and sign in to the same account.</li>
+        <li>Turn on the HTTPS address: click Turn On. Only devices signed in to the same Tailscale account can open this address; nobody on the public internet can reach it.</li>
+        <li>Use it as the phone address. From then on, pairing QR codes and links use this address.</li>
+        <li>Scan the new pairing QR code with your phone, add it to your Home Screen, and open Tether from this new icon from now on.</li>
+        <li>Turn on push notifications on your phone; see <a href="#push">Lock Screen notifications</a> below.</li>
+      </ol>
+      <p class="note">Tailscale for iPhone isn’t in the App Store in mainland China; download it with an Apple Account from another country or region. If you already have your own HTTPS address, enter it in Settings &gt; Phone Address and the guide skips the first 5 steps.</p>
+
+      <h3 id="tailscale-mac">Install Tailscale on Mac</h3>
+      <p>Download it from <a href="https://tailscale.com/download/mac" rel="noopener">tailscale.com</a>, or install it from the Mac App Store. Then click the Tailscale icon in the menu bar at the top right of the screen and choose Log in… to sign in.</p>
+
+      <h3 id="tailscale-windows">Install Tailscale on Windows</h3>
+      <p>Download the installer from <a href="https://tailscale.com/download/windows" rel="noopener">tailscale.com</a>, or run this in PowerShell:</p>
+      <pre class="cmd"><button class="copy" type="button" data-copy="#cmd-winget" aria-label="Copy the winget install command">Copy</button><code id="cmd-winget">winget install <span class="nw">--id Tailscale.Tailscale</span> -e</code></pre>
+      <p>Then click the Tailscale icon in the notification area at the right end of the taskbar (it may be hidden behind the ^ arrow) and choose Log in… to sign in.</p>
+
+      <h3 id="tailscale-linux">Install Tailscale on Linux</h3>
+      <p>Run Tailscale’s official install script in a terminal. It asks for your password:</p>
+      <pre class="cmd"><button class="copy" type="button" data-copy="#cmd-ts-install" aria-label="Copy the Tailscale install command">Copy</button><code id="cmd-ts-install">curl -fsSL <span class="nw">https://tailscale.com/install.sh</span> | sh</code></pre>
+      <p>Then run this line to sign in. It prints a link; open it in a browser and sign in to your Tailscale account:</p>
+      <pre class="cmd"><button class="copy" type="button" data-copy="#cmd-ts-up" aria-label="Copy the tailscale up command">Copy</button><code id="cmd-ts-up">sudo tailscale up <span class="nw">--operator=$USER</span></code></pre>
+      <p><code>--operator=$USER</code> lets your own account manage Tailscale, so Turn On in the guide works without sudo. If you signed in to Tailscale before, just run <code class="long">sudo tailscale set <span class="nw">--operator=$USER</span></code> once; the guide also tells you when you need to.</p>
+
+      <p>On your phone, the local network address and the Tailscale address are two different web addresses, so you pair with each one separately and get two icons on your Home Screen. If you’re often away, the Tailscale address alone is enough: it works at home too.</p>
+
+      <h3 id="push">Lock Screen notifications</h3>
+      <p>While Tether is open on your phone, alerts slide down from the top of the screen. To get them when your phone is locked or you’re in another app, turn on push notifications. Browsers only allow push for HTTPS addresses, and iPhone also requires opening Tether from the Home Screen (iOS 16.4 or later), so first set up an HTTPS address with the guide above and open Tether from the new Home Screen icon.</p>
+      <p>Then on your phone, tap ⋯ at the top left of the terminal list, then Settings. Under Push Notifications, tap Turn On and allow notifications. Tap Send Test to check that one arrives. The last step of the guide on your computer can also send a test alert to your phone.</p>
+      <p>A push notification carries the alert’s title and a one-line summary. It’s encrypted and delivered to your phone through Apple’s or Google’s push service. On Android, push goes through Google’s push service, so it usually doesn’t arrive in mainland China or on phones without Google services; alerts while Tether is open aren’t affected.</p>
+
+      <!-- Everyday use -->
+      <h2 id="daily">Everyday use</h2>
+      <p>A “session” in Tether’s menus is what this page calls a terminal. Shortcuts on this page are shown for the computer you’re using; the full list is in <a href="#shortcuts">Keyboard shortcuts</a>.</p>
+
+      <h3>New, rename, close</h3>
+      <ul>
+        <li><kbd data-pc="Ctrl+Shift+T">⌘T</kbd> opens a new terminal in the current terminal’s folder. The + at the top of the sidebar and the + on your phone start in your home folder.</li>
+        <li>A terminal is named after its current folder by default and follows along when you cd elsewhere; your home folder shows as Home. On Windows, when you go to a network path like <code>\\server\share</code>, the name stays as the previous folder’s. Press <kbd data-pc="Ctrl+Shift+R">⇧⌘R</kbd> or right-click it in the sidebar to rename it; leave the name empty to go back to the folder name.</li>
+        <li><kbd data-pc="Ctrl+Shift+W">⌘W</kbd> closes the current terminal. Tether asks first, and if a program is still running in it, says which one.</li>
+        <li>You can have up to 30 terminals open at once.</li>
+      </ul>
+
+      <h3 id="overview">Terminal overview</h3>
+      <p>Press <kbd data-pc="Ctrl+Shift+\">⇧⌘\</kbd>, or click the overview button in the toolbar, to see every terminal as a live thumbnail labeled with its name, folder, and status. Click one to zoom in; press the shortcut again to go back to the overview. For a terminal that’s waiting for your answer, the answer buttons are right below its thumbnail. You can also move between thumbnails with the arrow keys and press Enter to zoom in.</p>
+
+      <h3>Find</h3>
+      <p><kbd data-pc="Ctrl+Shift+F">⌘F</kbd> searches the terminal’s output, highlights every match, and shows which match you’re on and how many there are. <kbd data-pc="Ctrl+Shift+G">⌘G</kbd> and <kbd data-pc="Ctrl+Shift+H">⇧⌘G</kbd> go to the next and previous match, and so do Enter and Shift+Enter in the search field (and F3 and Shift+F3 on Windows and Linux); <kbd>Esc</kbd> closes it. Select some text before you press <kbd data-pc="Ctrl+Shift+F">⌘F</kbd> to search for it right away. If new output comes in while you’re searching, Tether stays on the current match. On your phone, choose Find in Terminal from the ⋯ menu. On a wide window, the search box in the sidebar filters terminals by name, folder, command, and output.</p>
+
+      <h3>History suggestions</h3>
+      <p>As you type at a prompt, a gray completion appears after the cursor; press <kbd>→</kbd> to accept it. Once you’ve typed two or more characters, matching commands from your history are also listed below: <kbd>↓</kbd> to choose one, Enter to fill it in, <kbd>Esc</kbd> to dismiss. On your phone, suggestions appear above the keyboard; tap one to put it in the input field.</p>
+      <p>Suggestions come from your usual shell history (<code>~/.zsh_history</code> for zsh, <code>~/.bash_history</code> for bash, PSReadLine’s history for PowerShell, or the file in <code>$HISTFILE</code>), plus commands you just ran in Tether. Commands that start with a space aren’t added to suggestions; whether they’re written to your history file depends on your shell’s settings, such as zsh’s <code>HIST_IGNORE_SPACE</code>.</p>
+
+      <h3>Dragging in files and folders</h3>
+      <p>Drag a file or folder from Finder, File Explorer, or your file manager onto a terminal, and you get two choices:</p>
+      <ul>
+        <li><strong>Insert Path:</strong> puts the full path at the cursor, with spaces and special characters escaped for the current shell. Several files are separated by spaces.</li>
+        <li><strong>Go to This Folder:</strong> cds there in the terminal. If you dragged a file, it goes to the folder that contains it. Not available while a program is running in the terminal.</li>
+      </ul>
+      <p>Drop onto the sidebar to open a new terminal in that folder. In split view, the drop applies to the pane you drop it on. Dragging in only works in Tether’s window on your computer, because browsers can’t see file paths.</p>
+
+      <h3 id="size">Terminal size</h3>
+      <p>The same terminal has a different width in the computer window and on your phone. Tether lets the screen in use set the layout: when you open or type in a terminal on your phone, it switches to your phone’s width; when your phone leaves it, or you switch to it or type in it on your computer, it goes back to the width of the computer window. Opening a terminal that’s waiting for your answer doesn’t change its size, so the question isn’t reflowed.</p>
+      <p>The right end of the computer window’s toolbar shows the terminal’s current columns and rows. When the size follows another device, it says something like Sized for iPhone; click it to fit this window again. Your phone shows Tap to Fit in the same situation.</p>
+      <p>If you don’t want your phone to change the layout on your computer, choose Keep Mac Size in Settings &gt; Terminal Size on your phone (Keep Computer Size when you’re connected to a Windows or Linux computer), and swipe sideways to see wide content.</p>
+
+      <h3>Copy, paste, clear, and text size</h3>
+      <ul>
+        <li>To copy selected text, press <kbd>⌘C</kbd> on a Mac; on Windows and Linux, press <kbd>Ctrl+Shift+C</kbd>, and paste with <kbd>Ctrl+Shift+V</kbd> (<kbd>Ctrl+Insert</kbd> and <kbd>Shift+Insert</kbd> work too). Plain <kbd>Ctrl+C</kbd> goes to the terminal as usual, to interrupt a program.</li>
+        <li><kbd data-pc="Ctrl+Shift+X">⇧⌘C</kbd> puts the terminal’s text in a window where you can select whatever you like, or Copy All. On your phone, choose Copy Text from the ⋯ menu, then touch and hold to select.</li>
+        <li><kbd data-pc="Ctrl+Shift+K">⌘K</kbd> clears the screen. Copy, Paste, Select All, Clear Screen, and Copy Terminal Text… are also in the menu that opens when you right-click in a terminal.</li>
+        <li><kbd data-pc="Ctrl+=">⌘=</kbd> makes text bigger, <kbd data-pc="Ctrl+-">⌘-</kbd> makes it smaller, and <kbd data-pc="Ctrl+0">⌘0</kbd> goes back to the default size.</li>
+        <li>Click a web address in a terminal to open it in your browser. Hold <kbd data-pc="Ctrl">⌘</kbd> and click a file path to preview it in the file panel; addresses without https:// also need <kbd data-pc="Ctrl">⌘</kbd>.</li>
+      </ul>
+
+      <h3 id="quit">Closing the window and quitting</h3>
+      <p>When you close the main window, your terminals keep running: Tether stays in the menu bar (the notification area on Windows, the system tray on Linux), and your phone can still connect. On Windows and Linux, the first time you close the window, Tether shows a notification telling you where its icon is.</p>
+      <p>To quit for real, press <kbd data-pc="Ctrl+Shift+Q">⌘Q</kbd>, or click Quit Tether in the Tether icon’s panel or menu. If terminals are open, Tether asks first. When you shut down, restart, or log out, it doesn’t ask; it saves your terminals and quits.</p>
+      <p>The next time you open Tether, terminals come back with their names, in their folders, with their earlier output (about the last thousand lines of each). On Windows, the earlier output is above the new prompt; scroll up to see it. On a Mac, starting with 0.6.1, you can choose Quit and Keep Running when you quit: programs carry on, and Tether picks them up the next time you open it. If you choose Stop All and Quit, or the computer restarts, programs stop and you run them again. On Windows and Linux, programs that are running when you quit stop. If you don’t want this, turn off Settings &gt; Restore Terminals When Reopening, which also deletes anything already saved.</p>
+
+      <h3 id="menubar">Menu bar, notification area, and system tray</h3>
+      <p>Tether’s icon is in the menu bar on a Mac, in the notification area at the right end of the taskbar on Windows, and in the system tray on Linux.</p>
+      <ul>
+        <li><strong>Mac:</strong> click the icon for a panel that shows how many terminals are open, how many devices are connected and their latency, and the addresses your phone can use (click an address to copy it). The switch at the top of the panel pauses phone access; below it are Open at Login and Prevent Mac from Sleeping. Right-click the icon for a menu with much the same, where you can also open a new terminal and your paired devices.</li>
+        <li><strong>Windows:</strong> click the icon for the same panel, double-click it to open the main window, and right-click it for the menu. Here the sleep switch is called Prevent Computer from Sleeping. Windows 11 hides new icons behind the ^ arrow; you can drag Tether’s onto the taskbar.</li>
+        <li><strong>Linux:</strong> there’s no panel. Clicking the icon usually opens the main window (on some desktops a click opens the menu instead), and the panel’s switches are in the menu, along with Settings… and Copy Address. The sleep switch is called Prevent Automatic Sleep. On GNOME, you need the AppIndicator extension to get a tray icon; see the <a href="#faq-linux-tray">FAQ</a>. Without a tray, open Tether again after closing its window to bring the window back (for the AppImage, run the file again).</li>
+      </ul>
+      <p>When terminals are waiting for you, a Mac shows how many next to the menu bar icon and on the Dock icon; on Windows, the notification area icon and the taskbar button get a badge; on Linux, the tray icon gets a badge.</p>
+      <ul>
+        <li><strong>Allow Phone Access:</strong> turn it off and every phone disconnects right away, while terminals keep running. Turn it back on and phones reconnect within seconds.</li>
+        <li><strong>Sleep switch:</strong> on by default. Your computer doesn’t go to sleep when it’s idle, and the display can still turn off as usual.</li>
+        <li><strong>Open at Login:</strong> after you log in, Tether runs in the background without opening a window.</li>
+      </ul>
+
+      <!-- SSH hosts -->
+      <h2 id="ssh">SSH hosts</h2>
+      <p>Tether manages SSH connections much like local terminals. It uses the OpenSSH that comes with your computer and connects from your computer, so a locked phone or a dropped network doesn’t end the session; your computer and phone see the same terminal.</p>
+      <ul>
+        <li><strong>Config and adding hosts:</strong> Tether reads <code>~/.ssh/config</code> automatically, including <code>Include</code> and jump hosts. Add a host under SSH Hosts in the sidebar (address, user, port, key file, jump host, and a command to run after connecting), or tap + at the top right on your phone and choose Connect SSH Host. With more than 5 hosts, a search box filters by name, user, address, or port; if the host list fails to load, you can retry.</li>
+        <li><strong>First connection:</strong> Tether shows the host fingerprint first, with a Trust and Connect button. While waiting for a password, the phone’s input box switches to password mode: it doesn’t show what you type, and it stays out of history and suggestions. A second terminal to the same host reuses the existing connection, so you don’t type the password again (macOS and Linux).</li>
+        <li><strong>Disconnect and reconnect:</strong> When the connection drops, the terminal stays put, shows Disconnected, and sends a notification. Press Enter or click Reconnect to connect again in the folder you were in; in split view, reconnect right in that pane. On hosts with Keep session turned on, Tether enters tmux, so reconnecting brings back the same screen. After Tether restarts, SSH terminals come back as Disconnected and don’t connect on their own.</li>
+        <li><strong>Manual ssh:</strong> Typing <code>ssh user@host</code> or <code>mosh</code> in a terminal is recognized too: the list shows where it’s connected, and folders reported by the remote side aren’t treated as folders on your computer.</li>
+        <li><strong>Mosh:</strong> Turn on Connect with Mosh in the host’s options to reconnect automatically after network switches or sleep. mosh needs to be installed on both your computer and the server (<code>brew install mosh</code> on a Mac).</li>
+        <li><strong>Remember password:</strong> Off by default. Enter a password in the host’s details, or turn on Remember password while logging in (on the terminal’s prompt bar or in the sign-in box for file browsing and port forwarding). It’s saved only after a successful login and filled in automatically next time. You can delete it in the host’s details at any time; it stays on your computer and is never sent to your phone.</li>
+        <li><strong>SSH keys:</strong> At the bottom of the host list (next to SSH Hosts in the sidebar on a computer) is a key button. View the keys and public keys in <code>~/.ssh</code>, generate a new Ed25519 key (with an optional passphrase), install a public key on a host (like ssh-copy-id), or move a key to the Trash. Private keys never leave your computer.</li>
+      </ul>
+
+      <!-- Files and remote files -->
+      <h2 id="files">Files and remote files</h2>
+      <p>The file panel lets you browse, preview, and transfer files on your computer. When you’re connected to an SSH host, you can browse that host’s files directly too, and on a wide computer window you can transfer between two panes side by side.</p>
+      <ul>
+        <li><strong>Opening the file panel:</strong> On your phone, tap the paperclip in the input bar (or in a terminal’s ⋯ menu) to start in the current terminal’s folder. In a computer window, click the folder button in the toolbar to open the panel beside the terminal; drag its left edge to resize it. In an SSH terminal, the panel shows the remote host’s files, starting in the remote current folder.</li>
+        <li><strong>Preview:</strong> Code gets line numbers and syntax highlighting, and clicking a line number selects lines; Markdown switches between rendered and source view; images pinch to zoom; PDFs show page by page (enter the password for protected PDFs); audio and video play directly; on a Mac, Office, Keynote, and design files show a Quick Look preview. Previews stay in memory and never enter the browser cache.</li>
+        <li><strong>Open in other apps (on a computer):</strong> when you preview a file, choose which app to open it with at the top right. Tether remembers your choice for each file type. Right-click a file or a path in a terminal to open it, copy its path or show it in Finder. Previews update when another program changes the file.</li>
+        <li><strong>Insert into terminal:</strong> Click Insert into Terminal in a preview to get suggestions based on what’s running: <code>@path</code> in AI assistants such as Claude Code, a quoted relative path or open command in a shell, or <code>cd</code> when the terminal is idle. It only fills the input box and never presses Enter; in an SSH terminal the remote path is used.</li>
+        <li><strong>Managing files:</strong> A folder’s ⋯ menu uploads files or a folder and creates new folders; press and hold a file (right-click on a computer) to rename or delete it. Drag a folder in from Finder or File Explorer to upload it with its subfolders; uploads and copies show progress and can be cancelled at any time. Name clashes are renamed instead of overwriting. Deleted files on your computer go to the Trash and can be put back; remote hosts have no Trash, so Tether warns that deletion can’t be undone.</li>
+        <li><strong>Two-pane transfers:</strong> While browsing files on an SSH host or another computer, click the split button in the title bar: your computer is on the left and the remote side on the right. Drag files or folders between the panes, or pick Copy to from the context menu; if a name already exists, the copy gets a new name.</li>
+        <li><strong>Other computers:</strong> Once you’ve paired another computer in its own window under Other Computers, the folder button beside that computer in the sidebar (or Browse files in its context menu) lets you view, preview, and upload its files right in this window’s file panel, without opening another window.</li>
+      </ul>
+
+      <!-- Port forwarding -->
+      <h2 id="forward">Port forwarding</h2>
+      <p>Open Port Forwarding from a host’s details, the context menu of an SSH host in the sidebar, or the ⋯ menu of an SSH terminal:</p>
+      <ul>
+        <li><strong>Local:</strong> open a service on the remote server at <code>localhost:port</code> on your computer, such as a remote dev server.</li>
+        <li><strong>Remote:</strong> let the server reach a service on your computer.</li>
+        <li><strong>SOCKS proxy:</strong> route browser traffic through the host.</li>
+      </ul>
+      <p>Forwards reuse the host’s connection, so you don’t log in again. With Also allow devices on the same network turned on, your phone can click Open directly. Rules are saved, but you need to start them again after Tether restarts. The OpenSSH that comes with Windows doesn’t support connection reuse, so port forwarding isn’t available there for now.</p>
+
+      <!-- Snippets -->
+      <h2 id="snippets">Snippets</h2>
+      <p>Save commands you use often as snippets (a terminal’s ⋯ menu → Snippets): click one to fill it into the terminal, or click Run to run it right away; snippets can span multiple lines. While you type, snippets also appear in input suggestions ahead of history. Snippets are stored on your computer and shared by all devices.</p>
+
+      <!-- Split view -->
+      <h2 id="split">Split view</h2>
+      <p>Tether’s window on your computer can be split into up to 9 panes, each showing one terminal. Your phone always shows one terminal at a time.</p>
+      <ul>
+        <li><strong>Drag in:</strong> drag a terminal from the sidebar onto a pane. Drop it near an edge to place it on that side, or in the middle to show it in that pane. A terminal already shown in another pane moves over, so each terminal appears only once.</li>
+        <li><strong>Open a new one:</strong> <kbd data-pc="Ctrl+Shift+D">⌘D</kbd> opens a new terminal to the right of the focused pane, and <kbd data-pc="Ctrl+Shift+O">⇧⌘D</kbd> opens one below it, both in the current folder. You can also right-click a terminal in the sidebar and choose Open in Split Right or Open in Split Below.</li>
+        <li><strong>Switch panes:</strong> click a pane to type in it. <kbd data-pc="Ctrl+Shift+]">⌘]</kbd> and <kbd data-pc="Ctrl+Shift+[">⌘[</kbd> move through the panes in order, and <kbd data-pc="Ctrl+Shift+arrow keys">⌥⌘ arrow keys</kbd> move to the pane on the left, right, above, or below.</li>
+        <li><strong>Resize:</strong> drag the divider between panes; double-click it to make both sides equal. Equalize Panes makes all panes the same size.</li>
+        <li><strong>Close a pane:</strong> click the × in the pane’s title; that terminal keeps running in the background. On a Mac, you can also press <kbd>⇧⌘W</kbd>. Unsplit keeps only the focused pane, and the other terminals keep running in the background.</li>
+      </ul>
+      <p>Equalize Panes, Unsplit, and Close This Pane are in the ⋯ menu at the right end of the toolbar, and in the Terminal menu on a Mac. When the window gets narrow, only the focused pane is shown; make it wider and the layout comes back. Tether remembers your split layout for the next time you open it.</p>
+      <p class="note">On Windows and Linux, Ctrl+Shift plus an arrow key switches panes only while the window is split. Otherwise it goes to the terminal as usual, for example to select by word in PowerShell.</p>
+
+      <!-- Alerts and one-tap answers -->
+      <h2 id="alerts">Alerts and one-tap answers</h2>
+      <p>Tether alerts you when:</p>
+      <ul>
+        <li>A command finishes: when a command that ran longer than the set time (10 seconds by default) ends, with its exit code and how long it took.</li>
+        <li>A program is waiting for input: (y/n) and yes/no confirmations, numbered menus, password prompts, “Press Enter to continue”, questions from tools like inquirer and clack, and terraform’s <code>Enter a value:</code>.</li>
+        <li>An AI assistant finishes a turn and is waiting for your reply; see <a href="#ai">AI assistants</a>.</li>
+        <li>The terminal bell rings, or a program sends its own notification (OSC 9, OSC 777).</li>
+        <li>A keyword you’ve set appears in the output. Each keyword alerts you at most once a minute.</li>
+      </ul>
+
+      <h3>Where alerts appear</h3>
+      <ul>
+        <li>When Tether’s window on your computer is in front and you’re looking at a different terminal, a banner appears in the window.</li>
+        <li>When the window isn’t in front, you get a system notification. On Mac and Windows, notifications that need an answer stay until you answer or dismiss them; ones that just let you know go away on their own after a few seconds.</li>
+        <li>While Tether is open on your phone, a banner slides down from the top of the screen; swipe up to dismiss it.</li>
+        <li>When your phone is locked or you’re in another app, you need push notifications; see <a href="#push">Lock Screen notifications</a>.</li>
+      </ul>
+      <p>The terminal you’re looking at doesn’t show banners. When terminals are waiting for you, Tether’s icon in the menu bar, notification area, or system tray gets a badge, and on a Mac the Dock icon shows a number; on your phone, the back button at the top left of a terminal shows how many.</p>
+
+      <h3>One-tap answers</h3>
+      <p>Alerts that need an answer come with buttons: in banners in the window, in system notifications (except on Linux), in the terminal list, on overview thumbnails, and in the bar above the terminal. The buttons depend on the question:</p>
+      <ul>
+        <li>(y/n) questions: y · Yes and n · No.</li>
+        <li>Questions that want a whole word, such as confirming a fingerprint the first time ssh connects: the buttons send the full word, yes or no.</li>
+        <li>Numbered menus: the options become buttons; where space is tight, only the first few are shown. The bar above the terminal and the overview thumbnail also have an Esc button. For numbered menus in the shell, Enter is added automatically.</li>
+        <li>Password prompts: there’s no one-tap Enter; the button takes you to the terminal so you type it yourself.</li>
+        <li>Other questions: Press Enter.</li>
+      </ul>
+      <p>System notifications show up to three options; when there are more, click the notification to open the terminal and answer there. Later on a Mac notification just dismisses it. Push notifications on a locked phone have no buttons; tap one to go straight to that terminal. System notifications on Linux have no buttons; click one to open that terminal (see the <a href="#faq-linux-notify">FAQ</a>).</p>
+      <p>Once you answer a question in one place, the buttons and banners everywhere else stop working, and any notifications still showing are withdrawn. If you tap an outdated button, Tether doesn’t send anything and just says “This question has already been answered”, so a y never ends up in the next program that runs.</p>
+
+      <h3>Adjusting alerts</h3>
+      <p>Adjust alerts under Alerts in Settings; all your devices share them. You can turn off Command Finished, Waiting for Input, and Bell and Program Notifications separately, choose how long a command has to run to count as long (5 seconds to 5 minutes), and add keywords, such as ERROR.</p>
+
+      <!-- AI assistants -->
+      <h2 id="ai">AI assistants</h2>
+      <p>Tether recognizes these AI coding assistants: Claude Code, Codex, Gemini, Aider, OpenCode, Cursor (cursor-agent), Amp, Goose, Qwen Code, Droid, Crush, Kimi, pi, and Copilot. It identifies them by process name and by the command you typed, including when they’re started with npx, bunx, or pnpm dlx.</p>
+      <p>For these terminals, the status uses more fitting words:</p>
+      <ul>
+        <li><strong>Working:</strong> the assistant is busy, and its interface still shows a hint such as esc to interrupt.</li>
+        <li><strong>Waiting for you:</strong> it has finished this turn.</li>
+        <li><strong>Needs approval:</strong> it’s asking whether to allow an action.</li>
+      </ul>
+      <p>When the assistant finishes a turn, Tether alerts you with the last line of its reply. Click Reply to open that terminal with the cursor in the input. In a system notification on a Mac, you can type your reply right there; the text and the Enter are sent separately, so the assistant doesn’t mistake the Enter for a pasted line break. If the terminal is no longer running the assistant by then (say, you’re back at the shell), your message is copied to the clipboard and the terminal opens, so it’s never run as a command.</p>
+      <p>For approval menus (such as 1. Yes, 2. No), the buttons press the matching number without adding Enter. Typing in the assistant’s input box and pausing doesn’t count as an answer and won’t set off repeated alerts; only pressing Enter to send does.</p>
+
+      <h3>Writing long prompts on your phone</h3>
+      <p>Edit on the shortcut bar opens a multi-line editor. When you’re done, tap Send: the whole text goes in as one paste, so line breaks aren’t run as separate commands. Tap Paste Only to insert it without pressing Enter. On your phone, tapping ⌥ and then ⏎ sends Esc plus Enter, which is a line break in Claude Code.</p>
+
+      <h3>Giving the assistant a screenshot</h3>
+      <p>On your phone, tap the paper clip at the left of the input bar and choose a photo or file. It’s sent to the Tether folder in your computer’s Downloads folder, and its path is filled into the input field. Add a line such as “Take a look at this screenshot” and send it all together.</p>
+
+      <!-- On your phone -->
+      <h2 id="phone">On your phone</h2>
+
+      <h3>Terminal list</h3>
+      <ul>
+        <li>Terminals with new output have a blue dot; terminals waiting for you show the question and answer buttons.</li>
+        <li>The search field at the bottom finds terminals by name, folder, command, and latest line of output. The filter button at the top right shows only terminals that are Running or Waiting.</li>
+        <li>⋯ at the top left has Host &amp; Connection and Settings. Tapping the title at the top center also opens Host &amp; Connection, which shows which computer you’re connected to, whether the connection goes over the local network or Tailscale, and its latency.</li>
+      </ul>
+
+      <h3>In a terminal</h3>
+      <ul>
+        <li>Tap the title at the top to switch quickly to another terminal. The number on the back button at the top left is how many other terminals are waiting for you or have new output.</li>
+        <li>Swipe right from the left edge of the screen to go back to the list.</li>
+        <li>Swipe up and down with one finger to scroll through earlier output, with momentum. In full-screen programs such as less, man, and git log, swiping turns into arrow keys or the scroll wheel, so you can still page through.</li>
+        <li>Pinch to change the text size; Aa at the top right steps through a few sizes.</li>
+      </ul>
+
+      <h3>Input bar and shortcut bar</h3>
+      <ul>
+        <li>The leftmost button on the shortcut bar switches between two input modes. With Line, you write in the input field first and then send, which suits long commands and languages typed with an input method. With Live, every key goes straight to the terminal, which suits full-screen programs such as vim and menus.</li>
+        <li>By default, the shortcut bar has Keyboard, Edit, ⌃, ⌥, ⇧, Esc, Tab, the four arrow keys, ^C, Paste, <code>|</code> <code>~</code> <code>/</code> <code>-</code>, and ⏎.</li>
+        <li>⌃ ⌥ ⇧ are sticky keys: tap one and it applies to the next key. ⌃ then c is Ctrl-C, ⌥ with the left or right arrow moves by word, and ⇧ with Tab completes backward.</li>
+        <li>Customize it in Settings &gt; Shortcut Bar: drag ≡ to reorder, tap − to remove, and tap a key below to add it. You can also add ^D, ^R, ^Z, ^L, Home, End, PgUp, PgDn, and common symbols.</li>
+        <li>The Paste key can read the clipboard directly only when Tether is opened over an HTTPS address (such as Tailscale’s HTTPS address); over a local network address, touch and hold the input field to paste.</li>
+        <li>When the browser supports speech recognition, there’s a microphone button at the left of the input bar. Your keyboard’s own dictation works too.</li>
+      </ul>
+
+      <h3>Sending photos and files</h3>
+      <p>Tap the paper clip at the left of the input bar and choose photos or files. They’re sent to the Tether folder in your computer’s Downloads folder, with the time added in front of each file name, and the path is filled into the input field. Each file can be up to 50 MB.</p>
+
+      <h3>iPad and tablets</h3>
+      <p>iPad, Android tablets, and phones turned sideways all use this touch layout. When an iPad has a keyboard and trackpad attached, Tether switches to the same layout as the computer window, and you can type straight into the terminal.</p>
+
+      <!-- Keyboard shortcuts -->
+      <h2 id="shortcuts">Keyboard shortcuts</h2>
+      <p>On a Mac, shortcuts use ⌘. On Windows and Linux, Tether’s shortcuts are all Ctrl+Shift plus a key, so plain Ctrl combinations (Ctrl+C, Ctrl+R, Ctrl+D, and so on) go to the terminal as usual; the only exceptions are Ctrl+=, Ctrl+-, and Ctrl+0 for text size.</p>
+      <p>When you open Tether in a browser on your computer, the browser keeps some shortcuts for itself. On Windows and Linux, those are new and close terminal, previous and next terminal, full screen, and quit (Ctrl+Shift+T, for example, reopens a closed tab); on a Mac, only the shortcuts for find, terminal overview, split view, and switching panes work. For the rest, use the buttons in the sidebar and toolbar.</p>
+
+      <div class="table-wrap">
+        <table class="keys">
+          <caption>Terminals</caption>
+          <thead><tr><th scope="col">Action</th><th scope="col">Mac</th><th scope="col">Windows, Linux</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">New terminal (in the current terminal’s folder)</th><td><kbd>⌘T</kbd></td><td><kbd>Ctrl+Shift+T</kbd></td></tr>
+            <tr><th scope="row">Close terminal</th><td><kbd>⌘W</kbd></td><td><kbd>Ctrl+Shift+W</kbd></td></tr>
+            <tr><th scope="row">Rename terminal</th><td><kbd>⇧⌘R</kbd></td><td><kbd>Ctrl+Shift+R</kbd></td></tr>
+            <tr><th scope="row">Go to terminal 1 to 9</th><td><kbd>⌘1</kbd> to <kbd>⌘9</kbd></td><td><kbd>Ctrl+Shift+1</kbd> to <kbd>Ctrl+Shift+9</kbd></td></tr>
+            <tr><th scope="row">Previous, next terminal</th><td><kbd>⇧⌘[</kbd> <kbd>⇧⌘]</kbd></td><td><kbd>Ctrl+Shift+PageUp</kbd> <kbd>Ctrl+Shift+PageDown</kbd></td></tr>
+            <tr><th scope="row">Clear screen</th><td><kbd>⌘K</kbd></td><td><kbd>Ctrl+Shift+K</kbd></td></tr>
+            <tr><th scope="row">Copy terminal text</th><td><kbd>⇧⌘C</kbd></td><td><kbd>Ctrl+Shift+X</kbd></td></tr>
+            <tr><th scope="row">Copy selected text</th><td><kbd>⌘C</kbd></td><td><kbd>Ctrl+Shift+C</kbd></td></tr>
+            <tr><th scope="row">Paste</th><td><kbd>⌘V</kbd></td><td><kbd>Ctrl+Shift+V</kbd></td></tr>
+            <tr><th scope="row">Select all terminal content</th><td><kbd>⌘A</kbd></td><td><kbd>Ctrl+Shift+A</kbd></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-wrap">
+        <table class="keys">
+          <caption>View and split</caption>
+          <thead><tr><th scope="col">Action</th><th scope="col">Mac</th><th scope="col">Windows, Linux</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Switch between the overview and the zoomed-in terminal</th><td><kbd>⇧⌘\</kbd></td><td><kbd>Ctrl+Shift+\</kbd></td></tr>
+            <tr><th scope="row">Show or hide the sidebar</th><td><kbd>⌃⌘S</kbd></td><td><kbd>Ctrl+Shift+B</kbd></td></tr>
+            <tr><th scope="row">Split right (new terminal in the current folder)</th><td><kbd>⌘D</kbd></td><td><kbd>Ctrl+Shift+D</kbd></td></tr>
+            <tr><th scope="row">Split down (new terminal in the current folder)</th><td><kbd>⇧⌘D</kbd></td><td><kbd>Ctrl+Shift+O</kbd></td></tr>
+            <tr><th scope="row">Next, previous pane</th><td><kbd>⌘]</kbd> <kbd>⌘[</kbd></td><td><kbd>Ctrl+Shift+]</kbd> <kbd>Ctrl+Shift+[</kbd></td></tr>
+            <tr><th scope="row">Pane on the left, right, above, below</th><td><kbd>⌥⌘</kbd> plus arrow keys</td><td><kbd>Ctrl+Shift</kbd> plus arrow keys</td></tr>
+            <tr><th scope="row">Close the focused pane</th><td><kbd>⇧⌘W</kbd></td><td>× in the pane’s title, or Close This Pane in the ⋯ menu</td></tr>
+            <tr><th scope="row">Bigger, smaller, default text size</th><td><kbd>⌘=</kbd> <kbd>⌘-</kbd> <kbd>⌘0</kbd></td><td><kbd>Ctrl+=</kbd> (<kbd>Ctrl+Shift+=</kbd> works too) <kbd>Ctrl+-</kbd> <kbd>Ctrl+0</kbd></td></tr>
+            <tr><th scope="row">Full screen</th><td><kbd>⌃⌘F</kbd></td><td><kbd>F11</kbd></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-wrap">
+        <table class="keys">
+          <caption>Find and edit</caption>
+          <thead><tr><th scope="col">Action</th><th scope="col">Mac</th><th scope="col">Windows, Linux</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Find in terminal output</th><td><kbd>⌘F</kbd></td><td><kbd>Ctrl+Shift+F</kbd></td></tr>
+            <tr><th scope="row">Next, previous match</th><td><kbd>⌘G</kbd> <kbd>⇧⌘G</kbd></td><td><kbd>Ctrl+Shift+G</kbd> <kbd>Ctrl+Shift+H</kbd>; in the search field, also <kbd>F3</kbd> <kbd>Shift+F3</kbd></td></tr>
+            <tr><th scope="row">Move by word</th><td><kbd>⌥←</kbd> <kbd>⌥→</kbd></td><td><kbd>Alt+←</kbd> <kbd>Alt+→</kbd>, or <kbd>Ctrl+←</kbd> <kbd>Ctrl+→</kbd></td></tr>
+            <tr><th scope="row">Move to the start, end of the line</th><td><kbd>⌘←</kbd> <kbd>⌘→</kbd></td><td><kbd>Home</kbd> <kbd>End</kbd></td></tr>
+            <tr><th scope="row">Delete to the start of the line</th><td><kbd>⌘⌫</kbd></td><td><kbd>Ctrl+U</kbd> in bash and zsh, <kbd>Ctrl+Home</kbd> in PowerShell</td></tr>
+            <tr><th scope="row">Open a web address in the terminal</th><td>Hold <kbd>⌘</kbd> and click</td><td>Hold <kbd>Ctrl</kbd> and click</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-wrap">
+        <table class="keys">
+          <caption>Tether</caption>
+          <thead><tr><th scope="col">Action</th><th scope="col">Mac</th><th scope="col">Windows, Linux</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Pair a device</th><td><kbd>⇧⌘P</kbd></td><td><kbd>Ctrl+Shift+P</kbd></td></tr>
+            <tr><th scope="row">Settings</th><td><kbd>⌘,</kbd></td><td><kbd>Ctrl+Shift+,</kbd></td></tr>
+            <tr><th scope="row">Quit Tether</th><td><kbd>⌘Q</kbd></td><td><kbd>Ctrl+Shift+Q</kbd></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">In the overview, the arrow keys select a thumbnail and Enter zooms in. In history suggestions, <kbd>→</kbd> accepts the gray completion, <kbd>↓</kbd> chooses one, Enter fills it in, and <kbd>Esc</kbd> dismisses them. On a Mac, ⌥ works as the Meta key in the terminal. On Windows and Linux, close the window with <kbd>Alt+F4</kbd> or its close button, and Tether stays in the background. With Microsoft Pinyin or fcitx5, the input method may take <kbd>Ctrl+Shift+F</kbd>; see the <a href="#faq-ime">FAQ</a>.</p>
+
+      <!-- Settings -->
+      <h2 id="settings">Settings</h2>
+      <p>On your computer, press <kbd data-pc="Ctrl+Shift+,">⌘,</kbd> or click Settings at the bottom of the sidebar. On your phone, tap ⋯ at the top left of the terminal list and choose Settings.</p>
+
+      <h3>Alerts (shared by all devices)</h3>
+      <ul>
+        <li><strong>Command Finished:</strong> with the exit code and how long it took.</li>
+        <li><strong>Long Commands:</strong> a command counts as long when it runs over 5 seconds, 10 seconds, 30 seconds, 1 minute, or 5 minutes; 10 seconds by default.</li>
+        <li><strong>Waiting for Input:</strong> y/n confirmations, password prompts, selection menus, and more.</li>
+        <li><strong>Bell and Program Notifications:</strong> the terminal bell, or notifications a program sends on its own.</li>
+        <li><strong>Keywords in Output:</strong> up to 20; each keyword alerts you at most once a minute.</li>
+      </ul>
+
+      <h3>Terminal (this device only)</h3>
+      <ul>
+        <li><strong>Terminal Colors:</strong> Auto, Light, or Dark. Only changes the terminal area; the rest of the interface follows your system’s appearance.</li>
+        <li><strong>Font Size:</strong> 8 to 22.</li>
+        <li><strong>Terminal Size:</strong> on your phone, choose Fit Phone or Keep Mac Size (Keep Computer Size when you’re connected to a Windows or Linux computer).</li>
+        <li><strong>Input Mode:</strong> on your phone, choose Line or Live.</li>
+        <li><strong>Shortcut Bar:</strong> on your phone, choose its keys and their order.</li>
+      </ul>
+
+      <h3>This Computer (on the computer only)</h3>
+      <p>On a Mac, this group is called This Mac.</p>
+      <ul>
+        <li><strong>Restore Terminals When Reopening:</strong> on by default.</li>
+        <li><strong>Allow Phone Access:</strong> the same switch as in the Tether icon’s panel and menu.</li>
+        <li><strong>Phone Address:</strong> when it’s empty, Tether uses your local network and Tailscale addresses automatically. When you fill it in, the pairing window also offers this address, labeled HTTPS Address (or Phone Address for an http:// address).</li>
+        <li><strong>Set Up Remote Access:</strong> opens the <a href="#tailscale">Remote access</a> guide.</li>
+        <li><strong>Shell for New Terminals:</strong> Windows only. Automatic by default: PowerShell 7 if it’s installed, otherwise the built-in Windows PowerShell. You can also choose PowerShell 7, Windows PowerShell, or Command Prompt (cmd). This only affects terminals you open afterward.</li>
+        <li><strong>Version and updates:</strong> Tether’s version, the Check for Updates Automatically switch, and buttons to check for and install updates; see <a href="#update">Updates</a>.</li>
+        <li>Here you can also see your computer’s name, and open Manage Devices and Pair Device.</li>
+      </ul>
+
+      <h3>Also on your phone</h3>
+      <ul>
+        <li><strong>Push Notifications:</strong> Turn On and Send Test; see <a href="#push">Lock Screen notifications</a>.</li>
+        <li><strong>Security:</strong> this device’s identity, the computer it’s connected to and its version, and Unpair This Device.</li>
+      </ul>
+      <p>Open at Login and the sleep switch are in the Tether icon’s panel and menu; see <a href="#menubar">Menu bar, notification area, and system tray</a>.</p>
+
+      <!-- Updates -->
+      <h2 id="update">Updates</h2>
+      <p>Starting with 0.5.1, Tether checks for updates itself. 0.5.0 doesn’t, so you need to <a href="download.html#update-manual">update it by hand</a> once.</p>
+
+      <h3>Automatic checks</h3>
+      <p>While Tether is open, it checks GitHub for a new version: half a minute after it opens, then every 6 hours. When your computer wakes from sleep and the last check was more than 6 hours ago, it checks right away. When there’s a new version:</p>
+      <ul>
+        <li>You get a system notification, “Tether x.y.z is available”, with a short summary of the release. Each version is announced only once; click the notification to open the update row in Settings.</li>
+        <li>A small dot appears on the Settings button until you update.</li>
+        <li>In the Tether icon’s menu, Check for Updates… becomes Update to x.y.z…; on Mac and Windows, the bottom of the icon’s panel also says a new version is available.</li>
+      </ul>
+      <p>If you don’t want Tether to check on its own, turn off Check for Updates Automatically in Settings. It then stops checking on a schedule, but you can still check at any time: on a Mac, choose Check for Updates… from the Tether menu; on Windows and Linux, choose Check for Updates… from the Tether icon’s menu; or click the update row in Settings.</p>
+
+      <h3>What happens when you update</h3>
+      <ol>
+        <li>Open Settings and click Update in the Version x.y.z available row. Clicking the notification, or choosing Update to x.y.z… from the Tether icon’s menu, also takes you to this row.</li>
+        <li>Tether downloads the new version and shows the progress in Settings. When the download finishes, it checks the signature and SHA-256; if they don’t match, it doesn’t install and tells you what’s wrong.</li>
+        <li>If terminals are open, Tether asks first and tells you whether the programs in them will stop. Click Update and Reopen to go ahead; click Cancel to wait, and next time it uses the file it has already downloaded.</li>
+        <li>Tether saves all terminals, quits, installs the new version, and opens again, saying “Updated to x.y.z”.</li>
+      </ol>
+      <p>On a Mac, starting with 0.6.1, programs in your terminals keep running during an update, and Tether picks them up when it reopens. (They still stop the one time you update from an earlier version to 0.6.1.) On Windows and Linux, terminals come back with their names, in their folders, with their earlier output, but programs that were running stop, so it’s best to update after your current commands finish. If you turned off Restore Terminals When Reopening, terminals don’t come back after the update, and the confirmation says so.</p>
+      <p>Your phone disconnects during the update and reconnects on its own a few seconds after Tether reopens; pairing isn’t affected. The interface on your phone is a web page served by your computer: close Tether on your phone and open it again to get the new version’s interface.</p>
+
+      <h3>Differences between systems</h3>
+      <ul>
+        <li><strong>Mac:</strong> Tether needs to be in the Applications folder to update itself. If you opened it from the disk image or the Downloads folder, it asks you to drag it to Applications first. After an update, you don’t need to allow it in Privacy &amp; Security again, but macOS may ask once more whether Tether can access the local network; click Allow.</li>
+        <li id="mac-folders"><strong>Folder access on a Mac:</strong> starting with 0.6.1, “Tether Terminals” runs the programs in your terminals, so they keep their folder access when you update or quit Tether. The first time you use a terminal in Documents, Desktop, or Downloads, macOS asks whether “Tether Terminals” can access the folder; click Allow. Until you answer, programs in any terminal that read these folders wait. The dialog may be hidden behind other windows. If you clicked the wrong button, turn it on in System Settings → Privacy &amp; Security → Files &amp; Folders.</li>
+        <li><strong>Windows:</strong> the new version installs in the background without an installer window, and Tether opens when it’s done.</li>
+        <li><strong>Linux AppImage:</strong> Tether downloads the new version to the AppImage’s folder and replaces the old file. You need to be able to write to that folder.</li>
+        <li><strong>Linux .deb:</strong> the .deb is installed in system folders, which Tether can’t replace. You’re still told about new versions, with a Go to Download button: quit Tether, download the new .deb, run <code class="long">sudo apt install ./file-name</code> again, then open Tether. Your settings and terminals are kept.</li>
+      </ul>
+      <p>If checking for updates fails, see the <a href="#faq-update">FAQ</a>.</p>
+
+      <!-- Security -->
+      <h2 id="security">Security</h2>
+      <ul>
+        <li>All terminal data is encrypted with NaCl secretbox (XSalsa20-Poly1305). Every connection uses a new session key, and every message carries an increasing counter, so replayed or reordered messages are rejected.</li>
+        <li>When you pair by scanning, the key is only in the part of the QR code’s link after the <code>#</code>. Browsers never send the part after <code>#</code> over the network.</li>
+        <li>When you pair with the 6-digit code, your phone and computer first do a one-time X25519 key exchange, then mix the pairing code into the handshake key. Someone listening on the same network can’t get the shared key, so they can’t try every 6-digit code offline. Online guessing is limited: each pairing code allows at most 5 wrong tries, and after 10 failures from one IP address within 5 minutes, that address has to wait before trying again.</li>
+        <li>After pairing, your phone gets a device key of its own, stored in the phone’s browser. You can revoke it from your computer at any time.</li>
+        <li>The WebSocket rejects cross-site connections. Tether’s window on your computer uses a separate local key.</li>
+        <li>The data folder is in your own user folder; on Mac and Linux, only your account can read and write it.</li>
+        <li>Update information is signed with Ed25519, and the public key is built into Tether; update information whose signature doesn’t match is ignored. A downloaded installer is installed only if it matches the SHA-256 in the signed information.</li>
+      </ul>
+      <p class="note"><strong>On public <span class="nw">Wi-Fi</span>:</strong> terminal contents are always encrypted, but on a local network the web page itself loads from your computer over HTTP. On networks you don’t trust, such as in hotels and cafés, someone could tamper with the page along the way. In those places, connect through Tailscale.</p>
+
+      <!-- Data and privacy -->
+      <h2 id="privacy">Data and privacy</h2>
+      <p>Tether has no accounts and no servers of its own, and it doesn’t collect usage data. Terminal contents travel only between your computer and the devices you’ve paired. Only two things go anywhere else: with Tailscale, data travels over your own Tailscale network, encrypted all the way; with Lock Screen notifications turned on, an alert’s title and summary are encrypted and delivered to your phone through Apple’s or Google’s push service.</p>
+      <p>Tether itself connects to the internet only to check for and download updates: it downloads a public version information file from GitHub, and downloads the installer only when you click Update. This is much like opening a web page in your browser. GitHub can see your IP address, system type, language, and Tether’s version number, but not your terminals, your paired devices, or anything like that. These requests don’t send or store cookies, so GitHub can’t use cookies to recognize each check as coming from the same computer. To stop Tether from checking, turn off Check for Updates Automatically in Settings.</p>
+
+      <h3>Where data is stored</h3>
+      <dl>
+        <dt>Data folder</dt>
+        <dd><code>~/.tether</code> on Mac and Linux, <code>%USERPROFILE%\.tether</code> on Windows. <code>config.json</code> holds the port, the local key, alert settings, the keys for push notifications, and the phone address; <code>devices.json</code> holds your paired devices and their keys; <code>restore/</code> holds the folders, names, and recent output saved for restoring terminals; <code>shell/</code> holds the integration scripts Tether uses for zsh, bash, and PowerShell.</dd>
+        <dt>Files sent from your phone</dt>
+        <dd>The Tether folder in your Downloads folder: <code>~/Downloads/Tether</code> on a Mac; <code>%USERPROFILE%\Downloads\Tether</code> on Windows, following your Downloads folder if you’ve moved it; on Linux, in your Downloads folder, such as <code>~/Downloads/Tether</code> (the folder may have a translated name if your system isn’t in English).</dd>
+        <dt>The window’s own preferences</dt>
+        <dd>Such as your split layout. <code class="long">~/Library/Application Support/Tether</code> on a Mac, <code>%APPDATA%\Tether</code> on Windows, and <code>~/.config/Tether</code> on Linux.</dd>
+        <dt>Installers downloaded for updates</dt>
+        <dd><code>~/Library/Caches/Tether</code> on a Mac, <code>%LOCALAPPDATA%\tether-updater</code> on Windows, and <code>~/.cache/tether-updater</code> on Linux (the AppImage downloads straight to its own folder). Old ones are removed once the new version is installed.</dd>
+        <dt>Your phone’s browser</dt>
+        <dd>The device key and this phone’s preferences, kept in that web address’s own storage. Unpairing on the phone deletes the key.</dd>
+      </dl>
+      <p>To keep the data folder somewhere else, quit Tether, then start it from a terminal with the <code>TETHER_HOME</code> environment variable.</p>
+      <p><strong>Mac:</strong></p>
+      <pre class="cmd"><button class="copy" type="button" data-copy="#cmd-home-mac" aria-label="Copy the Mac command that starts Tether with another data folder">Copy</button><code id="cmd-home-mac">TETHER_HOME=~/tether-data /Applications<wbr>/Tether.app<wbr>/Contents<wbr>/MacOS<wbr>/Tether</code></pre>
+      <p><strong>Windows (in PowerShell):</strong></p>
+      <pre class="cmd"><button class="copy" type="button" data-copy="#cmd-home-win" aria-label="Copy the Windows command that starts Tether with another data folder">Copy</button><code id="cmd-home-win">$env:TETHER_HOME = <span class="nw">"$HOME\tether-data";</span> &amp; "$env:LOCALAPPDATA\<wbr>Programs\<wbr>tether\<wbr>Tether.exe"</code></pre>
+      <p><strong>Linux:</strong> for the .deb, use the line below; for the AppImage, replace <code>tether</code> with the path to the file.</p>
+      <pre class="cmd"><button class="copy" type="button" data-copy="#cmd-home-linux" aria-label="Copy the Linux command that starts Tether with another data folder">Copy</button><code id="cmd-home-linux">TETHER_HOME=~/tether-data tether</code></pre>
+      <p>This only applies to that launch: when you open Tether from Applications, the Start menu, the app menu, or at login, it uses the default data folder. On Mac and Linux, closing the terminal window you started it from also quits Tether.</p>
+      <p>History suggestions read your shell history file and use it only in memory, without keeping a copy. When you use suggestions, your recent history (up to about 3,000 commands) is encrypted and sent to the device you’re typing on, where it stays only in the page’s memory and is never saved on the phone. Commands you run in Tether’s terminals go into your usual history as always. Turning off Restore Terminals When Reopening deletes what’s saved in <code>restore/</code>.</p>
+
+      <!-- FAQ -->
+      <h2 id="faq">FAQ</h2>
+      <div class="faq">
+        <h3 id="faq-connect">My phone can’t open my computer’s address</h3>
+        <p>First check that your phone and computer are on the same <span class="nw">Wi-Fi</span>, and that Allow Phone Access is on in Tether. Then check your computer’s system:</p>
+        <ul>
+          <li><strong>Mac:</strong> check that Tether is turned on in System Settings &gt; Privacy &amp; Security &gt; Local Network. If the firewall is on, go to System Settings &gt; Network &gt; Firewall &gt; Options… and check that Tether is set to Allow incoming connections (on macOS 12: System Preferences &gt; Security &amp; Privacy &gt; Firewall &gt; Firewall Options…).</li>
+          <li><strong>Windows:</strong> the <span class="nw">Wi-Fi</span> network your computer uses must be set to Private, and the firewall must allow Tether on private networks; see <a href="download.html#firewall-windows">the download page</a>.</li>
+          <li><strong>Linux:</strong> if ufw or firewalld is on, allow port 7420; see <a href="download.html#firewall-linux">the download page</a>.</li>
+        </ul>
+        <p>Some guest and office networks keep devices from reaching each other; in that case, use <a href="#tailscale">Tailscale</a>. If your phone uses a proxy or a VPN (including a Tailscale exit node), it may take over local addresses so they don’t open. Turn it off and try again, or set it to reach local addresses directly.</p>
+
+        <h3><span class="nw">My computer’s address changed,</span> <span class="nw">and Tether on my Home Screen can’t connect</span></h3>
+        <p>The icon on your Home Screen remembers the address it was paired on. When your router gives your computer a new IP address, pair again on the new address. To avoid this, give your computer a fixed IP address in your router’s settings, or pair using the Tailscale address, which doesn’t change.</p>
+
+        <h3>Opening Tether from the Home Screen asks me to pair again</h3>
+        <p>On iPhone, Tether on the Home Screen and Safari don’t share storage. If you add Tether to your Home Screen while the instructions shown after pairing are still open, your sign-in comes along. If you’ve already closed them, enter the 6-digit pairing code in the Tether you opened from the Home Screen to pair once more.</p>
+
+        <h3>Can my phone still connect when I close my laptop?</h3>
+        <p>No. When your computer is asleep, your phone can’t connect. Tether’s sleep switch only stops idle sleep; closing the lid still puts it to sleep, unless you’re using it closed with an external display. Some Windows laptops use Modern Standby and may also sleep once the display turns off, which disconnects your phone.</p>
+
+        <h3>What happens to programs in my terminals after I quit Tether?</h3>
+        <p>On a Mac, you choose: Quit and Keep Running leaves them running in the background until you open Tether again, and Stop All and Quit stops them. They all stop if the computer restarts. On Windows and Linux, they stop when you quit. When you open Tether again, terminals come back in their folders with their names and recent output, and you start the programs again. Just closing the window doesn’t stop anything.</p>
+
+        <h3>It says port 7420 is in use or unavailable</h3>
+        <p>Most likely another Tether is already running, such as one you started from the command line. Quit it first, then open the app. If another program is using 7420, change <code>"port"</code> in <code>config.json</code> in the data folder to a different number and open Tether; your phone then needs to pair again on the new address.</p>
+        <p>On Windows with Hyper-V, WSL, or Docker installed, the system may reserve a range of ports that includes 7420, so Tether can’t use it. Run this line in PowerShell to see the reserved ranges, then pick a port outside them:</p>
+        <pre class="cmd"><button class="copy" type="button" data-copy="#cmd-ports" aria-label="Copy the command that lists reserved ports">Copy</button><code id="cmd-ports">netsh int ipv4 show excludedportrange protocol=tcp</code></pre>
+
+        <h3 id="faq-linux-tray">I can’t see Tether’s tray icon on Linux</h3>
+        <p>GNOME has no system tray by default. Ubuntu includes a tray extension, so there’s nothing to do. On stock GNOME, such as on Fedora or Debian, install the “AppIndicator and KStatusNotifierItem Support” extension, turn it on in the Extensions app, then log out and back in. KDE, Xfce, Cinnamon, and similar desktops have a tray built in.</p>
+        <p><strong>Fedora:</strong></p>
+        <pre class="cmd"><button class="copy" type="button" data-copy="#cmd-ext-dnf" aria-label="Copy the command that installs the tray extension on Fedora">Copy</button><code id="cmd-ext-dnf">sudo dnf install <span class="nw">gnome-shell-extension-appindicator</span></code></pre>
+        <p><strong>Debian:</strong></p>
+        <pre class="cmd"><button class="copy" type="button" data-copy="#cmd-ext-apt" aria-label="Copy the command that installs the tray extension on Debian">Copy</button><code id="cmd-ext-apt">sudo apt install <span class="nw">gnome-shell-extension-appindicator</span></code></pre>
+        <p>Tether works without a tray as well; you just can’t see it after you close its window. It keeps running in the background and your phone can still connect. Open Tether again to bring the window back (for the .deb, open it from the app menu; for the AppImage, run the file again). To quit, press <kbd>Ctrl+Shift+Q</kbd> in the window. If Open at Login is on, Tether doesn’t open a window after you log in; bring it up the same way.</p>
+
+        <h3 id="faq-linux-notify">Why don’t notifications on Linux have buttons?</h3>
+        <p>The system notifications Tether shows on Linux have no answer buttons or reply field, so you can’t answer y/n questions or numbered menus in the notification, or type a reply to an AI assistant there. These notifications end with “Click to open the terminal and answer”: click one to open Tether and that terminal, where the answer buttons are in the bar above the terminal.</p>
+        <p>Some notification services (such as Xfce’s) add a View button to the notification. Clicking it works like clicking the notification and opens that terminal.</p>
+        <p>In a GNOME Wayland session, clicking a notification or the tray menu sometimes doesn’t bring Tether’s window to the front; instead you see “Tether” is ready. Click that.</p>
+
+        <h3 id="faq-windows-shell">Which shell does Tether use on Windows?</h3>
+        <p>PowerShell 7 (pwsh) if it’s installed, otherwise the built-in Windows PowerShell. To use Command Prompt (cmd) instead, choose it in Settings &gt; Shell for New Terminals; terminals you open afterward use it.</p>
+        <p>On ARM-based Windows PCs (such as Snapdragon laptops), we recommend installing PowerShell 7. The built-in Windows PowerShell starts very slowly on ARM: on our test machine, every new terminal took twenty to thirty seconds to start, while PowerShell 7 took under a second. Search for PowerShell in the Microsoft Store, or run <code>winget install Microsoft.PowerShell</code>; once it’s installed, new terminals use it automatically.</p>
+        <p><strong>PowerShell:</strong> your <code>$PROFILE</code> loads as usual, and prompts such as <span class="nw">oh-my-posh</span> and starship work. Tether knows when commands start and end, their exit codes, and the current folder, and history suggestions use PSReadLine’s history. Without PSReadLine (for example, while a screen reader is running, or if you removed the module), folders and history still work, but Tether can’t tell when a command is running, so you don’t get alerts for finished commands or for programs waiting for input.</p>
+        <p><strong>Command Prompt (cmd):</strong> works, with fewer features: alerts for finished commands don’t include the exit code, and because cmd has no history file, suggestions only include commands you ran in Tether. If you use Clink, or changed the prompt with AutoRun, Tether can’t tell when commands start and end, or keep up with the current folder.</p>
+        <p>This version can’t use Git Bash or WSL directly yet. You can run <code>wsl</code> or <code>bash</code> in a PowerShell terminal, but Tether can’t see the commands and folders inside them.</p>
+
+        <h3 id="faq-shell">I use fish or another shell</h3>
+        <p>It works. Tether’s shell integration currently supports zsh, bash, and PowerShell. In other shells, Tether looks at the foreground process to tell whether a command is running, and there’s no exit code and no history suggestions. On Linux, bash reads <code>~/.bashrc</code> just as it does in any terminal; on a Mac, it runs as a login shell and reads <code>~/.bash_profile</code> and related files.</p>
+
+        <h3 id="faq-ime">Ctrl+Shift+F does nothing on Windows or Linux</h3>
+        <p>Microsoft Pinyin and fcitx5 use Ctrl+Shift+F to switch between Simplified and Traditional Chinese by default, so while that input method is on, it takes the key first. Turn off the shortcut in the input method’s settings, or use Find in Terminal in the toolbar’s ⋯ menu.</p>
+
+        <h3>Does Tether work on Mac computers with Intel processors?</h3>
+        <p>Yes, starting with 0.5.1. Choose the Intel version when you download.</p>
+
+        <h3 id="faq-beta" data-beta-any hidden>What does “Beta” mean?</h3>
+        <p data-beta-any hidden>Versions marked Beta on the download page have the same features as the others and update automatically too. They just haven’t been tried on as many real machines yet, so you might run into problems on some computers.</p>
+        <p data-beta="windows" hidden><strong>Windows:</strong> it hasn’t been tried on many computers yet. Recognizing commands in PowerShell, or answer buttons on system notifications, may not work correctly on some computers.</p>
+        <p data-beta="linux" hidden><strong>Linux:</strong> distributions and desktop environments vary a lot, and trays, notifications, and windows behave differently on each; see the two questions above about the tray and notifications.</p>
+
+        <h3 id="faq-update">Checking for updates failed</h3>
+        <p>Tether needs to reach GitHub to check for and download updates. When a manual check doesn’t succeed, the row in Settings says “Couldn’t check for updates” and gives the reason below it: “Couldn’t connect. Try again later.” means GitHub couldn’t be reached (in mainland China, GitHub is sometimes unreachable or slow); “No update information yet. Try again later.” usually means a new version is being published; “The update server returned an error.” means something went wrong on GitHub’s side. Click Retry to check again. Failed automatic checks don’t interrupt you. Tether uses your system’s proxy settings.</p>
+        <p>If downloading a new version doesn’t succeed, the row says why, for example “The download failed verification and was deleted. Try again.”; click Retry to download it again. If it still doesn’t work, try again later, or download the new version from the <a href="download.html">download page</a> and install it as you did the first time; your data and pairings are kept.</p>
+
+        <h3>My Android phone doesn’t have Chrome</h3>
+        <p>Tether supports Chrome on Android; other browsers aren’t guaranteed to work. Phones without Google services can’t get Lock Screen notifications, but alerts while Tether is open work as usual.</p>
+
+        <h3>Can people on the same <span class="nw">Wi-Fi</span> see my terminals?</h3>
+        <p>Not on your home or office network. Others can open your computer’s address, but they can’t connect without pairing, and what’s sent is encrypted. On public <span class="nw">Wi-Fi</span>, such as in hotels and cafés, see the note at the end of <a href="#security">Security</a>, and connect through Tailscale if you can. Whenever you’re unsure, you can turn off Allow Phone Access.</p>
+      </div>
+
+      <!-- Release notes -->
+      <h2 id="changelog">Release notes</h2>
+      <div class="changes">
+        <h3>0.6.1<span data-rel="date" data-rel-show="date" data-if-version="0.6.1" hidden></span></h3>
+        <ul>
+          <li>Programs keep running (Mac): when you update Tether, programs in your terminals carry on. Tether picks them up when it reopens, including the output you missed. When you quit, choose “Quit and Keep Running” or “Stop All and Quit”. Programs still stop this one time, when you update from an older version to 0.6.1. The first time you use a terminal in Documents, Desktop or Downloads after this update, macOS asks whether “Tether Terminals” can access the folder. Click Allow; later updates won’t ask again.</li>
+          <li>Clickable paths and links: hold ⌘ (Ctrl on Windows and Linux) and click a file path in a terminal to preview it, even if the path wraps over several lines. Click a web address to open it in your browser, including links in Claude Code.</li>
+          <li>Open in other apps (on a computer): when you preview a file, choose which app to open it with at the top right. Tether remembers your choice for each file type. Right-click a file or a path in a terminal to open it, copy its path or show it in Finder. Previews update when another program changes the file.</li>
+          <li>Styles and fonts: five styles (Native, Obsidian, Gilt, Celadon and Mono), each in light and dark, with matching terminal colors. You can choose the terminal font. Chinese text is no longer widely spaced or cut off at the right edge.</li>
+          <li>View changes: when a terminal is in a Git repository, see uncommitted changes and the last commit file by file, line by line. You can also open them from the prompt when an AI assistant is waiting for you.</li>
+          <li>Copy and paste: copy a file or folder, then paste to insert its path. In an SSH terminal, it’s uploaded to that host first. Commands hidden in pasted text don’t run on their own. “Copy Last Command’s Output” saves you from selecting it.</li>
+          <li>Alerts: success, failure and questions have their own icons and colors, and several alerts stack together. You can turn on a sound in Settings.</li>
+          <li>Phone: you can require your face or fingerprint to open Tether (needs the HTTPS address), and each terminal keeps its own unsent text.</li>
+        </ul>
+
+        <h3>0.6.0<span data-rel="date" data-rel-show="date" data-if-version="0.6.0" hidden></span></h3>
+        <ul>
+          <li>SSH hosts: Tether reads <code>~/.ssh/config</code> automatically (including Include and jump hosts) and you can add hosts in Tether too. The first connection shows the host fingerprint; after a disconnect, press Enter or click Reconnect to return to the same folder, turn on Keep session to use tmux and keep your screen, and use Mosh, Remember password, and SSH key management.</li>
+          <li>Remote files (SFTP) and two-pane transfers: browse remote files in an SSH terminal to preview, upload, download, rename, and delete them; on a wide computer window your computer is on the left and the remote side on the right, so you can drag files or pick Copy to, with new names instead of overwriting.</li>
+          <li>File panel: upload whole folders and keep their subfolders; files on your other computers can be viewed, previewed, and uploaded from this window’s file panel too.</li>
+          <li>Port forwarding (local, remote, and SOCKS proxy), snippets (also shown in input suggestions), and SSH key management.</li>
+          <li>Recognizes manual <code>ssh</code> and <code>mosh</code>; the SSH host menu gets a search box with more than 5 hosts; wide windows can search sessions, and a terminal in a split pane can reconnect right where it is.</li>
+          <li>Fixes: port forwards that could not be stopped while starting, SFTP waiting forever after its first connection timed out, command history from different hosts overwriting each other, push subscriptions without a timeout, Tether not coming back after a cancelled Windows update, and keyboard focus and scroll position in the other-computers list being lost on refresh.</li>
+        </ul>
+
+        <h3>0.5.1<span data-rel="date" data-rel-show="date" data-if-version="0.5.1" hidden></span></h3>
+        <ul>
+          <li>Tether is now available for Windows and Linux. On Windows, it uses PowerShell by default; shortcuts are Ctrl+Shift plus a key, so plain Ctrl combinations go to the terminal as usual.</li>
+          <li>Tether now runs on Mac computers with Intel processors.</li>
+          <li>Automatic update checks: when a new version is out, Tether tells you once. Click Update, and Tether installs it, reopens itself, and restores your terminals.</li>
+          <li>Split view with up to 9 panes: drag a terminal from the sidebar to the edge of any pane, move between panes with <kbd data-pc="Ctrl+Shift">⌥⌘</kbd> plus the arrow keys, and make all panes equal.</li>
+          <li>A Remote Access guide walks you through installing Tailscale, turning on an HTTPS address, pairing your phone again, and turning on Lock Screen notifications, checking off each step as you finish it.</li>
+        </ul>
+
+        <h3>0.5.0<span>October 11, 2026</span></h3>
+        <ul>
+          <li>Split view: drag a terminal from the sidebar onto another terminal to split it left and right or top and bottom; <kbd>⌘D</kbd> and <kbd>⇧⌘D</kbd> open a new one in the current folder.</li>
+          <li>Better detection of programs waiting for input: questions from tools like inquirer and clack, ssh fingerprint confirmations, and terraform’s <code>Enter a value:</code>. Questions you’ve answered no longer alert you again.</li>
+          <li>Fixed replies to Claude Code and its alerts.</li>
+          <li>A touch layout made for iPad and Android tablets.</li>
+          <li>Added ⌥ and ⇧ to the shortcut bar on phones.</li>
+          <li>Went through the whole app and fixed many stability issues. The page recovers on its own after a crash; terminals are saved before Tether quits, and shutting down or logging out no longer shows a dialog.</li>
+        </ul>
+
+        <h3>0.4.1</h3>
+        <ul>
+          <li>Small improvements to Settings: terminal color choices show previews, and the page scrolls more smoothly.</li>
+        </ul>
+
+        <h3>0.4.0</h3>
+        <ul>
+          <li>Terminals are restored after you quit or restart.</li>
+          <li>Recognizes AI assistants: Claude Code, Codex, Gemini, Aider, OpenCode, and more.</li>
+          <li>System notifications on Mac, with buttons you can click to answer.</li>
+          <li><kbd>⌘F</kbd> to find.</li>
+        </ul>
+      </div>
+
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <ul class="footer-links">
+        <li><a href="index.html">Overview</a></li>
+        <li><a href="docs.html">Documentation</a></li>
+        <li><a href="download.html">Download</a></li>
+        <li><a href="docs.html#changelog">Release Notes</a></li>
+      </ul>
+      <p>Tether <span data-rel="version">0.6.1</span>. Computers: macOS 12 or later, Windows 10 or 11, 64-bit Linux. Phones: Safari on iPhone or Chrome on Android.</p>
+      <div class="footer-end">
+        <p>Copyright © 2026 Tether</p>
+        <nav class="footer-lang" aria-label="Language">
+          <ul>
+            <li><a href="../en/docs.html" hreflang="en" lang="en" data-lang="en" aria-current="page">English</a></li>
+            <li><a href="../docs.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh-CN">简体中文</a></li>
+            <li><a href="../es/docs.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+            <li><a href="../de/docs.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+            <li><a href="../ja/docs.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+            <li><a href="../fr/docs.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/release.js"></script>
+  <script src="../assets/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tether: Your terminal, on your phone</title>
+  <meta name="description" content="Tether runs on your Mac, Windows, or Linux computer and opens the same terminal sessions in your phone’s browser, with live output. It tells you when a program asks (y/n) or when Claude Code or Codex is waiting for your reply. No account, end-to-end encrypted.">
+  <link rel="canonical" href="https://joyce1998.github.io/Tether/en/">
+  <link rel="alternate" hreflang="zh-CN" href="https://joyce1998.github.io/Tether/">
+  <link rel="alternate" hreflang="en" href="https://joyce1998.github.io/Tether/en/">
+  <link rel="alternate" hreflang="es" href="https://joyce1998.github.io/Tether/es/">
+  <link rel="alternate" hreflang="de" href="https://joyce1998.github.io/Tether/de/">
+  <link rel="alternate" hreflang="ja" href="https://joyce1998.github.io/Tether/ja/">
+  <link rel="alternate" hreflang="fr" href="https://joyce1998.github.io/Tether/fr/">
+  <link rel="alternate" hreflang="x-default" href="https://joyce1998.github.io/Tether/en/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tether">
+  <meta property="og:title" content="Tether: Your terminal, on your phone">
+  <meta property="og:description" content="Tether runs on your Mac, Windows, or Linux computer and opens the same terminal sessions in your phone’s browser, with live output. It tells you when a program asks (y/n) or when Claude Code or Codex is waiting for your reply. No account, end-to-end encrypted.">
+  <meta property="og:url" content="https://joyce1998.github.io/Tether/en/">
+  <meta property="og:image" content="https://joyce1998.github.io/Tether/assets/social/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Tether", "description": "Tether runs on your Mac, Windows, or Linux computer and opens the same terminal sessions in your phone’s browser, with live output. It tells you when a program asks (y/n) or when Claude Code or Codex is waiting for your reply. No account, end-to-end encrypted.", "applicationCategory": "DeveloperApplication", "operatingSystem": "macOS 12+, Windows 10 (1903+), Windows 11, Linux", "url": "https://joyce1998.github.io/Tether/en/", "downloadUrl": "https://joyce1998.github.io/Tether/en/download.html", "image": "https://joyce1998.github.io/Tether/assets/social/og.png", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/icon/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="../assets/icon/favicon-64.png">
+  <link rel="apple-touch-icon" href="../assets/icon/apple-touch-icon.png">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a class="brand" href="index.html"><img src="../assets/icon/favicon-64.png" width="24" height="24" alt="">Tether</a>
+      <nav class="nav-links" aria-label="Site">
+        <a href="index.html" aria-current="page">Overview</a>
+        <a href="docs.html">Docs</a>
+        <a class="btn btn-sm" href="download.html">Download</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <img class="hero-icon" src="../assets/icon/icon-512.png" width="112" height="112" alt="">
+        <h1 id="hero-title">
+          <span class="eyebrow">Tether</span>
+          <span class="display"><span class="nw">Your terminal,</span> <span class="nw">on your phone.</span></span>
+        </h1>
+        <p class="lead">Commands keep running on your computer. Your phone opens the same terminal, with live output, and you can type into it. When a program asks&nbsp;(y/n), or Claude Code or Codex is waiting for your reply, Tether lets you know.</p>
+        <div class="pick" data-pick-group>
+          <div class="pick-row" role="group" aria-label="Choose your computer’s operating system to download Tether">
+            <div class="pick-os">
+              <a class="btn btn-neutral" data-pick="mac" href="download.html#mac">Download for Mac</a>
+              <span class="pick-sub"><span data-pick-sub>Apple silicon · DMG</span></span>
+            </div>
+            <div class="pick-os">
+              <a class="btn btn-neutral" data-pick="windows" href="download.html#windows">Download for Windows</a>
+              <span class="pick-sub"><span data-pick-sub>x64 installer</span><span class="tag" data-beta="windows" hidden>Beta</span></span>
+            </div>
+            <div class="pick-os">
+              <a class="btn btn-neutral" data-pick="linux" href="download.html#linux">Download for Linux</a>
+              <span class="pick-sub"><span data-pick-sub>.deb · x64</span><span class="tag" data-beta="linux" hidden>Beta</span></span>
+            </div>
+          </div>
+          <p class="after-download pick-after" data-pick-after="mac" hidden>Downloading. Tether isn’t notarized by Apple, so macOS stops it the first time you open it. <a href="download.html#first-open">Here’s how to open it</a>.</p>
+          <p class="after-download pick-after" data-pick-after="windows" hidden>Downloading. The installer isn’t code-signed, so Windows shows “Windows protected your PC”: click More info, then Run anyway. <a href="download.html#install-windows">Full steps</a></p>
+          <p class="after-download pick-after" data-pick-after="deb" hidden>Downloading. When it’s done, open a terminal in your Downloads folder and run <code class="long">sudo apt install ./<span data-fill-name>Tether-0.6.1-linux-amd64.deb</span></code>. <a href="download.html#install-linux">Full steps</a></p>
+          <p class="after-download pick-after" data-pick-after="appimage" hidden>Downloading. When it’s done, make it executable with <code class="long">chmod +x <span data-fill-name>Tether-0.6.1-linux-x86_64.AppImage</span></code>, then open it. <a href="download.html#install-linux">Full steps</a></p>
+          <p class="pick-more"><a class="more" href="download.html">Intel, ARM64, AppImage, and other versions</a><a class="more" href="docs.html">Documentation</a></p>
+        </div>
+        <p class="cta-note"><span class="nw">Install it on the computer where you use the terminal.</span> <span class="nw">Your phone doesn’t need an app.</span></p>
+      </div>
+      <figure class="wrap-wide hero-shot">
+        <div class="mac">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="../assets/shots/en-mac-term-dark-1440.webp 1440w, ../assets/shots/en-mac-term-dark.webp 2880w" sizes="(max-width: 1223px) calc(100vw - 44px), 1180px">
+            <img src="../assets/shots/en-mac-term-light.webp" srcset="../assets/shots/en-mac-term-light-1440.webp 1440w, ../assets/shots/en-mac-term-light.webp 2880w" sizes="(max-width: 1223px) calc(100vw - 44px), 1180px" width="1440" height="900" fetchpriority="high" decoding="async" alt="Tether’s window on a Mac. The sidebar on the left lists each terminal and its status. On the right, Claude Code has finished a turn and is waiting for your reply, and the bar at the top has a Reply button.">
+          </picture>
+        </div>
+        <figcaption>Screenshot from macOS. On Windows and Linux, the title bar and fonts follow your system; everything else is the same.</figcaption>
+      </figure>
+    </section>
+
+    <!-- Keep going on your phone -->
+    <section class="section alt" aria-labelledby="phone-title">
+      <div class="wrap duo">
+        <div>
+          <h2 class="h2" id="phone-title"><span class="nw">The build keeps running.</span> <span class="nw">You can walk away.</span></h2>
+          <p class="lead">The build takes twenty minutes and Claude Code is still editing code, but you don’t have to stay at your desk. Open Tether on your phone and you see the same terminals that are open on your computer. Scroll through the output, type commands, or press ^C if something goes wrong.</p>
+          <ul class="points">
+            <li><strong>No app to install.</strong> Open your computer’s address in your phone’s browser. On iPhone, add it to your Home Screen, and from then on the icon opens it full screen, just like an app.</li>
+            <li><strong>Comfortable typing on a phone.</strong> A row of ⌃ ⌥ Esc Tab and arrow keys sits above the keyboard, in the order you choose. Write long prompts in a multi-line editor, then send them.</li>
+            <li><strong>Laid out for the screen in use.</strong> Open or type in a terminal on your phone, and it switches to your phone’s width. Switch to it or type in it on your computer, or leave it on your phone, and it goes back to the width of the computer window.</li>
+          </ul>
+        </div>
+        <figure class="duo-media">
+          <div class="phone">
+            <div class="phone-body">
+              <div class="phone-screen">
+                <picture>
+                  <source media="(prefers-color-scheme: dark)" srcset="../assets/shots/en-iphone-list-dark-589.webp 589w, ../assets/shots/en-iphone-list-dark.webp 1179w" sizes="(max-width: 734px) 226px, (max-width: 1068px) 245px, 282px">
+                  <img src="../assets/shots/en-iphone-list-light.webp" srcset="../assets/shots/en-iphone-list-light-589.webp 589w, ../assets/shots/en-iphone-list-light.webp 1179w" sizes="(max-width: 734px) 226px, (max-width: 1068px) 245px, 282px" width="393" height="852" loading="lazy" decoding="async" alt="Tether’s terminal list on iPhone. Each row is a terminal on the computer, with its name, status, and latest line of output. Terminals that are waiting for you have Reply, y and n buttons right in the row.">
+                </picture>
+              </div>
+            </div>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Alerts and one-tap answers -->
+    <section class="section" aria-labelledby="alert-title">
+      <div class="wrap duo flip">
+        <div>
+          <h2 class="h2" id="alert-title"><span class="nw">When it needs an answer,</span> <span class="nw">it tells you.</span></h2>
+          <p class="lead">A database migration asks (y/n) before it starts. ssh wants you to confirm a fingerprint the first time it connects to a new machine. Claude Code finishes a turn and waits for your next message. Tether recognizes these moments, lets you know, and turns the answers into buttons.</p>
+          <ul class="points">
+            <li><strong>Knows AI coding assistants.</strong> When Claude Code, Codex, Gemini, Aider, OpenCode, or another assistant runs in a terminal, the list shows Working, Waiting for you, or Needs approval. When it finishes a turn, Tether lets you know; tap Reply to jump straight to its input.</li>
+            <li><strong>Answer from anywhere.</strong> The banner on your computer, the banner inside Tether on your phone, and system notifications on Mac and Windows all carry answer buttons. On a Mac, you can type a reply to an AI assistant right in the notification. Tap a push notification on your phone’s Lock Screen to open that terminal.</li>
+            <li><strong>Answered once, cleared everywhere.</strong> Answer in one place and the buttons and banners everywhere else go away, and notifications are withdrawn, so a stray y never reaches the next program that runs.</li>
+            <li><strong>Passwords stay with you.</strong> At a password prompt, the button only takes you to the input. It never presses Enter for you.</li>
+            <li><strong>Long commands report back.</strong> When a command that ran longer than 10 seconds finishes, Tether lets you know, with its exit code and how long it took. You can change what counts as long in Settings, and add keywords, such as ERROR, that alert you as soon as they appear in the output.</li>
+          </ul>
+          <p class="small after-points">To get alerts on your phone’s Lock Screen too, follow the Remote Access guide in Tether to set up an HTTPS address with Tailscale. <a href="docs.html#tailscale">Learn more in the docs</a>.</p>
+        </div>
+        <figure class="duo-media">
+          <div class="phone">
+            <div class="phone-body">
+              <div class="phone-screen">
+                <picture>
+                  <source media="(prefers-color-scheme: dark)" srcset="../assets/shots/en-iphone-term-dark-589.webp 589w, ../assets/shots/en-iphone-term-dark.webp 1179w" sizes="(max-width: 734px) 226px, (max-width: 1068px) 245px, 282px">
+                  <img src="../assets/shots/en-iphone-term-light.webp" srcset="../assets/shots/en-iphone-term-light-589.webp 589w, ../assets/shots/en-iphone-term-light.webp 1179w" sizes="(max-width: 734px) 226px, (max-width: 1068px) 245px, 282px" width="393" height="852" loading="lazy" decoding="async" alt="The db-migrate terminal open on iPhone. The migration script asks Apply 3 migrations? (y/n). Below the terminal are y and n buttons, then the shortcut bar and the input bar.">
+                </picture>
+              </div>
+            </div>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Overview and split view -->
+    <section class="section alt" aria-labelledby="overview-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="h2" id="overview-title">See every terminal at once.</h2>
+          <p class="lead">Press <kbd data-pc="Ctrl+Shift+\">⇧⌘\</kbd> and every terminal in the window becomes a live thumbnail, so you can tell at a glance which ones are running and which are waiting for you. Click one to zoom in; press the shortcut again to go back. If a terminal is waiting for an answer, you can answer it right on its thumbnail.</p>
+        </div>
+        <div class="stack">
+          <figure>
+            <div class="mac">
+              <picture>
+                <source media="(prefers-color-scheme: dark)" srcset="../assets/shots/en-mac-overview-dark-1440.webp 1440w, ../assets/shots/en-mac-overview-dark.webp 2880w" sizes="(max-width: 1023px) calc(100vw - 44px), 980px">
+                <img src="../assets/shots/en-mac-overview-light.webp" srcset="../assets/shots/en-mac-overview-light-1440.webp 1440w, ../assets/shots/en-mac-overview-light.webp 2880w" sizes="(max-width: 1023px) calc(100vw - 44px), 980px" width="1440" height="900" loading="lazy" decoding="async" alt="The terminal overview. Every terminal is shown as a live thumbnail. The two that are waiting for an answer have an orange border, with answer buttons at the bottom of the thumbnail.">
+              </picture>
+            </div>
+          </figure>
+          <div>
+            <div class="feature-head">
+              <h3 class="h3">Work side by side.</h3>
+              <p>Show up to 9 terminals side by side in one window. Drag a terminal from the sidebar to the edge of a pane to split it on that side. <kbd data-pc="Ctrl+Shift+D">⌘D</kbd>&nbsp;opens a new terminal in the current folder to the right, and <kbd data-pc="Ctrl+Shift+O">⇧⌘D</kbd>&nbsp;opens one below. Drag a divider to resize; double-click it to make both sides equal.</p>
+            </div>
+            <figure>
+              <div class="mac">
+                <picture>
+                  <source media="(prefers-color-scheme: dark)" srcset="../assets/shots/en-mac-split-dark-1440.webp 1440w, ../assets/shots/en-mac-split-dark.webp 2880w" sizes="(max-width: 1023px) calc(100vw - 44px), 980px">
+                  <img src="../assets/shots/en-mac-split-light.webp" srcset="../assets/shots/en-mac-split-light-1440.webp 1440w, ../assets/shots/en-mac-split-light.webp 2880w" sizes="(max-width: 1023px) calc(100vw - 44px), 980px" width="1440" height="900" loading="lazy" decoding="async" alt="Split view. On the left, the web terminal is running npm run dev. On the right, the deploy terminal has just finished a release script and smoke tests.">
+                </picture>
+              </div>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Restored after a restart -->
+    <section class="section" aria-labelledby="restore-title">
+      <div class="wrap-text statement">
+        <h2 class="h2" id="restore-title">Your terminals survive a restart.</h2>
+        <p class="lead">After you install a new version or restart your computer, open Tether and every terminal comes back with its name, in its folder, with its earlier output. A line that reads “Output above is from before Tether restarted” shows where the old output ends.</p>
+        <p>Tether saves every 15 seconds, so even if it’s force-quit, you lose at most the last few seconds of output. On a Mac, updating Tether doesn’t stop your programs, and you can leave them running when you quit. After the computer restarts, you start them again; on Windows and Linux, that also applies after you quit or update. Just closing the window stops nothing: Tether stays in the menu bar (the notification area on Windows, the system tray on Linux), and your phone can still connect.</p>
+      </div>
+    </section>
+
+    <!-- Privacy -->
+    <section class="section alt" aria-labelledby="privacy-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="h2" id="privacy-title"><span class="nw">No account.</span> <span class="nw">No server in the middle.</span></h2>
+          <p class="lead">Tether runs on your computer, and your phone connects straight to it. No Tether server relays your data. There’s nothing to sign up for, and Tether collects no usage data.</p>
+        </div>
+        <ul class="grid two">
+          <li>
+            <h3>New keys for every connection</h3>
+            <p>Terminal contents are encrypted between your phone and your computer. Every message carries an increasing counter, and replayed messages are rejected. Others on your home or office <span class="nw">Wi-Fi</span> can’t see what’s on your screen.</p>
+          </li>
+          <li>
+            <h3>Scan a code, or type 6 digits</h3>
+            <p>The QR code and the pairing code each work once and expire after 5 minutes. A pairing code stops working after 5 wrong tries. Someone listening on the same network can’t get the key, and can’t take the 6 digits away to guess offline.</p>
+          </li>
+          <li>
+            <h3>Revoke at any time</h3>
+            <p>Your computer lists every device you’ve paired, with when it was online and its latency. Revoke a device and it disconnects right away.</p>
+          </li>
+          <li>
+            <h3>Pause with one switch</h3>
+            <p>Turn off Allow Phone Access and every phone disconnects at once, while your terminals keep running. Turn it back on and phones reconnect within seconds.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Small things -->
+    <section class="section" aria-labelledby="more-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="h2" id="more-title"><span class="nw">And a few</span> <span class="nw">small conveniences.</span></h2>
+        </div>
+        <ul class="grid">
+          <li>
+            <h3>SSH hosts</h3>
+            <p>Reads <code>~/.ssh/config</code> automatically, or add hosts in Tether. The first connection shows the host fingerprint; after a disconnect, press Enter or click Reconnect to return to the same folder. Keep sessions with tmux, and use Mosh, Remember password, and SSH key management.</p>
+          </li>
+          <li>
+            <h3>Remote files and two-pane transfers</h3>
+            <p>Preview, upload, download, rename, and delete files on SSH hosts. On a wide computer window, your computer is on the left and the remote side on the right: drag files or pick Copy to, and name clashes get a new name instead of overwriting.</p>
+          </li>
+          <li>
+            <h3>Port forwarding</h3>
+            <p>Local, remote, and SOCKS proxy forwards reuse the host’s connection, so you don’t log in again. Turn on access for devices on the same network and your phone can connect directly too.</p>
+          </li>
+          <li>
+            <h3>Snippets</h3>
+            <p>Save commands you use often, click one to fill it into the terminal, or click Run to run it. Snippets also show up in input suggestions ahead of history and are shared by all devices.</p>
+          </li>
+          <li>
+            <h3>Folder uploads and other computers</h3>
+            <p>Drag a folder into the file panel to upload it with its subfolders. Files on your other computers can be browsed, previewed, and uploaded right in this window without opening another one.</p>
+          </li>
+          <li>
+            <h3>Find</h3>
+            <p><kbd data-pc="Ctrl+Shift+F">⌘F</kbd> searches the output and highlights every match, showing which one you’re on and how many there are. It works on your phone too.</p>
+          </li>
+          <li>
+            <h3>History suggestions</h3>
+            <p>As you type at a prompt, a gray completion appears after the cursor; press <kbd>→</kbd> to accept it. Suggestions come from your usual shell history.</p>
+          </li>
+          <li>
+            <h3>Drop in a folder</h3>
+            <p>Drag from Finder, File Explorer, or your file manager into a terminal to insert the path or cd straight into it. Drop on the sidebar to open a new terminal in that folder.</p>
+          </li>
+          <li>
+            <h3>Send photos from your phone</h3>
+            <p>Pick a screenshot and send it to your computer. Its path is filled into the terminal, ready to hand to Claude Code. Files work the same way.</p>
+          </li>
+          <li>
+            <h3>Connect from anywhere</h3>
+            <p>When you’re not on the same <span class="nw">Wi-Fi</span>, set up Tailscale with the guide in Tether. Your phone can then connect from anywhere and get alerts on the Lock Screen.</p>
+          </li>
+          <li>
+            <h3>Status at a glance</h3>
+            <p>Click Tether’s icon to see how many terminals are open and how many phones are connected. It’s in the menu bar on a Mac, the notification area on Windows, and the system tray on Linux. You can pause phone access and prevent sleep there too.</p>
+          </li>
+          <li>
+            <h3>Checks for updates</h3>
+            <p>When a new version is out, Tether tells you once. Click Update; Tether installs it, reopens itself, and your terminals come back.</p>
+          </li>
+          <li>
+            <h3>Shortcuts that leave terminal keys alone</h3>
+            <p>On a Mac, shortcuts use ⌘. On Windows and Linux, they use Ctrl+Shift plus a key, so plain Ctrl combinations go to the terminal as usual and Ctrl+C still interrupts a program.</p>
+          </li>
+          <li>
+            <h3>Light and dark</h3>
+            <p>The interface follows your system’s appearance. Terminal colors can be set separately to Auto, Light, or Dark.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Download -->
+    <section class="section alt closing" aria-labelledby="get-title">
+      <div class="wrap">
+        <img src="../assets/icon/icon-512.png" width="96" height="96" alt="" loading="lazy">
+        <h2 class="h2" id="get-title">Download Tether</h2>
+        <p>Version <span data-rel="version">0.6.1</span><span data-rel-show="date" hidden>, released <span data-rel="date"></span></span>. <span class="nw">For macOS 12 or later,</span> <span class="nw">Windows 10 and 11,</span> <span class="nw">and 64-bit Linux.</span></p>
+        <div class="pick" data-pick-group>
+          <div class="pick-row" role="group" aria-label="Choose your computer’s operating system to download Tether">
+            <div class="pick-os">
+              <a class="btn btn-neutral" data-pick="mac" href="download.html#mac">Download for Mac</a>
+              <span class="pick-sub"><span data-pick-sub>Apple silicon · DMG</span></span>
+            </div>
+            <div class="pick-os">
+              <a class="btn btn-neutral" data-pick="windows" href="download.html#windows">Download for Windows</a>
+              <span class="pick-sub"><span data-pick-sub>x64 installer</span><span class="tag" data-beta="windows" hidden>Beta</span></span>
+            </div>
+            <div class="pick-os">
+              <a class="btn btn-neutral" data-pick="linux" href="download.html#linux">Download for Linux</a>
+              <span class="pick-sub"><span data-pick-sub>.deb · x64</span><span class="tag" data-beta="linux" hidden>Beta</span></span>
+            </div>
+          </div>
+          <p class="after-download pick-after" data-pick-after="mac" hidden>Downloading. Tether isn’t notarized by Apple, so macOS stops it the first time you open it. <a href="download.html#first-open">Here’s how to open it</a>.</p>
+          <p class="after-download pick-after" data-pick-after="windows" hidden>Downloading. The installer isn’t code-signed, so Windows shows “Windows protected your PC”: click More info, then Run anyway. <a href="download.html#install-windows">Full steps</a></p>
+          <p class="after-download pick-after" data-pick-after="deb" hidden>Downloading. When it’s done, open a terminal in your Downloads folder and run <code class="long">sudo apt install ./<span data-fill-name>Tether-0.6.1-linux-amd64.deb</span></code>. <a href="download.html#install-linux">Full steps</a></p>
+          <p class="after-download pick-after" data-pick-after="appimage" hidden>Downloading. When it’s done, make it executable with <code class="long">chmod +x <span data-fill-name>Tether-0.6.1-linux-x86_64.AppImage</span></code>, then open it. <a href="download.html#install-linux">Full steps</a></p>
+          <p class="pick-more"><a class="more" href="download.html">Intel, ARM64, AppImage, and other versions</a><a class="more" href="download.html#whats-new">What’s new in this version</a></p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <ul class="footer-links">
+        <li><a href="index.html">Overview</a></li>
+        <li><a href="docs.html">Documentation</a></li>
+        <li><a href="download.html">Download</a></li>
+        <li><a href="docs.html#changelog">Release Notes</a></li>
+      </ul>
+      <p>Tether <span data-rel="version">0.6.1</span>. Computers: macOS 12 or later, Windows 10 or 11, 64-bit Linux. Phones: Safari on iPhone or Chrome on Android.</p>
+      <div class="footer-end">
+        <p>Copyright © 2026 Tether</p>
+        <nav class="footer-lang" aria-label="Language">
+          <ul>
+            <li><a href="../en/index.html" hreflang="en" lang="en" data-lang="en" aria-current="page">English</a></li>
+            <li><a href="../index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh-CN">简体中文</a></li>
+            <li><a href="../es/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+            <li><a href="../de/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+            <li><a href="../ja/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+            <li><a href="../fr/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/release.js"></script>
+  <script src="../assets/site.js"></script>
+</body>
+</html>

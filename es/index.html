@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tether: tu terminal, en tu móvil</title>
+  <meta name="description" content="Tether se ejecuta en tu Mac o en tu ordenador con Windows o Linux y abre las mismas sesiones de terminal en el navegador de tu móvil, con la salida en tiempo real. Te avisa cuando un programa pregunta (y/n) o cuando Claude Code o Codex esperan tu respuesta. Sin cuenta y con cifrado de extremo a extremo.">
+  <link rel="canonical" href="https://joyce1998.github.io/Tether/es/">
+  <link rel="alternate" hreflang="zh-CN" href="https://joyce1998.github.io/Tether/">
+  <link rel="alternate" hreflang="en" href="https://joyce1998.github.io/Tether/en/">
+  <link rel="alternate" hreflang="es" href="https://joyce1998.github.io/Tether/es/">
+  <link rel="alternate" hreflang="de" href="https://joyce1998.github.io/Tether/de/">
+  <link rel="alternate" hreflang="ja" href="https://joyce1998.github.io/Tether/ja/">
+  <link rel="alternate" hreflang="fr" href="https://joyce1998.github.io/Tether/fr/">
+  <link rel="alternate" hreflang="x-default" href="https://joyce1998.github.io/Tether/en/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tether">
+  <meta property="og:title" content="Tether: tu terminal, en tu móvil">
+  <meta property="og:description" content="Tether se ejecuta en tu Mac o en tu ordenador con Windows o Linux y abre las mismas sesiones de terminal en el navegador de tu móvil, con la salida en tiempo real. Te avisa cuando un programa pregunta (y/n) o cuando Claude Code o Codex esperan tu respuesta. Sin cuenta y con cifrado de extremo a extremo.">
+  <meta property="og:url" content="https://joyce1998.github.io/Tether/es/">
+  <meta property="og:image" content="https://joyce1998.github.io/Tether/assets/social/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="es_ES">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Tether", "description": "Tether se ejecuta en tu Mac o en tu ordenador con Windows o Linux y abre las mismas sesiones de terminal en el navegador de tu móvil, con la salida en tiempo real. Te avisa cuando un programa pregunta (y/n) o cuando Claude Code o Codex esperan tu respuesta. Sin cuenta y con cifrado de extremo a extremo.", "applicationCategory": "DeveloperApplication", "operatingSystem": "macOS 12+, Windows 10 (1903+), Windows 11, Linux", "url": "https://joyce1998.github.io/Tether/es/", "downloadUrl": "https://joyce1998.github.io/Tether/es/download.html", "image": "https://joyce1998.github.io/Tether/assets/social/og.png", "inLanguage": "es", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/icon/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="../assets/icon/favicon-64.png">
+  <link rel="apple-touch-icon" href="../assets/icon/apple-touch-icon.png">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a class="brand" href="index.html"><img src="../assets/icon/favicon-64.png" width="24" height="24" alt="">Tether</a>
+      <nav class="nav-links" aria-label="Sitio">
+        <a href="index.html" aria-current="page">Inicio</a>
+        <a href="docs.html">Docs</a>
+        <a class="btn btn-sm" href="download.html">Descargar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Portada -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <img class="hero-icon" src="../assets/icon/icon-512.png" width="112" height="112" alt="">
+        <h1 id="hero-title">
+          <span class="eyebrow">Tether</span>
+          <span class="display"><span class="nw">Tu terminal,</span> <span class="nw">en tu móvil.</span></span>
+        </h1>
+        <p class="lead">Los comandos siguen ejecutándose en tu ordenador. Tu móvil abre el mismo terminal, con la salida en tiempo real, y puedes escribir en él. Cuando un programa pregunta&nbsp;(y/n), o Claude Code o Codex esperan tu respuesta, Tether te avisa.</p>
+        <div class="pick" data-pick-group>
+          <div class="pick-row" role="group" aria-label="Elige el sistema operativo de tu ordenador para descargar Tether">
+            <div class="pick-os">
+              <a class="btn btn-neutral" data-pick="mac" href="download.html#mac">Descargar para Mac</a>
+              <span class="pick-sub"><span data-pick-sub>Chip de Apple · DMG</span></span>
+            </div>
+            <div class="pick-os">
+              <a class="btn btn-neutral" data-pick="windows" href="download.html#windows">Descargar para Windows</a>
+              <span class="pick-sub"><span data-pick-sub>Instalador x64</span><span class="tag" data-beta="windows" hidden>Beta</span></span>
+            </div>
+            <div class="pick-os">
+              <a class="btn btn-neutral" data-pick="linux" href="download.html#linux">Descargar para Linux</a>
+              <span class="pick-sub"><span data-pick-sub>.deb · x64</span><span class="tag" data-beta="linux" hidden>Beta</span></span>
+            </div>
+          </div>
+          <p class="after-download pick-after" data-pick-after="mac" hidden>Descargando. Tether no está notarizado por Apple, así que macOS lo bloquea la primera vez que lo abres. <a href="download.html#first-open">Así puedes abrirlo</a>.</p>
+          <p class="after-download pick-after" data-pick-after="windows" hidden>Descargando. El instalador no tiene firma de código, así que Windows muestra «Windows protegió su PC»: haz clic en «Más información» y luego en «Ejecutar de todas formas». <a href="download.html#install-windows">Todos los pasos</a></p>
+          <p class="after-download pick-after" data-pick-after="deb" hidden>Descargando. Cuando termine, abre un terminal en tu carpeta Descargas y ejecuta <code class="long">sudo apt install ./<span data-fill-name>Tether-0.6.1-linux-amd64.deb</span></code>. <a href="download.html#install-linux">Todos los pasos</a></p>
+          <p class="after-download pick-after" data-pick-after="appimage" hidden>Descargando. Cuando termine, hazlo ejecutable con <code class="long">chmod +x <span data-fill-name>Tether-0.6.1-linux-x86_64.AppImage</span></code> y ábrelo. <a href="download.html#install-linux">Todos los pasos</a></p>
+          <p class="pick-more"><a class="more" href="download.html">Intel, ARM64, AppImage y otras versiones</a><a class="more" href="docs.html">Documentación</a></p>
+        </div>
+        <p class="cta-note"><span class="nw">Instálalo en el ordenador donde usas el terminal.</span> <span class="nw">Tu móvil no necesita ninguna app.</span></p>
+      </div>
+      <figure class="wrap-wide hero-shot">
+        <div class="mac">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="../assets/shots/es-mac-term-dark-1440.webp 1440w, ../assets/shots/es-mac-term-dark.webp 2880w" sizes="(max-width: 1223px) calc(100vw - 44px), 1180px">
+            <img src="../assets/shots/es-mac-term-light.webp" srcset="../assets/shots/es-mac-term-light-1440.webp 1440w, ../assets/shots/es-mac-term-light.webp 2880w" sizes="(max-width: 1223px) calc(100vw - 44px), 1180px" width="1440" height="900" fetchpriority="high" decoding="async" alt="La ventana de Tether en un Mac. La barra lateral de la izquierda muestra cada terminal y su estado. A la derecha, Claude Code ha terminado un turno y espera tu respuesta, y la barra de arriba tiene un botón Responder.">
+          </picture>
+        </div>
+        <figcaption>Captura de macOS. En Windows y Linux, la barra de título y las fuentes siguen las de tu sistema; todo lo demás es igual.</figcaption>
+      </figure>
+    </section>
+
+    <!-- Sigue desde el móvil -->
+    <section class="section alt" aria-labelledby="phone-title">
+      <div class="wrap duo">
+        <div>
+          <h2 class="h2" id="phone-title"><span class="nw">La compilación sigue,</span> <span class="nw">tú puedes irte.</span></h2>
+          <p class="lead">La compilación tarda veinte minutos y Claude Code sigue editando código, pero no hace falta que te quedes delante del ordenador. Abre Tether en el móvil y verás los mismos terminales que tienes abiertos en el ordenador. Desplázate por la salida, escribe comandos o pulsa ^C si algo sale mal.</p>
+          <ul class="points">
+            <li><strong>Sin apps que instalar.</strong> Abre la dirección de tu ordenador en el navegador del móvil. En el iPhone, añádela a la pantalla de inicio y, desde entonces, el icono la abre a pantalla completa, como una app.</li>
+            <li><strong>Cómodo para escribir en el móvil.</strong> Sobre el teclado hay una fila con ⌃ ⌥ Esc Tab y las flechas, en el orden que elijas. Las instrucciones largas se escriben en un editor de varias líneas y se envían de una vez.</li>
+            <li><strong>Se adapta a la pantalla que usas.</strong> Si abres un terminal en el móvil o escribes en él, pasa al ancho del móvil. Si vuelves a él o escribes en él en el ordenador, o lo dejas en el móvil, recupera el ancho de la ventana del ordenador.</li>
+          </ul>
+        </div>
+        <figure class="duo-media">
+          <div class="phone">
+            <div class="phone-body">
+              <div class="phone-screen">
+                <picture>
+                  <source media="(prefers-color-scheme: dark)" srcset="../assets/shots/es-iphone-list-dark-589.webp 589w, ../assets/shots/es-iphone-list-dark.webp 1179w" sizes="(max-width: 734px) 226px, (max-width: 1068px) 245px, 282px">
+                  <img src="../assets/shots/es-iphone-list-light.webp" srcset="../assets/shots/es-iphone-list-light-589.webp 589w, ../assets/shots/es-iphone-list-light.webp 1179w" sizes="(max-width: 734px) 226px, (max-width: 1068px) 245px, 282px" width="393" height="852" loading="lazy" decoding="async" alt="La lista de terminales de Tether en el iPhone. Cada fila es un terminal del ordenador, con su nombre, su estado y la última línea de salida. Los terminales que te esperan tienen botones Responder, y y n en la propia fila.">
+                </picture>
+              </div>
+            </div>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Avisos y respuestas en un toque -->
+    <section class="section" aria-labelledby="alert-title">
+      <div class="wrap duo flip">
+        <div>
+          <h2 class="h2" id="alert-title"><span class="nw">Cuando necesita una respuesta,</span> <span class="nw">te avisa.</span></h2>
+          <p class="lead">Una migración de base de datos pregunta (y/n) antes de empezar. ssh te pide que confirmes una huella digital la primera vez que se conecta a una máquina nueva. Claude Code termina un turno y espera tu siguiente mensaje. Tether reconoce estos momentos, te avisa y convierte las respuestas en botones.</p>
+          <ul class="points">
+            <li><strong>Reconoce los asistentes de programación con IA.</strong> Cuando Claude Code, Codex, Gemini, Aider, OpenCode u otro asistente se ejecuta en un terminal, la lista muestra «Trabajando», «Espera tu respuesta» o «Necesita aprobación». Cuando termina un turno, Tether te avisa; toca «Responder» para ir directamente a su campo de entrada.</li>
+            <li><strong>Responde desde cualquier sitio.</strong> El aviso en tu ordenador, el aviso dentro de Tether en tu móvil y las notificaciones del sistema en Mac y Windows llevan botones para responder. En un Mac, puedes escribir la respuesta a un asistente de IA en la propia notificación. Toca una notificación push en la pantalla bloqueada del móvil para abrir ese terminal.</li>
+            <li><strong>Respondes una vez y desaparece en todas partes.</strong> Responde en un sitio y los botones y avisos del resto desaparecen, y las notificaciones se retiran, así que una «y» perdida nunca llega al siguiente programa que se ejecute.</li>
+            <li><strong>Las contraseñas las escribes tú.</strong> Ante una solicitud de contraseña, el botón solo te lleva al campo de entrada. Nunca pulsa Intro por ti.</li>
+            <li><strong>Los comandos largos avisan al terminar.</strong> Cuando termina un comando que ha tardado más de 10 segundos, Tether te avisa con su código de salida y lo que ha tardado. En Ajustes puedes cambiar a partir de cuánto se considera largo y añadir palabras clave, como ERROR, que te avisan en cuanto aparecen en la salida.</li>
+          </ul>
+          <p class="small after-points">Para recibir avisos también en la pantalla bloqueada del móvil, sigue la guía «Acceso remoto» de Tether y dale una dirección HTTPS con Tailscale. <a href="docs.html#tailscale">Más información en la documentación</a>.</p>
+        </div>
+        <figure class="duo-media">
+          <div class="phone">
+            <div class="phone-body">
+              <div class="phone-screen">
+                <picture>
+                  <source media="(prefers-color-scheme: dark)" srcset="../assets/shots/es-iphone-term-dark-589.webp 589w, ../assets/shots/es-iphone-term-dark.webp 1179w" sizes="(max-width: 734px) 226px, (max-width: 1068px) 245px, 282px">
+                  <img src="../assets/shots/es-iphone-term-light.webp" srcset="../assets/shots/es-iphone-term-light-589.webp 589w, ../assets/shots/es-iphone-term-light.webp 1179w" sizes="(max-width: 734px) 226px, (max-width: 1068px) 245px, 282px" width="393" height="852" loading="lazy" decoding="async" alt="El terminal db-migrate abierto en el iPhone. El script de migración pregunta Apply 3 migrations? (y/n). Debajo del terminal están los botones y y n, y después la barra de atajos y la barra de entrada.">
+                </picture>
+              </div>
+            </div>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Vista general y pantalla dividida -->
+    <section class="section alt" aria-labelledby="overview-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="h2" id="overview-title">Todos tus terminales de un vistazo.</h2>
+          <p class="lead">Pulsa <kbd data-pc="Ctrl+Shift+\">⇧⌘\</kbd> y cada terminal de la ventana se convierte en una miniatura en directo, así ves de un vistazo cuáles se están ejecutando y cuáles te esperan. Haz clic en uno para ampliarlo; vuelve a pulsar el atajo para regresar. Si un terminal espera una respuesta, puedes responder directamente en su miniatura.</p>
+        </div>
+        <div class="stack">
+          <figure>
+            <div class="mac">
+              <picture>
+                <source media="(prefers-color-scheme: dark)" srcset="../assets/shots/es-mac-overview-dark-1440.webp 1440w, ../assets/shots/es-mac-overview-dark.webp 2880w" sizes="(max-width: 1023px) calc(100vw - 44px), 980px">
+                <img src="../assets/shots/es-mac-overview-light.webp" srcset="../assets/shots/es-mac-overview-light-1440.webp 1440w, ../assets/shots/es-mac-overview-light.webp 2880w" sizes="(max-width: 1023px) calc(100vw - 44px), 980px" width="1440" height="900" loading="lazy" decoding="async" alt="La vista general de terminales. Cada terminal aparece como una miniatura en directo. Los dos que esperan una respuesta tienen un borde naranja, con botones para responder en la parte inferior de la miniatura.">
+              </picture>
+            </div>
+          </figure>
+          <div>
+            <div class="feature-head">
+              <h3 class="h3">Uno al lado del otro.</h3>
+              <p>Muestra hasta 9 terminales en paralelo en una sola ventana. Arrastra un terminal desde la barra lateral hasta el borde de un panel para dividirlo por ese lado. <kbd data-pc="Ctrl+Shift+D">⌘D</kbd>&nbsp;abre un terminal nuevo en la carpeta actual a la derecha y <kbd data-pc="Ctrl+Shift+O">⇧⌘D</kbd>&nbsp;abre uno debajo. Arrastra un divisor para cambiar el tamaño; haz doble clic en él para igualar los dos lados.</p>
+            </div>
+            <figure>
+              <div class="mac">
+                <picture>
+                  <source media="(prefers-color-scheme: dark)" srcset="../assets/shots/es-mac-split-dark-1440.webp 1440w, ../assets/shots/es-mac-split-dark.webp 2880w" sizes="(max-width: 1023px) calc(100vw - 44px), 980px">
+                  <img src="../assets/shots/es-mac-split-light.webp" srcset="../assets/shots/es-mac-split-light-1440.webp 1440w, ../assets/shots/es-mac-split-light.webp 2880w" sizes="(max-width: 1023px) calc(100vw - 44px), 980px" width="1440" height="900" loading="lazy" decoding="async" alt="Vista dividida. A la izquierda, el terminal web ejecuta npm run dev. A la derecha, el terminal deploy acaba de terminar un script de publicación y las pruebas de humo.">
+                </picture>
+              </div>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Restaurados tras un reinicio -->
+    <section class="section" aria-labelledby="restore-title">
+      <div class="wrap-text statement">
+        <h2 class="h2" id="restore-title">Tus terminales sobreviven a un reinicio.</h2>
+        <p class="lead">Después de instalar una versión nueva o de reiniciar el ordenador, abre Tether y cada terminal vuelve con su nombre, en su carpeta y con su salida anterior. Una línea que dice «Salida anterior al reinicio de Tether» marca dónde termina la salida antigua.</p>
+        <p>Tether guarda cada 15 segundos, así que, aunque se fuerce su cierre, como mucho pierdes los últimos segundos de salida. En el Mac, actualizar Tether no detiene tus programas, y al salir puedes dejarlos en marcha. Si se reinicia el ordenador, tienes que volver a iniciarlos; en Windows y Linux, también después de salir o actualizar. Cerrar la ventana no detiene nada: Tether sigue en la barra de menús (en el área de notificación en Windows y en la bandeja del sistema en Linux), y tu móvil puede seguir conectándose.</p>
+      </div>
+    </section>
+
+    <!-- Privacidad -->
+    <section class="section alt" aria-labelledby="privacy-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="h2" id="privacy-title"><span class="nw">Sin cuenta.</span> <span class="nw">Sin servidor intermedio.</span></h2>
+          <p class="lead">Tether se ejecuta en tu ordenador y tu móvil se conecta directamente a él. Ningún servidor de Tether retransmite tus datos. No hay que registrarse y Tether no recopila datos de uso.</p>
+        </div>
+        <ul class="grid two">
+          <li>
+            <h3>Claves nuevas en cada conexión</h3>
+            <p>El contenido de los terminales viaja cifrado entre tu móvil y tu ordenador. Cada mensaje lleva un contador creciente y los mensajes repetidos se rechazan. Nadie más en la <span class="nw">Wi-Fi</span> de casa o de la oficina puede ver lo que hay en tu pantalla.</p>
+          </li>
+          <li>
+            <h3>Escanea un código o escribe 6 dígitos</h3>
+            <p>El código QR y el código de vinculación sirven una sola vez y caducan a los 5 minutos. Un código de vinculación deja de funcionar tras 5 intentos fallidos. Quien escuche en la misma red no puede obtener la clave ni llevarse los 6 dígitos para adivinarlos sin conexión.</p>
+          </li>
+          <li>
+            <h3>Revócalo cuando quieras</h3>
+            <p>Tu ordenador muestra todos los dispositivos que has vinculado, con cuándo estuvieron en línea y su latencia. Si revocas un dispositivo, se desconecta al instante.</p>
+          </li>
+          <li>
+            <h3>Pausa con un interruptor</h3>
+            <p>Desactiva «Permitir acceso móvil» y todos los móviles se desconectan a la vez, mientras los terminales siguen funcionando. Vuelve a activarlo y los móviles se reconectan en unos segundos.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Pequeñas comodidades -->
+    <section class="section" aria-labelledby="more-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="h2" id="more-title"><span class="nw">Y algunas</span> <span class="nw">pequeñas comodidades.</span></h2>
+        </div>
+        <ul class="grid">
+          <li>
+            <h3>Hosts SSH</h3>
+            <p>Lee <code>~/.ssh/config</code> automáticamente o añade hosts en Tether. La primera conexión muestra la huella del host; tras una desconexión, pulsa Intro o «Reconectar» para volver a la misma carpeta. Mantén sesiones con tmux y usa Mosh, «Recordar contraseña» y gestión de claves SSH.</p>
+          </li>
+          <li>
+            <h3>Archivos remotos y dos columnas</h3>
+            <p>Previsualiza, sube, descarga, renombra y borra archivos en hosts SSH. En una ventana ancha de ordenador tu equipo queda a la izquierda y el remoto a la derecha: arrastra archivos o elige «Copiar a», y los nombres repetidos se renombran en vez de sobrescribirse.</p>
+          </li>
+          <li>
+            <h3>Reenvío de puertos</h3>
+            <p>Los reenvíos local, remoto y proxy SOCKS reutilizan la conexión del host, sin volver a iniciar sesión. Activa el acceso para dispositivos de la misma red y tu móvil también podrá conectarse directamente.</p>
+          </li>
+          <li>
+            <h3>Fragmentos de comandos</h3>
+            <p>Guarda los comandos que más uses, pulsa uno para rellenarlo en el terminal o «Ejecutar» para lanzarlo. También aparecen en las sugerencias antes que el historial y los comparten todos los dispositivos.</p>
+          </li>
+          <li>
+            <h3>Subir carpetas y otros ordenadores</h3>
+            <p>Arrastra una carpeta al panel de archivos para subirla con sus subcarpetas. Los archivos de tus otros ordenadores se pueden explorar, previsualizar y subir directamente en esta ventana sin abrir otra.</p>
+          </li>
+          <li>
+            <h3>Buscar</h3>
+            <p><kbd data-pc="Ctrl+Shift+F">⌘F</kbd> busca en la salida y resalta todas las coincidencias, e indica en cuál estás y cuántas hay. También funciona en el móvil.</p>
+          </li>
+          <li>
+            <h3>Sugerencias del historial</h3>
+            <p>Mientras escribes un comando, aparece una sugerencia en gris después del cursor; pulsa <kbd>→</kbd> para aceptarla. Las sugerencias salen del historial de tu shell de siempre.</p>
+          </li>
+          <li>
+            <h3>Arrastra una carpeta</h3>
+            <p>Arrastra desde el Finder, el Explorador de archivos o tu gestor de archivos a un terminal para insertar la ruta o hacer cd directamente a ella. Suéltala en la barra lateral para abrir un terminal nuevo en esa carpeta.</p>
+          </li>
+          <li>
+            <h3>Envía fotos desde el móvil</h3>
+            <p>Elige una captura de pantalla y envíala a tu ordenador. Su ruta se escribe en el terminal, lista para pasársela a Claude Code. Con los archivos funciona igual.</p>
+          </li>
+          <li>
+            <h3>Conéctate desde cualquier lugar</h3>
+            <p>Cuando no estés en la misma <span class="nw">Wi-Fi</span>, configura Tailscale con la guía de Tether. Así tu móvil podrá conectarse desde cualquier lugar y recibir avisos en la pantalla bloqueada.</p>
+          </li>
+          <li>
+            <h3>El estado de un vistazo</h3>
+            <p>Haz clic en el icono de Tether para ver cuántos terminales hay abiertos y cuántos móviles están conectados. Está en la barra de menús en un Mac, en el área de notificación en Windows y en la bandeja del sistema en Linux. Desde ahí también puedes pausar el acceso móvil y evitar el reposo.</p>
+          </li>
+          <li>
+            <h3>Busca actualizaciones</h3>
+            <p>Cuando sale una versión nueva, Tether te avisa una vez. Haz clic en «Actualizar»: Tether la instala, se vuelve a abrir y tus terminales vuelven.</p>
+          </li>
+          <li>
+            <h3>Atajos que no tocan las teclas del terminal</h3>
+            <p>En un Mac, los atajos usan ⌘. En Windows y Linux usan Ctrl+Shift y una tecla, así que las combinaciones con Ctrl solo llegan al terminal como siempre y Ctrl+C sigue interrumpiendo los programas.</p>
+          </li>
+          <li>
+            <h3>Claro y oscuro</h3>
+            <p>La interfaz sigue el aspecto del sistema. Los colores del terminal se eligen por separado: Automático, Claro u Oscuro.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Descarga -->
+    <section class="section alt closing" aria-labelledby="get-title">
+      <div class="wrap">
+        <img src="../assets/icon/icon-512.png" width="96" height="96" alt="" loading="lazy">
+        <h2 class="h2" id="get-title">Descargar Tether</h2>
+        <p>Versión <span data-rel="version">0.6.1</span><span data-rel-show="date" hidden>, publicada el <span data-rel="date"></span></span>. <span class="nw">Para macOS 12 o posterior,</span> <span class="nw">Windows 10 y 11</span> <span class="nw">y Linux de 64 bits.</span></p>
+        <div class="pick" data-pick-group>
+          <div class="pick-row" role="group" aria-label="Elige el sistema operativo de tu ordenador para descargar Tether">
+            <div class="pick-os">
+              <a class="btn btn-neutral" data-pick="mac" href="download.html#mac">Descargar para Mac</a>
+              <span class="pick-sub"><span data-pick-sub>Chip de Apple · DMG</span></span>
+            </div>
+            <div class="pick-os">
+              <a class="btn btn-neutral" data-pick="windows" href="download.html#windows">Descargar para Windows</a>
+              <span class="pick-sub"><span data-pick-sub>Instalador x64</span><span class="tag" data-beta="windows" hidden>Beta</span></span>
+            </div>
+            <div class="pick-os">
+              <a class="btn btn-neutral" data-pick="linux" href="download.html#linux">Descargar para Linux</a>
+              <span class="pick-sub"><span data-pick-sub>.deb · x64</span><span class="tag" data-beta="linux" hidden>Beta</span></span>
+            </div>
+          </div>
+          <p class="after-download pick-after" data-pick-after="mac" hidden>Descargando. Tether no está notarizado por Apple, así que macOS lo bloquea la primera vez que lo abres. <a href="download.html#first-open">Así puedes abrirlo</a>.</p>
+          <p class="after-download pick-after" data-pick-after="windows" hidden>Descargando. El instalador no tiene firma de código, así que Windows muestra «Windows protegió su PC»: haz clic en «Más información» y luego en «Ejecutar de todas formas». <a href="download.html#install-windows">Todos los pasos</a></p>
+          <p class="after-download pick-after" data-pick-after="deb" hidden>Descargando. Cuando termine, abre un terminal en tu carpeta Descargas y ejecuta <code class="long">sudo apt install ./<span data-fill-name>Tether-0.6.1-linux-amd64.deb</span></code>. <a href="download.html#install-linux">Todos los pasos</a></p>
+          <p class="after-download pick-after" data-pick-after="appimage" hidden>Descargando. Cuando termine, hazlo ejecutable con <code class="long">chmod +x <span data-fill-name>Tether-0.6.1-linux-x86_64.AppImage</span></code> y ábrelo. <a href="download.html#install-linux">Todos los pasos</a></p>
+          <p class="pick-more"><a class="more" href="download.html">Intel, ARM64, AppImage y otras versiones</a><a class="more" href="download.html#whats-new">Novedades de esta versión</a></p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <ul class="footer-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="docs.html">Documentación</a></li>
+        <li><a href="download.html">Descargar</a></li>
+        <li><a href="docs.html#changelog">Notas de la versión</a></li>
+      </ul>
+      <p>Tether <span data-rel="version">0.6.1</span>. Ordenadores: macOS 12 o posterior, Windows 10 u 11 y Linux de 64 bits. Móviles: Safari en el iPhone o Chrome en Android.</p>
+      <div class="footer-end">
+        <p>Copyright © 2026 Tether</p>
+        <nav class="footer-lang" aria-label="Idioma">
+          <ul>
+            <li><a href="../en/index.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+            <li><a href="../index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh-CN">简体中文</a></li>
+            <li><a href="../es/index.html" hreflang="es" lang="es" data-lang="es" aria-current="page">Español</a></li>
+            <li><a href="../de/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+            <li><a href="../ja/index.html" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li>
+            <li><a href="../fr/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/release.js"></script>
+  <script src="../assets/site.js"></script>
+</body>
+</html>

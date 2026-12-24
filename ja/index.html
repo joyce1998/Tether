@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tether：コンピュータのターミナルを、スマートフォンで</title>
+  <meta name="description" content="Tether は Mac、Windows、Linux のコンピュータで動作し、同じターミナルセッションをスマートフォンのブラウザで開けます。出力はリアルタイムで表示されます。プログラムが (y/n) を尋ねたときや、Claude Code や Codex が返信を待っているときはお知らせします。アカウント不要、エンドツーエンド暗号化。">
+  <link rel="canonical" href="https://joyce1998.github.io/Tether/ja/">
+  <link rel="alternate" hreflang="zh-CN" href="https://joyce1998.github.io/Tether/">
+  <link rel="alternate" hreflang="en" href="https://joyce1998.github.io/Tether/en/">
+  <link rel="alternate" hreflang="es" href="https://joyce1998.github.io/Tether/es/">
+  <link rel="alternate" hreflang="de" href="https://joyce1998.github.io/Tether/de/">
+  <link rel="alternate" hreflang="ja" href="https://joyce1998.github.io/Tether/ja/">
+  <link rel="alternate" hreflang="fr" href="https://joyce1998.github.io/Tether/fr/">
+  <link rel="alternate" hreflang="x-default" href="https://joyce1998.github.io/Tether/en/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tether">
+  <meta property="og:title" content="Tether：コンピュータのターミナルを、スマートフォンで">
+  <meta property="og:description" content="Tether は Mac、Windows、Linux のコンピュータで動作し、同じターミナルセッションをスマートフォンのブラウザで開けます。出力はリアルタイムで表示されます。プログラムが (y/n) を尋ねたときや、Claude Code や Codex が返信を待っているときはお知らせします。アカウント不要、エンドツーエンド暗号化。">
+  <meta property="og:url" content="https://joyce1998.github.io/Tether/ja/">
+  <meta property="og:image" content="https://joyce1998.github.io/Tether/assets/social/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Tether", "description": "Tether は Mac、Windows、Linux のコンピュータで動作し、同じターミナルセッションをスマートフォンのブラウザで開けます。出力はリアルタイムで表示されます。プログラムが (y/n) を尋ねたときや、Claude Code や Codex が返信を待っているときはお知らせします。アカウント不要、エンドツーエンド暗号化。", "applicationCategory": "DeveloperApplication", "operatingSystem": "macOS 12+, Windows 10 (1903+), Windows 11, Linux", "url": "https://joyce1998.github.io/Tether/ja/", "downloadUrl": "https://joyce1998.github.io/Tether/ja/download.html", "image": "https://joyce1998.github.io/Tether/assets/social/og.png", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/icon/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="../assets/icon/favicon-64.png">
+  <link rel="apple-touch-icon" href="../assets/icon/apple-touch-icon.png">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">本文へスキップ</a>
+
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a class="brand" href="index.html"><img src="../assets/icon/favicon-64.png" width="24" height="24" alt="">Tether</a>
+      <nav class="nav-links" aria-label="サイト">
+        <a href="index.html" aria-current="page">概要</a>
+        <a href="docs.html">ガイド</a>
+        <a class="btn btn-sm" href="download.html">ダウンロード</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ヒーロー -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <img class="hero-icon" src="../assets/icon/icon-512.png" width="112" height="112" alt="">
+        <h1 id="hero-title">
+          <span class="eyebrow">Tether</span>
+          <span class="display"><span class="nw">コンピュータの</span><span class="nw">ターミナルを、</span><span class="nw">スマートフォンで。</span></span>
+        </h1>
+        <p class="lead">コマンドは<wbr>コンピュータで<wbr>動き続けます。スマートフォンでも<wbr>同じターミナルが<wbr>開き、出力を<wbr>リアルタイムで<wbr>見ながら<wbr>入力できます。プログラムが <span class="nw">(y/n)</span>&nbsp;を<wbr>尋ねたときや、Claude&nbsp;Code&nbsp;や Codex&nbsp;が<wbr>返信を<wbr>待っているときは、Tether&nbsp;が<wbr>お知らせします。</p>
+        <div class="pick" data-pick-group>
+          <div class="pick-row" role="group" aria-label="Tether をダウンロードするコンピュータの OS を選択">
+            <div class="pick-os">
+              <a class="btn btn-neutral" data-pick="mac" href="download.html#mac">Mac 版をダウンロード</a>
+              <span class="pick-sub"><span data-pick-sub>Appleシリコン · DMG</span></span>
+            </div>
+            <div class="pick-os">
+              <a class="btn btn-neutral" data-pick="windows" href="download.html#windows">Windows 版をダウンロード</a>
+              <span class="pick-sub"><span data-pick-sub>x64 インストーラー</span><span class="tag" data-beta="windows" hidden>ベータ版</span></span>
+            </div>
+            <div class="pick-os">
+              <a class="btn btn-neutral" data-pick="linux" href="download.html#linux">Linux 版をダウンロード</a>
+              <span class="pick-sub"><span data-pick-sub>.deb · x64</span><span class="tag" data-beta="linux" hidden>ベータ版</span></span>
+            </div>
+          </div>
+          <p class="after-download pick-after" data-pick-after="mac" hidden>ダウンロードしています。Tether&nbsp;は Apple&nbsp;の公証を受けていないため、初めて開くときに macOS&nbsp;に止められます。<a href="download.html#first-open">開き方はこちら</a>。</p>
+          <p class="after-download pick-after" data-pick-after="windows" hidden>ダウンロードしています。インストーラーにコード署名がないため、Windows&nbsp;に「Windows&nbsp;によって PC&nbsp;が保護されました」と表示されます。「詳細情報」をクリックしてから「実行」をクリックしてください。<a href="download.html#install-windows">詳しい手順</a></p>
+          <p class="after-download pick-after" data-pick-after="deb" hidden>ダウンロードしています。完了したら、ダウンロードフォルダでターミナルを開いて <code class="long">sudo apt install ./<span data-fill-name>Tether-0.6.1-linux-amd64.deb</span></code>&nbsp;を実行してください。<a href="download.html#install-linux">詳しい手順</a></p>
+          <p class="after-download pick-after" data-pick-after="appimage" hidden>ダウンロードしています。完了したら <code class="long">chmod +x <span data-fill-name>Tether-0.6.1-linux-x86_64.AppImage</span></code>&nbsp;で実行可能にしてから開いてください。<a href="download.html#install-linux">詳しい手順</a></p>
+          <p class="pick-more"><a class="more" href="download.html">Intel、ARM64、AppImage などのバージョン</a><a class="more" href="docs.html">ドキュメント</a></p>
+        </div>
+        <p class="cta-note"><span class="nw">ターミナルを使うコンピュータに</span><span class="nw">インストールしてください。</span><span class="nw">スマートフォンにアプリは必要ありません。</span></p>
+      </div>
+      <figure class="wrap-wide hero-shot">
+        <div class="mac">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="../assets/shots/ja-mac-term-dark-1440.webp 1440w, ../assets/shots/ja-mac-term-dark.webp 2880w" sizes="(max-width: 1223px) calc(100vw - 44px), 1180px">
+            <img src="../assets/shots/ja-mac-term-light.webp" srcset="../assets/shots/ja-mac-term-light-1440.webp 1440w, ../assets/shots/ja-mac-term-light.webp 2880w" sizes="(max-width: 1223px) calc(100vw - 44px), 1180px" width="1440" height="900" fetchpriority="high" decoding="async" alt="Mac で使う Tether のウインドウ。左のサイドバーに各ターミナルとその状態が並んでいます。右では Claude Code がひと区切りついて返信を待っていて、上部のバーに「返信」ボタンがあります。">
+          </picture>
+        </div>
+        <figcaption>macOS&nbsp;の<wbr>スクリーンショットです。Windows&nbsp;と Linux&nbsp;では、タイトルバーと<wbr>フォントが<wbr>システムに<wbr>合わせて<wbr>変わりますが、それ以外は<wbr>同じです。</figcaption>
+      </figure>
+    </section>
+
+    <!-- スマートフォンで続きを -->
+    <section class="section alt" aria-labelledby="phone-title">
+      <div class="wrap duo">
+        <div>
+          <h2 class="h2" id="phone-title"><span class="nw">ビルドは動かしたまま、</span><span class="nw">席を離れられます。</span></h2>
+          <p class="lead">ビルドには 20&nbsp;分かかり、Claude Code&nbsp;もまだコードを編集しています。それでも、机の前で待っている必要はありません。スマートフォンで Tether&nbsp;を開けば、コンピュータで開いているのと同じターミナルが表示されます。出力をスクロールしたり、コマンドを入力したり、おかしなことが起きたら ^C&nbsp;を押したりできます。</p>
+          <ul class="points">
+            <li><strong>アプリのインストールは不要。</strong>スマートフォンのブラウザでコンピュータのアドレスを開くだけです。iPhone&nbsp;ではホーム画面に追加すれば、次からはアイコンをタップするだけで、アプリと同じように全画面で開きます。</li>
+            <li><strong>スマートフォンでも入力しやすく。</strong>キーボードの上に ⌃ ⌥ Esc Tab&nbsp;と矢印キーが並び、並び順は自由に変えられます。長いプロンプトは複数行のエディタで書いてから送信できます。</li>
+            <li><strong>使っている画面に合わせたレイアウト。</strong>スマートフォンでターミナルを開いたり入力したりすると、スマートフォンの幅に切り替わります。コンピュータでそのターミナルに切り替えたり入力したりするか、スマートフォンでそのターミナルから離れると、コンピュータのウインドウの幅に戻ります。</li>
+          </ul>
+        </div>
+        <figure class="duo-media">
+          <div class="phone">
+            <div class="phone-body">
+              <div class="phone-screen">
+                <picture>
+                  <source media="(prefers-color-scheme: dark)" srcset="../assets/shots/ja-iphone-list-dark-589.webp 589w, ../assets/shots/ja-iphone-list-dark.webp 1179w" sizes="(max-width: 734px) 226px, (max-width: 1068px) 245px, 282px">
+                  <img src="../assets/shots/ja-iphone-list-light.webp" srcset="../assets/shots/ja-iphone-list-light-589.webp 589w, ../assets/shots/ja-iphone-list-light.webp 1179w" sizes="(max-width: 734px) 226px, (max-width: 1068px) 245px, 282px" width="393" height="852" loading="lazy" decoding="async" alt="iPhone での Tether のターミナル一覧。各行がコンピュータ上のターミナルで、名前、状態、最新の出力行が表示されています。入力を待っているターミナルには、行の中に「返信」、y、n のボタンがあります。">
+                </picture>
+              </div>
+            </div>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 通知とワンタップの返答 -->
+    <section class="section" aria-labelledby="alert-title">
+      <div class="wrap duo flip">
+        <div>
+          <h2 class="h2" id="alert-title"><span class="nw">答えが必要になると、</span><span class="nw">Tether&nbsp;が知らせます。</span></h2>
+          <p class="lead">データベースのマイグレーションは、始める前に (y/n)&nbsp;を尋ねます。ssh&nbsp;は新しいマシンに初めて接続するとき、フィンガープリントの確認を求めます。Claude Code&nbsp;はひと区切りつくと、次のメッセージを待ちます。Tether&nbsp;はこうした場面を見分けてお知らせし、答えをボタンにします。</p>
+          <ul class="points">
+            <li><strong>AI コーディングアシスタントに対応。</strong>Claude Code、Codex、Gemini、Aider、OpenCode などのアシスタントがターミナルで動いていると、一覧に「作業中」「返信待ち」「承認待ち」と表示されます。ひと区切りつくと Tether&nbsp;がお知らせし、「返信」をタップすればすぐに入力欄へ移動できます。</li>
+            <li><strong>どこからでも返答。</strong>コンピュータのバナー、スマートフォンの Tether 内のバナー、Mac&nbsp;と Windows&nbsp;のシステム通知のすべてに返答ボタンが付きます。Mac&nbsp;では、AI アシスタントへの返信を通知の中で直接入力できます。スマートフォンのロック画面でプッシュ通知をタップすると、そのターミナルが開きます。</li>
+            <li><strong>一度答えれば、ほかは消えます。</strong>どこか 1&nbsp;か所で答えると、ほかの場所のボタンやバナーは消え、通知も取り下げられます。うっかり押した y&nbsp;が、次に動くプログラムに届くことはありません。</li>
+            <li><strong>パスワードはご自身で。</strong>パスワードの入力を求められたとき、ボタンは入力欄に移動するだけです。Tether&nbsp;が代わりに Enter&nbsp;を押すことはありません。</li>
+            <li><strong>長いコマンドは完了を報告。</strong>10&nbsp;秒より長く動いたコマンドが終わると、終了コードと所要時間を添えてお知らせします。どのくらいから「長い」とするかは設定で変えられます。ERROR などのキーワードを追加しておけば、出力に現れたとたんに通知されます。</li>
+          </ul>
+          <p class="small after-points">スマートフォンのロック画面でも通知を受け取るには、Tether&nbsp;のリモートアクセスのガイドに従って、Tailscale&nbsp;で HTTPS アドレスを設定してください。<a href="docs.html#tailscale">詳しくはドキュメントへ</a>。</p>
+        </div>
+        <figure class="duo-media">
+          <div class="phone">
+            <div class="phone-body">
+              <div class="phone-screen">
+                <picture>
+                  <source media="(prefers-color-scheme: dark)" srcset="../assets/shots/ja-iphone-term-dark-589.webp 589w, ../assets/shots/ja-iphone-term-dark.webp 1179w" sizes="(max-width: 734px) 226px, (max-width: 1068px) 245px, 282px">
+                  <img src="../assets/shots/ja-iphone-term-light.webp" srcset="../assets/shots/ja-iphone-term-light-589.webp 589w, ../assets/shots/ja-iphone-term-light.webp 1179w" sizes="(max-width: 734px) 226px, (max-width: 1068px) 245px, 282px" width="393" height="852" loading="lazy" decoding="async" alt="iPhone で開いた db-migrate ターミナル。マイグレーションのスクリプトが Apply 3 migrations? (y/n) と尋ねています。ターミナルの下に y と n のボタンがあり、その下にショートカットバーと入力欄があります。">
+                </picture>
+              </div>
+            </div>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 一覧表示と分割表示 -->
+    <section class="section alt" aria-labelledby="overview-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="h2" id="overview-title"><span class="nw">すべての</span><span class="nw">ターミナルを、</span><span class="nw">ひと目で。</span></h2>
+          <p class="lead"><kbd data-pc="Ctrl+Shift+\">⇧⌘\</kbd>&nbsp;を<wbr>押すと、ウインドウ内の<wbr>ターミナルが<wbr>すべて<wbr>ライブの<wbr>サムネイルになり、どれが<wbr>実行中で、どれが<wbr>入力を<wbr>待っているかが<wbr>ひと目で<wbr>わかります。クリックすると<wbr>拡大し、もう一度<wbr>ショートカットを<wbr>押すと<wbr>一覧に<wbr>戻ります。答えを<wbr>待っている<wbr>ターミナルには、サムネイルの上で<wbr>そのまま<wbr>答えられます。</p>
+        </div>
+        <div class="stack">
+          <figure>
+            <div class="mac">
+              <picture>
+                <source media="(prefers-color-scheme: dark)" srcset="../assets/shots/ja-mac-overview-dark-1440.webp 1440w, ../assets/shots/ja-mac-overview-dark.webp 2880w" sizes="(max-width: 1023px) calc(100vw - 44px), 980px">
+                <img src="../assets/shots/ja-mac-overview-light.webp" srcset="../assets/shots/ja-mac-overview-light-1440.webp 1440w, ../assets/shots/ja-mac-overview-light.webp 2880w" sizes="(max-width: 1023px) calc(100vw - 44px), 980px" width="1440" height="900" loading="lazy" decoding="async" alt="ターミナル一覧。すべてのターミナルがライブのサムネイルで表示されています。答えを待っている 2&nbsp;つはオレンジの枠で囲まれ、サムネイルの下部に返答ボタンがあります。">
+              </picture>
+            </div>
+          </figure>
+          <div>
+            <div class="feature-head">
+              <h3 class="h3">並べて作業できます。</h3>
+              <p>1&nbsp;つの<wbr>ウインドウに、最大 9&nbsp;個の<wbr>ターミナルを<wbr>並べられます。サイドバーの<wbr>ターミナルを<wbr>ペインの端まで<wbr>ドラッグすると、その側に<wbr>分割して<wbr>開きます。<kbd data-pc="Ctrl+Shift+D">⌘D</kbd>&nbsp;で<wbr>現在のフォルダの<wbr>新しいターミナルを<wbr>右に、<kbd data-pc="Ctrl+Shift+O">⇧⌘D</kbd>&nbsp;で<wbr>下に<wbr>開きます。境界線を<wbr>ドラッグすると<wbr>サイズを<wbr>変えられ、ダブルクリックすると<wbr>両側が<wbr>同じ大きさに<wbr>なります。</p>
+            </div>
+            <figure>
+              <div class="mac">
+                <picture>
+                  <source media="(prefers-color-scheme: dark)" srcset="../assets/shots/ja-mac-split-dark-1440.webp 1440w, ../assets/shots/ja-mac-split-dark.webp 2880w" sizes="(max-width: 1023px) calc(100vw - 44px), 980px">
+                  <img src="../assets/shots/ja-mac-split-light.webp" srcset="../assets/shots/ja-mac-split-light-1440.webp 1440w, ../assets/shots/ja-mac-split-light.webp 2880w" sizes="(max-width: 1023px) calc(100vw - 44px), 980px" width="1440" height="900" loading="lazy" decoding="async" alt="分割表示。左では web ターミナルが npm run dev を実行中です。右の deploy ターミナルでは、リリーススクリプトとスモークテストが完了したところです。">
+                </picture>
+              </div>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 再起動しても元どおり -->
+    <section class="section" aria-labelledby="restore-title">
+      <div class="wrap-text statement">
+        <h2 class="h2" id="restore-title"><span class="nw">再起動しても、</span><span class="nw">ターミナルは</span><span class="nw">そのまま。</span></h2>
+        <p class="lead">新しいバージョンを<wbr>インストールしたあとや、コンピュータを<wbr>再起動したあとに Tether&nbsp;を<wbr>開くと、各ターミナルが<wbr>元の名前と<wbr>元のフォルダで、以前の出力とともに<wbr>戻ってきます。以前の出力の<wbr>終わりには<wbr>「以上は Tether 再起動前の出力です」⁠という<wbr>行が入るので、どこまでが<wbr>以前のものかが<wbr>わかります。</p>
+        <p>Tether&nbsp;は 15&nbsp;秒ごとに<wbr>保存するので、強制終了されても、失われるのは<wbr>最後の数秒の<wbr>出力だけです。Mac&nbsp;では、Tether&nbsp;を<wbr>アップデートしても<wbr>プログラムは<wbr>止まらず、終了するときも<wbr>実行したままに<wbr>できます。コンピュータを<wbr>再起動した後は、もう一度<wbr>起動してください。Windows&nbsp;と Linux&nbsp;では、終了や<wbr>アップデートの後も<wbr>同じです。ウインドウを<wbr>閉じるだけなら、何も止まりません。Tether&nbsp;は<wbr>メニューバー（Windows&nbsp;では<wbr>通知領域、Linux&nbsp;では<wbr>システムトレイ）に残り、スマートフォンからも<wbr>引き続き<wbr>接続できます。</p>
+      </div>
+    </section>
+
+    <!-- プライバシー -->
+    <section class="section alt" aria-labelledby="privacy-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="h2" id="privacy-title"><span class="nw">アカウント不要。</span><span class="nw">間にサーバも</span><span class="nw">ありません。</span></h2>
+          <p class="lead">Tether&nbsp;は<wbr>お使いのコンピュータで<wbr>動作し、スマートフォンは<wbr>そこに<wbr>直接接続します。データを<wbr>中継する Tether&nbsp;の<wbr>サーバは<wbr>ありません。登録は<wbr>不要で、利用データも<wbr>収集しません。</p>
+        </div>
+        <ul class="grid two">
+          <li>
+            <h3>接続ごとに新しい鍵</h3>
+            <p>ターミナルの内容は、スマートフォンとコンピュータの間で暗号化されます。どのメッセージにも増え続けるカウンタが付いていて、再送されたメッセージは拒否されます。自宅や職場の <span class="nw">Wi-Fi</span>&nbsp;にいるほかの人に、画面の内容は見えません。</p>
+          </li>
+          <li>
+            <h3>コードを読み取るか、6&nbsp;桁を入力</h3>
+            <p>QR コードもペアリングコードも 1&nbsp;回限りで、5&nbsp;分で有効期限が切れます。ペアリングコードは 5&nbsp;回間違えると使えなくなります。同じネットワークで通信を傍受しても鍵は手に入らず、6&nbsp;桁のコードを持ち帰ってオフラインで推測することもできません。</p>
+          </li>
+          <li>
+            <h3>いつでも取り消せます</h3>
+            <p>コンピュータには、ペアリングしたすべてのデバイスが、最後にオンラインだった時刻や遅延とともに表示されます。デバイスを取り消すと、すぐに切断されます。</p>
+          </li>
+          <li>
+            <h3>スイッチ 1&nbsp;つで一時停止</h3>
+            <p>「スマートフォン接続を許可」をオフにすると、すべてのスマートフォンが一度に切断され、ターミナルはそのまま動き続けます。オンに戻せば、数秒でスマートフォンが再接続します。</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ちょっとした便利な機能 -->
+    <section class="section" aria-labelledby="more-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="h2" id="more-title"><span class="nw">ほかにも、</span><span class="nw">ちょっと便利なところ。</span></h2>
+        </div>
+        <ul class="grid">
+          <li>
+            <h3>SSH ホスト</h3>
+            <p><code>~/.ssh/config</code> を自動で読み込むほか、Tether 内からホストを追加できます。初回接続ではフィンガープリントを表示し、切断後は Enter か「再接続」で同じフォルダに戻ります。tmux でのセッション保持、Mosh、パスワードの保存、SSH 鍵の管理にも対応します。</p>
+          </li>
+          <li>
+            <h3>リモートファイルと 2 ペイン転送</h3>
+            <p>SSH ホストのファイルをプレビュー、アップロード、ダウンロード、名前の変更、削除ができます。コンピュータの広い画面では左がこのコンピュータ、右がリモート。ファイルをドラッグするか「コピー先」を選んで転送し、重複する名前は上書きせず別名にします。</p>
+          </li>
+          <li>
+            <h3>ポート転送</h3>
+            <p>ローカル、リモート、SOCKS プロキシの転送はホストの接続を借りるので、もう一度ログインする必要はありません。「同じネットワーク内のデバイスからもアクセスできるようにする」をオンにすると、スマートフォンからも直接接続できます。</p>
+          </li>
+          <li>
+            <h3>コマンドスニペット</h3>
+            <p>よく使うコマンドを保存し、クリックでターミナルに入力、「実行」でそのまま実行できます。入力候補にも履歴より前に表示され、すべてのデバイスで共有されます。</p>
+          </li>
+          <li>
+            <h3>フォルダのアップロードと別のパソコン</h3>
+            <p>フォルダをファイルパネルにドラッグすると、サブフォルダごとアップロードできます。別のパソコンのファイルも、別のウインドウを開かずにこのウインドウで閲覧、プレビュー、アップロードできます。</p>
+          </li>
+          <li>
+            <h3>検索</h3>
+            <p><kbd data-pc="Ctrl+Shift+F">⌘F</kbd>&nbsp;で出力を検索すると、一致する箇所がすべてハイライトされ、今どれを見ていて全部でいくつあるかが表示されます。スマートフォンでも使えます。</p>
+          </li>
+          <li>
+            <h3>履歴からの候補</h3>
+            <p>プロンプトで入力していると、カーソルの後ろに灰色の補完候補が表示されます。<kbd>→</kbd>&nbsp;を押すと確定します。候補はいつものシェルの履歴から出てきます。</p>
+          </li>
+          <li>
+            <h3>フォルダをドロップ</h3>
+            <p>Finder、エクスプローラー、ファイルマネージャーからターミナルにドラッグすると、パスを挿入したり、そのフォルダに cd したりできます。サイドバーにドロップすると、そのフォルダで新しいターミナルが開きます。</p>
+          </li>
+          <li>
+            <h3><span class="nw">スマートフォンから</span><span class="nw">写真を送信</span></h3>
+            <p>スクリーンショットを選んでコンピュータに送ると、そのパスがターミナルに入力され、そのまま Claude Code&nbsp;に渡せます。ファイルも同じように送れます。</p>
+          </li>
+          <li>
+            <h3>どこからでも接続</h3>
+            <p>同じ <span class="nw">Wi-Fi</span>&nbsp;にいないときは、Tether&nbsp;のガイドに従って Tailscale&nbsp;を設定してください。スマートフォンからどこでも接続でき、ロック画面でも通知を受け取れます。</p>
+          </li>
+          <li>
+            <h3>状態がひと目でわかる</h3>
+            <p>Tether&nbsp;のアイコンをクリックすると、開いているターミナルの数と、接続中のスマートフォンの数がわかります。アイコンは、Mac&nbsp;ではメニューバー、Windows&nbsp;では通知領域、Linux&nbsp;ではシステムトレイにあります。ここからスマートフォン接続を一時停止したり、スリープを防いだりすることもできます。</p>
+          </li>
+          <li>
+            <h3>アップデートを確認</h3>
+            <p>新しいバージョンが出ると、Tether&nbsp;が一度だけお知らせします。「アップデート」をクリックすると、Tether&nbsp;がインストールして再起動し、ターミナルも戻ってきます。</p>
+          </li>
+          <li>
+            <h3><span class="nw">ターミナルのキーを</span><span class="nw">邪魔しない</span><span class="nw">ショートカット</span></h3>
+            <p>Mac&nbsp;のショートカットは ⌘ を使います。Windows&nbsp;と Linux&nbsp;では Ctrl+Shift&nbsp;とキーの組み合わせを使うので、通常の Ctrl&nbsp;の組み合わせはそのままターミナルに届き、Ctrl+C&nbsp;でプログラムを中断することもできます。</p>
+          </li>
+          <li>
+            <h3>ライトとダーク</h3>
+            <p>画面の外観はシステムの設定に従います。ターミナルの配色は、これとは別に「自動」「ライト」「ダーク」から選べます。</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ダウンロード -->
+    <section class="section alt closing" aria-labelledby="get-title">
+      <div class="wrap">
+        <img src="../assets/icon/icon-512.png" width="96" height="96" alt="" loading="lazy">
+        <h2 class="h2" id="get-title">Tether&nbsp;を<span class="nw">ダウンロード</span></h2>
+        <p>バージョン <span data-rel="version">0.6.1</span><span data-rel-show="date" hidden>（<span data-rel="date"></span>リリース）</span>。<span class="nw">macOS 12 以降、</span><span class="nw">Windows 10&nbsp;と 11、</span><span class="nw">64&nbsp;ビット版 Linux&nbsp;に対応しています。</span></p>
+        <div class="pick" data-pick-group>
+          <div class="pick-row" role="group" aria-label="Tether をダウンロードするコンピュータの OS を選択">
+            <div class="pick-os">
+              <a class="btn btn-neutral" data-pick="mac" href="download.html#mac">Mac 版をダウンロード</a>
+              <span class="pick-sub"><span data-pick-sub>Appleシリコン · DMG</span></span>
+            </div>
+            <div class="pick-os">
+              <a class="btn btn-neutral" data-pick="windows" href="download.html#windows">Windows 版をダウンロード</a>
+              <span class="pick-sub"><span data-pick-sub>x64 インストーラー</span><span class="tag" data-beta="windows" hidden>ベータ版</span></span>
+            </div>
+            <div class="pick-os">
+              <a class="btn btn-neutral" data-pick="linux" href="download.html#linux">Linux 版をダウンロード</a>
+              <span class="pick-sub"><span data-pick-sub>.deb · x64</span><span class="tag" data-beta="linux" hidden>ベータ版</span></span>
+            </div>
+          </div>
+          <p class="after-download pick-after" data-pick-after="mac" hidden>ダウンロードしています。Tether&nbsp;は Apple&nbsp;の公証を受けていないため、初めて開くときに macOS&nbsp;に止められます。<a href="download.html#first-open">開き方はこちら</a>。</p>
+          <p class="after-download pick-after" data-pick-after="windows" hidden>ダウンロードしています。インストーラーにコード署名がないため、Windows&nbsp;に「Windows&nbsp;によって PC&nbsp;が保護されました」と表示されます。「詳細情報」をクリックしてから「実行」をクリックしてください。<a href="download.html#install-windows">詳しい手順</a></p>
+          <p class="after-download pick-after" data-pick-after="deb" hidden>ダウンロードしています。完了したら、ダウンロードフォルダでターミナルを開いて <code class="long">sudo apt install ./<span data-fill-name>Tether-0.6.1-linux-amd64.deb</span></code>&nbsp;を実行してください。<a href="download.html#install-linux">詳しい手順</a></p>
+          <p class="after-download pick-after" data-pick-after="appimage" hidden>ダウンロードしています。完了したら <code class="long">chmod +x <span data-fill-name>Tether-0.6.1-linux-x86_64.AppImage</span></code>&nbsp;で実行可能にしてから開いてください。<a href="download.html#install-linux">詳しい手順</a></p>
+          <p class="pick-more"><a class="more" href="download.html">Intel、ARM64、AppImage などのバージョン</a><a class="more" href="download.html#whats-new">このバージョンの新機能</a></p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <ul class="footer-links">
+        <li><a href="index.html">概要</a></li>
+        <li><a href="docs.html">ドキュメント</a></li>
+        <li><a href="download.html">ダウンロード</a></li>
+        <li><a href="docs.html#changelog">リリースノート</a></li>
+      </ul>
+      <p>Tether <span data-rel="version">0.6.1</span>。コンピュータ：macOS 12 以降、Windows 10 または 11、64&nbsp;ビット版 Linux。スマートフォン：iPhone&nbsp;の Safari、または Android&nbsp;の Chrome。</p>
+      <div class="footer-end">
+        <p>Copyright © 2026 Tether</p>
+        <nav class="footer-lang" aria-label="言語">
+          <ul>
+            <li><a href="../en/index.html" hreflang="en" lang="en" data-lang="en">English</a></li>
+            <li><a href="../index.html" hreflang="zh-CN" lang="zh-CN" data-lang="zh-CN">简体中文</a></li>
+            <li><a href="../es/index.html" hreflang="es" lang="es" data-lang="es">Español</a></li>
+            <li><a href="../de/index.html" hreflang="de" lang="de" data-lang="de">Deutsch</a></li>
+            <li><a href="../ja/index.html" hreflang="ja" lang="ja" data-lang="ja" aria-current="page">日本語</a></li>
+            <li><a href="../fr/index.html" hreflang="fr" lang="fr" data-lang="fr">Français</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/release.js"></script>
+  <script src="../assets/site.js"></script>
+</body>
+</html>
