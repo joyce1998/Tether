@@ -642,6 +642,14 @@
       <!-- Release notes -->
       <h2 id="changelog">Release notes</h2>
       <div class="changes">
+        <h3>0.6.3<span data-rel="date" data-rel-show="date" data-if-version="0.6.3" hidden></span></h3>
+        <ul>
+          <li>File permissions (Mac): in 0.6.1 and 0.6.2, files and folders created by programs in a terminal were readable only by your own account (600 / 700), so they could fail to open after you copied them to a server or mounted them in Docker. They now get the same permissions as in any other terminal. Terminals that were open before the update don’t change, so open a new one afterwards. Files you already created aren’t changed either; use chmod on the ones others need to read.</li>
+          <li>Updating (Mac): on a very busy computer the old version could take too long to quit, so the update wasn’t installed and Tether didn’t reopen. Updates from this version on no longer have this problem. If Tether hasn’t reopened two minutes into this update, or it says “Couldn’t unpack the new version”, download the installer from the website, quit Tether, and replace the old app with the new one.</li>
+          <li>Updating from 0.6.1 or earlier: later updates won’t ask for folder access again. macOS asks once more this time, so click Allow. Tether also alerts you on the computer and on your phone when a system dialog sits unanswered, and no longer freezes while one is waiting.</li>
+          <li>Updating from 0.6.0 or earlier: programs in your terminals stop this one time. macOS also asks whether “Tether Terminals” can access your folders. It runs the programs in your terminals, so click Allow there too.</li>
+        </ul>
+
         <h3>0.6.2<span data-rel="date" data-rel-show="date" data-if-version="0.6.2" hidden></span></h3>
         <ul>
           <li>Folder access (Mac): until now, macOS treated each update as a new app and asked again about Documents, Desktop and Downloads. From 0.6.2 on, every version is signed with the same certificate, so macOS can tell it’s still the same app. It asks once more when you update to 0.6.2. Click Allow.</li>

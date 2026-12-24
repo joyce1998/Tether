@@ -642,6 +642,14 @@
       <!-- Notes de version -->
       <h2 id="changelog">Notes de version</h2>
       <div class="changes">
+        <h3>0.6.3<span data-rel="date" data-rel-show="date" data-if-version="0.6.3" hidden></span></h3>
+        <ul>
+          <li>Droits des fichiers (Mac) : dans les versions 0.6.1 et 0.6.2, les fichiers et dossiers créés par les programmes d’un terminal n’étaient lisibles que par votre compte (600 / 700). Une fois copiés sur un serveur ou montés dans Docker, ils pouvaient ne pas s’ouvrir. Ils ont maintenant les mêmes droits que dans n’importe quel autre terminal. Les terminaux déjà ouverts ne changent pas : ouvrez-en un nouveau après la mise à jour. Les fichiers déjà créés ne sont pas modifiés non plus ; utilisez chmod pour ceux que d’autres doivent lire.</li>
+          <li>Mise à jour (Mac) : sur un ordinateur très sollicité, l’ancienne version pouvait mettre trop de temps à quitter ; la mise à jour n’était alors pas installée et Tether ne se rouvrait pas. Cela n’arrivera plus lors des mises à jour à partir de cette version. Si, cette fois-ci, Tether ne s’est pas rouvert au bout de deux minutes, ou s’il affiche « Impossible de décompresser la nouvelle version. », téléchargez le programme d’installation sur le site, quittez Tether et remplacez l’ancienne app par la nouvelle.</li>
+          <li>Mise à jour depuis la 0.6.1 ou une version antérieure : les prochaines mises à jour ne redemanderont plus l’accès aux dossiers. macOS le demande encore cette fois-ci : cliquez sur « Autoriser ». Si une fenêtre système reste sans réponse, Tether vous prévient sur l’ordinateur et sur le téléphone, et ne se bloque plus.</li>
+          <li>Mise à jour depuis la 0.6.0 ou une version antérieure : les programmes de vos terminaux s’arrêtent cette fois-ci. macOS demande aussi si « Tether Terminals » peut accéder à vos dossiers. C’est lui qui exécute les programmes de vos terminaux : cliquez là aussi sur « Autoriser ».</li>
+        </ul>
+
         <h3>0.6.2<span data-rel="date" data-rel-show="date" data-if-version="0.6.2" hidden></span></h3>
         <ul>
           <li>Accès aux dossiers (Mac) : jusqu’ici, macOS prenait chaque mise à jour pour une nouvelle app et redemandait l’accès à Documents, Bureau et Téléchargements. À partir de la 0.6.2, toutes les versions sont signées avec le même certificat, et macOS reconnaît l’app. Il redemande une dernière fois lors du passage à la 0.6.2. Cliquez sur « Autoriser ».</li>

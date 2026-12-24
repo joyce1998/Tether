@@ -200,12 +200,12 @@
       <p class="note" data-hashes-missing hidden>Aún no se han publicado las sumas de verificación de esta versión. Vuelve a consultarlo pronto.</p>
       <noscript><p class="note">Activa JavaScript para ver el tamaño y el SHA-256 de cada archivo, o consúltalos en la <a href="https://github.com/joyce1998/Tether/releases/latest">página de versiones de GitHub</a>.</p></noscript>
 
-      <h2 id="whats-new">Novedades de la 0.6.2</h2>
+      <h2 id="whats-new">Novedades de la 0.6.3</h2>
       <ul>
-        <li>Acceso a las carpetas (Mac): hasta ahora, macOS tomaba cada actualización por una app nueva y volvía a preguntar por Documentos, Escritorio y Descargas. Desde la 0.6.2, todas las versiones se firman con el mismo certificado y macOS reconoce que es la misma app. Al actualizar a la 0.6.2 preguntará una vez más. Haz clic en «Permitir».</li>
-        <li>Avisos pendientes (Mac): si un cuadro de diálogo del sistema se queda sin responder en el ordenador mientras hay programas en marcha en tus terminales, Tether te avisa en el ordenador y en el teléfono, y te dice en qué pantalla está. El aviso desaparece en cuanto alguien responde.</li>
-        <li>Ya no se bloquea (Mac): mientras había una solicitud de permiso pendiente, enviar una foto desde el teléfono o ver archivos podía bloquear Tether por completo. Ahora solo espera esa carpeta. A los pocos segundos Tether te explica el motivo, y los demás terminales siguen funcionando.</li>
-        <li>Si actualizas desde la 0.6.0 o una versión anterior: los programas de tus terminales se detendrán esta vez. macOS también preguntará si «Tether Terminals» puede acceder a estas carpetas. Es lo que ejecuta los programas de tus terminales, así que haz clic también en «Permitir». Incluye todas las novedades de la 0.6.1.</li>
+        <li>Permisos de los archivos (Mac): en la 0.6.1 y la 0.6.2, los archivos y carpetas que creaban los programas de un terminal solo los podía leer tu cuenta (600 / 700), y podían no abrirse al copiarlos a un servidor o montarlos en Docker. Ahora tienen los mismos permisos que en cualquier otro terminal. Los terminales que ya estaban abiertos no cambian: abre uno nuevo después de actualizar. Los archivos ya creados tampoco cambian; usa chmod en los que deban leer otras personas.</li>
+        <li>Actualización (Mac): con el ordenador muy ocupado, la versión anterior podía tardar demasiado en cerrarse; la actualización no se instalaba y Tether no volvía a abrirse. No volverá a pasar al actualizar desde esta versión. Si esta vez Tether no se ha abierto en dos minutos, o si aparece «No se ha podido descomprimir la nueva versión.», descarga el instalador del sitio web, sal de Tether y sustituye la app antigua por la nueva.</li>
+        <li>Si actualizas desde la 0.6.1 o una versión anterior: las próximas actualizaciones no volverán a pedir acceso a las carpetas. Esta vez macOS preguntará de nuevo; haz clic en «Permitir». Si un cuadro de diálogo del sistema se queda sin responder, Tether te avisa en el ordenador y en el teléfono, y ya no se bloquea.</li>
+        <li>Si actualizas desde la 0.6.0 o una versión anterior: los programas de tus terminales se detendrán esta vez. macOS también preguntará si «Tether Terminals» puede acceder a tus carpetas. Es lo que ejecuta los programas de tus terminales, así que haz clic también en «Permitir».</li>
       </ul>
       <p><a class="more" href="docs.html#changelog">Versiones anteriores</a></p>
 

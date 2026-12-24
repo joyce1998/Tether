@@ -642,6 +642,14 @@
       <!-- Versionshinweise -->
       <h2 id="changelog">Versionshinweise</h2>
       <div class="changes">
+        <h3>0.6.3<span data-rel="date" data-rel-show="date" data-if-version="0.6.3" hidden></span></h3>
+        <ul>
+          <li>Dateirechte (Mac): In 0.6.1 und 0.6.2 waren Dateien und Ordner, die Programme im Terminal anlegten, nur für deinen eigenen Account lesbar (600 / 700). Auf einem Server oder in Docker ließen sie sich dann eventuell nicht öffnen. Jetzt gelten dieselben Rechte wie in jedem anderen Terminal. Bereits geöffnete Terminals ändern sich nicht; öffne nach dem Update ein neues. Schon erstellte Dateien bleiben ebenfalls unverändert; passe sie bei Bedarf mit chmod an.</li>
+          <li>Aktualisieren (Mac): Auf einem stark ausgelasteten Computer brauchte die alte Version manchmal zu lange zum Beenden. Das Update wurde dann nicht installiert und Tether nicht wieder geöffnet. Bei Updates ab dieser Version passiert das nicht mehr. Falls Tether dieses Mal nach zwei Minuten nicht wieder offen ist oder „Die neue Version konnte nicht entpackt werden.“ erscheint, lade das Installationspaket von der Website, beende Tether und ersetze die alte App durch die neue.</li>
+          <li>Update von 0.6.1 oder älter: Bei späteren Updates musst du den Ordnerzugriff nicht mehr neu erlauben. Dieses Mal fragt macOS noch einmal; klicke auf „Erlauben“. Bleibt ein Systemdialog unbeantwortet, meldet Tether das am Computer und auf dem Handy und friert dabei nicht mehr ein.</li>
+          <li>Update von 0.6.0 oder älter: Programme in deinen Terminals werden dieses eine Mal beendet. macOS fragt außerdem, ob „Tether Terminals“ auf deine Ordner zugreifen darf. Damit laufen die Programme in deinen Terminals; klicke auch dort auf „Erlauben“.</li>
+        </ul>
+
         <h3>0.6.2<span data-rel="date" data-rel-show="date" data-if-version="0.6.2" hidden></span></h3>
         <ul>
           <li>Ordnerzugriff (Mac): Bisher hielt macOS jedes Update für eine neue App und fragte erneut nach „Dokumente“, „Schreibtisch“ und „Downloads“. Ab 0.6.2 ist jede Version mit demselben Zertifikat signiert, sodass macOS die App wiedererkennt. Beim Update auf 0.6.2 fragt macOS noch einmal. Klicke auf „Erlauben“.</li>
