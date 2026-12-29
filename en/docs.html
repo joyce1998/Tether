@@ -531,6 +531,7 @@
         <li>When you pair by scanning, the key is only in the part of the QR code’s link after the <code>#</code>. Browsers never send the part after <code>#</code> over the network.</li>
         <li>When you pair with the 6-digit code, your phone and computer first do a one-time X25519 key exchange, then mix the pairing code into the handshake key. Someone listening on the same network can’t get the shared key, so they can’t try every 6-digit code offline. Online guessing is limited: each pairing code allows at most 5 wrong tries, and after 10 failures from one IP address within 5 minutes, that address has to wait before trying again.</li>
         <li>After pairing, your phone gets a device key of its own, stored in the phone’s browser. You can revoke it from your computer at any time.</li>
+        <li>On every connection, both sides first prove that they hold the key, and each proof works only once. Someone posing as your computer can’t get through by echoing your phone’s messages or replaying old ones.</li>
         <li>The WebSocket rejects cross-site connections. Tether’s window on your computer uses a separate local key.</li>
         <li>The data folder is in your own user folder; on Mac and Linux, only your account can read and write it.</li>
         <li>Update information is signed with Ed25519, and the public key is built into Tether; update information whose signature doesn’t match is ignored. A downloaded installer is installed only if it matches the SHA-256 in the signed information.</li>
@@ -642,6 +643,19 @@
       <!-- Release notes -->
       <h2 id="changelog">Release notes</h2>
       <div class="changes">
+        <h3>0.7.0<span data-rel="date" data-rel-show="date" data-if-version="0.7.0" hidden></span></h3>
+        <ul>
+          <li>Downloads: the Mac installer (Apple silicon) goes from 115 MB to 71 MB, and an update now downloads 96 MB. Windows (x64) goes from 102 MB to 84 MB, and Linux is about 10 MB smaller.</li>
+          <li>Phone: slow networks no longer cause false disconnects, and the screen no longer falls further and further behind; it jumps straight to the latest output. Touch and hold a terminal in the list to rename it, end it, or open a new one in the same folder. With the keyboard open, menus and alerts no longer slip off the screen. If you tap New Terminal while Tether is still connecting, it opens as soon as you’re connected. With lock screen notifications turned on, alerts also reach you if your phone suddenly loses its connection.</li>
+          <li>Files: unsaved edits are kept, and Tether asks before you close the window or quit. Saving keeps the file’s owner, permissions, and line endings. Long uploads no longer get cut off, and a folder upload keeps going to the host it started on, even if you switch terminals.</li>
+          <li>SSH hosts: after you switch to another host, the Files panel always shows that host’s files, and it uses the <code>-i</code>, <code>-J</code>, and <code>-p</code> options from your ssh command. If the connection drops while you’re in vim or htop, the screen comes back when you reconnect.</li>
+          <li>Mac: if you cancel a logout or shutdown, programs in your terminals keep running. Closing a full-screen window no longer leaves a black screen.</li>
+          <li>Windows: canceling a shutdown no longer stops your programs. New PowerShell terminals find software you’ve just installed, key passphrases can contain special characters, and uninstalling cleans up better.</li>
+          <li>Security: when your phone reconnects, it first checks that it’s really talking to your computer. On Wi-Fi you don’t trust, we still recommend connecting through Tailscale.</li>
+          <li>Input methods (Chinese, Japanese): pressing Return or Esc while picking a word no longer presses a button in a dialog.</li>
+          <li>Updating from an older version (Mac): from 0.6.2 or earlier, if Tether hasn’t reopened after two minutes, download the installer from the website and replace the old app. From 0.6.1 or earlier, macOS asks for folder access once more, so click Allow. From 0.6.0 or earlier, programs in your terminals stop this one time.</li>
+        </ul>
+
         <h3>0.6.3<span data-rel="date" data-rel-show="date" data-if-version="0.6.3" hidden></span></h3>
         <ul>
           <li>File permissions (Mac): in 0.6.1 and 0.6.2, files and folders created by programs in a terminal were readable only by your own account (600 / 700), so they could fail to open after you copied them to a server or mounted them in Docker. They now get the same permissions as in any other terminal. Terminals that were open before the update don’t change, so open a new one afterwards. Files you already created aren’t changed either; use chmod on the ones others need to read.</li>

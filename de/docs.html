@@ -531,6 +531,7 @@
         <li>Wenn du per Scan koppelst, steht der Schlüssel nur im Teil des Links im QR-Code nach dem <code>#</code>. Browser senden den Teil nach <code>#</code> nie über das Netzwerk.</li>
         <li>Wenn du mit dem 6-stelligen Code koppelst, führen Smartphone und Computer zuerst einen einmaligen X25519-Schlüsselaustausch durch und mischen dann den Kopplungscode in den Handshake-Schlüssel. Wer im selben Netzwerk mithört, bekommt den gemeinsamen Schlüssel nicht und kann daher nicht offline alle 6-stelligen Codes durchprobieren. Raten über das Netzwerk ist begrenzt: Jeder Kopplungscode erlaubt höchstens 5 Fehlversuche, und nach 10 Fehlschlägen von einer IP-Adresse innerhalb von 5 Minuten muss diese Adresse warten, bevor sie es erneut versuchen kann.</li>
         <li>Nach dem Koppeln bekommt dein Smartphone einen eigenen Geräteschlüssel, der im Browser des Smartphones gespeichert wird. Du kannst ihn jederzeit auf deinem Computer widerrufen.</li>
+        <li>Bei jeder Verbindung weisen beide Seiten zuerst nach, dass sie den Schlüssel besitzen, und jeder Nachweis gilt nur einmal. Wer sich als dein Computer ausgibt und Nachrichten zurückspiegelt oder alte wiederholt, kommt nicht durch.</li>
         <li>Der WebSocket lehnt websiteübergreifende Verbindungen ab. Das Tether-Fenster auf deinem Computer verwendet einen eigenen lokalen Schlüssel.</li>
         <li>Der Datenordner liegt in deinem eigenen Benutzerordner; auf Mac und Linux kann nur dein Benutzerkonto ihn lesen und schreiben.</li>
         <li>Update-Informationen sind mit Ed25519 signiert, und der öffentliche Schlüssel ist in Tether eingebaut; Update-Informationen mit falscher Signatur werden ignoriert. Ein heruntergeladenes Installationsprogramm wird nur installiert, wenn es zur SHA-256 in den signierten Informationen passt.</li>
@@ -642,6 +643,19 @@
       <!-- Versionshinweise -->
       <h2 id="changelog">Versionshinweise</h2>
       <div class="changes">
+        <h3>0.7.0<span data-rel="date" data-rel-show="date" data-if-version="0.7.0" hidden></span></h3>
+        <ul>
+          <li>Downloadgröße: Das Installationspaket für den Mac (Apple-Chip) schrumpft von 115 MB auf 71 MB, ein Update lädt jetzt 96 MB. Windows (x64) braucht 84 MB statt 102 MB, Linux rund 10 MB weniger.</li>
+          <li>Handy: Bei langsamem Netz wird die Verbindung nicht mehr fälschlich getrennt, und die Anzeige hinkt nicht immer weiter hinterher, sondern springt direkt zum aktuellen Stand. Halte ein Terminal in der Liste gedrückt, um es umzubenennen, zu beenden oder ein neues im selben Ordner zu öffnen. Bei geöffneter Tastatur rutschen Menüs und Hinweise nicht mehr aus dem Bild. Tippst du auf „Neues Terminal“, während Tether noch verbindet, öffnet es sich, sobald die Verbindung steht. Mit aktivierten Mitteilungen auf dem Sperrbildschirm erreichen dich Hinweise auch dann, wenn dein Handy plötzlich die Verbindung verliert.</li>
+          <li>Dateien: Nicht gesicherte Änderungen bleiben erhalten, und Tether fragt nach, bevor du das Fenster schließt oder Tether beendest. Beim Sichern bleiben Eigentümer, Rechte und Zeilenenden der Datei gleich. Lange Uploads brechen nicht mehr ab, und ein Ordner-Upload läuft weiter zum ursprünglichen Host, auch wenn du das Terminal wechselst.</li>
+          <li>SSH-Hosts: Nach dem Wechsel zu einem anderen Host zeigt der Dateibereich immer dessen Dateien, und die Optionen <code>-i</code>, <code>-J</code> und <code>-p</code> aus deinem ssh-Befehl gelten auch dort. Bricht die Verbindung in vim oder htop ab, ist die Anzeige nach dem erneuten Verbinden wieder da.</li>
+          <li>Mac: Brichst du das Abmelden oder Ausschalten ab, laufen die Programme in deinen Terminals weiter. Nach dem Schließen eines Vollbildfensters bleibt kein schwarzer Bildschirm mehr zurück.</li>
+          <li>Windows: Ein abgebrochenes Herunterfahren beendet deine Programme nicht mehr. Neue PowerShell-Terminals finden frisch installierte Software, Passphrasen von Schlüsseln dürfen Sonderzeichen enthalten, und die Deinstallation räumt gründlicher auf.</li>
+          <li>Sicherheit: Beim erneuten Verbinden prüft dein Handy zuerst, ob am anderen Ende wirklich dein Computer ist. In einem WLAN, dem du nicht vertraust, empfehlen wir weiterhin die Verbindung über Tailscale.</li>
+          <li>Eingabemethoden (Chinesisch, Japanisch): Eingabetaste und Esc bei der Zeichenauswahl betätigen keinen Knopf im Dialog mehr.</li>
+          <li>Update von einer älteren Version (Mac): Von 0.6.2 oder älter: Ist Tether nach zwei Minuten nicht wieder offen, lade das Installationspaket von der Website und ersetze die alte App. Von 0.6.1 oder älter: macOS fragt noch einmal nach dem Ordnerzugriff; klicke auf „Erlauben“. Von 0.6.0 oder älter: Programme in deinen Terminals werden dieses eine Mal beendet.</li>
+        </ul>
+
         <h3>0.6.3<span data-rel="date" data-rel-show="date" data-if-version="0.6.3" hidden></span></h3>
         <ul>
           <li>Dateirechte (Mac): In 0.6.1 und 0.6.2 waren Dateien und Ordner, die Programme im Terminal anlegten, nur für deinen eigenen Account lesbar (600 / 700). Auf einem Server oder in Docker ließen sie sich dann eventuell nicht öffnen. Jetzt gelten dieselben Rechte wie in jedem anderen Terminal. Bereits geöffnete Terminals ändern sich nicht; öffne nach dem Update ein neues. Schon erstellte Dateien bleiben ebenfalls unverändert; passe sie bei Bedarf mit chmod an.</li>
